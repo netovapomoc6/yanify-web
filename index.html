@@ -62,7 +62,7 @@ form.ask input::placeholder{color:#5b706b}
 /* word reveal */
 #say{padding:22vh var(--gut) 20vh;max-width:1500px;margin:0 auto}
 #say p{font-size:clamp(34px,5.4vw,96px);line-height:1.14}
-#say p span{opacity:.14;transition:opacity .25s}#say p span.on{opacity:1}#say p span.mt.on{color:var(--m)}
+#say p span{opacity:.14;transition:opacity .25s}#say p span.on{opacity:1}#say p span.mtw.on{color:var(--m)}
 
 /* chapters */
 .ch{height:300vh}
@@ -288,7 +288,7 @@ form.ask input{font-size:16px}
 <header id="hd">
   <a class="lg" href="#hero"><img src="mark.webp" alt="" width="42" height="42">Yanify</a>
   <nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><a href="#appka">Appka</a><a href="#cennik">Cenník</a><a class="in" href="https://mintyrobot.com/signin" data-login>Prihlásiť sa</a></nav>
-  <a class="btn" href="#cennik">Vyskúšať zadarmo</a>
+  <a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať zadarmo</a>
   <button id="mn" aria-label="Menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button>
 </header>
 <div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><a href="#appka">Appka</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a><a class="s" href="https://mintyrobot.com/signin" data-login>Prihlásiť sa do appky</a></div>
@@ -329,7 +329,7 @@ form.ask input{font-size:16px}
         <li>Denné zálohy <span>web vrátime späť</span></li>
         <li>Úpravy jednou vetou <span>výsledok vidíte v appke</span></li>
         <li>Návštevnosť a dopyty <span>kto prišiel a kto volal</span></li>
-        <li>Stráženie nonstop <span>výpadok vieme prví</span></li>
+        <li>Stráženie nonstop <span>o výpadku vieme prví</span></li>
         <li>Doména na vaše meno <span>obsah patrí vám</span></li>
       </ul>
       <div class="ft"><span>V každom balíku, od 4,94 € mesačne</span><a class="btn" href="#cennik">Chcem web</a></div>
@@ -355,7 +355,7 @@ form.ask input{font-size:16px}
         <li>Viditeľnosť v AI vyhľadávaní <span>aj v ChatGPT</span></li>
         <li>Firemný profil na Googli <span>pravidelné novinky</span></li>
       </ul>
-      <div class="ft"><span>Od balíka Business</span><a class="btn" href="#cennik">Chcem marketing</a></div>
+      <div class="ft"><span>Od balíka Business, časť v Business+</span><a class="btn" href="#cennik">Chcem marketing</a></div>
     </aside>
   </div>
 </section>
@@ -412,8 +412,8 @@ form.ask input{font-size:16px}
   </div>
 </section>
 
-<section id="mq" data-view aria-label="3 dni do náhľadu, od 4,94 € mesačne, 14 dní zadarmo">
-  <div class="d" aria-hidden="true">3 dni do náhľadu — od 4,94 € mesačne — 14 dní zadarmo — 3 dni do náhľadu —</div>
+<section id="mq" data-view aria-label="3 pracovné dni do náhľadu, od 4,94 € mesačne, 14 dní zadarmo">
+  <div class="d" aria-hidden="true">3 pracovné dni do náhľadu — od 4,94 € mesačne — 14 dní zadarmo — 3 pracovné dni do náhľadu —</div>
 </section>
 
 <section id="flow" data-view data-light>
@@ -422,7 +422,7 @@ form.ask input{font-size:16px}
   <div class="line"><i></i></div>
   <div class="steps">
     <div><b>Dnes</b><p>Zadáte kartu a začneme stavať váš web. Nič sa nestrhne.</p></div>
-    <div><b>Do 3 dní</b><p>Súkromný náhľad je hotový. Vidíte ho len vy a pýtate si úpravy.</p></div>
+    <div><b>Do 3 pracovných dní</b><p>Súkromný náhľad je hotový. Vidíte ho len vy a pýtate si úpravy.</p></div>
     <div><b>Pred koncom</b><p>Pripomenieme sa e-mailom 3 dni a ešte raz deň pred prvou platbou. V oboch je odkaz na zrušenie.</p></div>
     <div><b>15. deň</b><p>Automaticky sa strhne prvá platba a web ide naživo na vašej doméne.</p></div>
   </div>
@@ -476,9 +476,9 @@ form.ask input{font-size:16px}
   <p class="sub">Čím vyšší balík, tým viac práce za vás urobí AI. Ceny sú mesačne bez DPH pri ročnej platbe.</p>
   <div class="tags"><span>V každom balíku</span><span>Hosting v EÚ</span><span>SSL</span><span>Denné zálohy</span><span>Vlastná doména</span><span>Stráženie nonstop</span><span>Úpravy jednou vetou</span><span>Prehľad návštev a dopytov</span><span>Zrušenie online</span></div>
   <div class="plans">
-    <div class="plan"><div class="n">Start</div><div class="d pr">4,94 €<small>mesačne bez DPH</small></div><div class="tot">Prvý rok 72,90 € s DPH, potom 97,90 € ročne</div><ul><li>Web do 100 stránok</li><li>3 úpravy mesačne</li><li>Hosting, SSL, denné zálohy</li><li>Vlastná doména</li><li>Výzvy na úhradu: do 20 mesačne</li></ul><a class="btn ghost" href="https://mintyrobot.com/welcome">Vyskúšať Start</a></div>
+    <div class="plan"><div class="n">Start</div><div class="d pr">4,94 €<small>mesačne bez DPH, prvý rok</small></div><div class="tot">Prvý rok 72,90 € s DPH, potom 97,90 € ročne</div><ul><li>Web do 100 stránok</li><li>3 úpravy mesačne</li><li>Hosting, SSL, denné zálohy</li><li>Vlastná doména</li><li>Výzvy na úhradu: do 20 mesačne</li></ul><a class="btn ghost" href="https://mintyrobot.com/welcome">Vyskúšať Start</a></div>
     <div class="plan top"><div class="n">Business <span>Najobľúbenejší</span></div><div class="d pr">14,97 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 220,90 € s DPH ročne</div><ul><li>Všetko zo Startu, 10 úprav mesačne</li><li>Doména a 3 firemné e-maily</li><li>Príspevky, blog a SEO</li><li>Chat na webe 24/7</li><li>Pripomienky a týždenný report</li></ul><a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať Business</a></div>
-    <div class="plan"><div class="n">Business+</div><div class="d pr">29,94 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 441,90 € s DPH ročne</div><ul><li>Všetko z Business, drobné úpravy bez limitu</li><li>Online rezervácie a ďalší jazyk</li><li>12 príspevkov a 4 články mesačne</li><li>Cenové ponuky a recenzie</li><li>Denný prehľad: komu sa ozvať</li></ul><a class="btn ghost" href="https://mintyrobot.com/welcome">Vyskúšať Business+</a></div>
+    <div class="plan"><div class="n">Business+</div><div class="d pr">29,94 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 441,90 € s DPH ročne</div><ul><li>Všetko z Businessu, drobné úpravy bez limitu</li><li>Online rezervácie a ďalší jazyk</li><li>12 príspevkov a 4 články mesačne</li><li>Cenové ponuky a recenzie</li><li>Denný prehľad: komu sa ozvať</li></ul><a class="btn ghost" href="https://mintyrobot.com/welcome">Vyskúšať Business+</a></div>
   </div>
   <p class="note">Pri pokladni sa DPH upraví podľa vašej krajiny. Vyšší balík si zvolíte kedykoľvek.</p>
 </section>
@@ -509,8 +509,8 @@ form.ask input{font-size:16px}
     <div class="rl">Upozornenia z webu<span class="sn">Pripravujeme</span></div><div class="no">–</div><div class="y no">–</div><div>2 mesačne</div>
     <div class="gh">AI Business+</div>
     <div class="h x"></div><div class="h">Start</div><div class="h y">Business</div><div class="h">Business+</div>
-    <div class="rl">Výzvy na platbu<span class="sn">Pripravujeme</span></div><div>do 20 mesačne</div><div class="y">do 50 mesačne</div><div>bez limitu</div>
-    <div class="rl">Upomienky a potvrdenia</div><div class="no">–</div><div class="y">30 mesačne</div><div>100 mesačne</div>
+    <div class="rl">Výzvy na úhradu<span class="sn">Pripravujeme</span></div><div>do 20 mesačne</div><div class="y">do 50 mesačne</div><div>bez limitu</div>
+    <div class="rl">Pripomienky a potvrdenia</div><div class="no">–</div><div class="y">30 mesačne</div><div>100 mesačne</div>
     <div class="rl">Chat na webe 24/7</div><div class="no">–</div><div class="y">50 rozhovorov</div><div>200 rozhovorov</div>
     <div class="rl">Týždenný prehľad majiteľa<span class="sn">Pripravujeme</span></div><div class="no">–</div><div class="y">áno</div><div>áno</div>
     <div class="rl">Cenové ponuky z dopytov<span class="sn">Pripravujeme</span></div><div class="no">–</div><div class="y no">–</div><div>10 mesačne</div>
@@ -545,7 +545,7 @@ form.ask input{font-size:16px}
     <div class="sh"></div>
     <div class="fin">
       <h2 class="d"><span><em style="--o:.1">Ráno</em></span><span><em style="--o:.22">je hotovo.</em></span></h2>
-      <p>Váš nový web môže byť hotový do troch dní. 14 dní zadarmo, zrušíte online kedykoľvek.</p>
+      <p>Váš nový web môže byť hotový do troch pracovných dní. 14 dní zadarmo, zrušíte online kedykoľvek.</p>
       <a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať 14 dní zadarmo</a>
     </div>
   </div>
@@ -579,7 +579,7 @@ const wp=document.getElementById('words');const spans=[];
   const frag=document.createDocumentFragment();
   n.textContent.split(/(\s+)/).forEach(w=>{
     if(!w.trim()){frag.append(w);return}
-    const s=document.createElement('span');s.textContent=w;if(mt)s.className='mt';spans.push(s);frag.append(s)
+    const s=document.createElement('span');s.textContent=w;if(mt)s.className='mtw';spans.push(s);frag.append(s)
   });
   n.replaceWith(frag)
 });
@@ -626,7 +626,8 @@ document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');i
 document.getElementById('ask').addEventListener('submit',e=>{
   e.preventDefault();
   const v=document.getElementById('biz').value.trim();
-  document.getElementById('fine').textContent=v?'Ukážka: v ostrej verzii tu pokračuje registrácia s vaším zadaním „'+v+'“.':'Vložte odkaz na Facebook alebo napíšte pár slov o tom, čo robíte.';
+  if(v){location.href='https://mintyrobot.com/welcome';return}
+  document.getElementById('fine').textContent='Vložte odkaz na Facebook alebo napíšte pár slov o tom, čo robíte.';
 });
 }
 </script>
