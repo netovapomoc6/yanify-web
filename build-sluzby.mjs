@@ -140,6 +140,13 @@ const menuJs = `<script>addEventListener('click',e=>{document.querySelectorAll('
 
 // bohatšia stredná časť (ukážka na schválenie); po schválení sem pridať všetky služby
 const RICH = new Set(['blog']);
+// čo povie robot nad ukážkou, keď nejde o návrh na schválenie
+const SAY = {
+  seo: 'Kontrola webu je hotová.',
+  'web-chat': 'Takto odpovedám na vašom webe.',
+  'owner-report': 'Tu je váš týždeň v skratke.',
+  'daily-brief': 'Dobré ráno. Dnes sa ozvite týmto ľuďom.',
+};
 const footer = index.match(/<p class="op">[\s\S]*?<\/p>/)[0];
 const ids = Object.keys(data.services);
 // služby z tej istej skupiny; keď je služba v skupine sama, ponúkneme ostatné
@@ -153,7 +160,7 @@ for (const id of ids) {
   const s = data.services[id];
   const { cells, soon } = row(s.row);
   const [vis, pos, alt] = VIS[id];
-  const rich = RICH.has(id);
+  const rich = true;
   const src = (lab, url) => (url ? `<a href="${esc(url)}" rel="noopener nofollow" target="_blank">Zdroj: ${esc(lab)}</a>` : '');
   const value = (c) => (c === true ? 'v balíku' : c === false ? 'nie je v balíku' : c);
   const faq = [...s.faq];
@@ -210,7 +217,7 @@ for (const id of ids) {
 <section class="light${rich ? ' gl' : ''}">
   <div class="two">
     <div><h2 class="d">${esc(s.demo.heading)}</h2><p>${esc(s.demo.sub)}</p></div>
-    <div>${rich ? `<div class="mock"><div class="mb" aria-hidden="true"><i></i><i></i><i></i><span>Yanify · appka</span></div><div class="msg"><img src="/mark.webp" alt="" width="34" height="34" loading="lazy"><p>${s.demo.approve ? 'Návrh je pripravený. Pozriete sa naň?' : 'Tu je váš prehľad.'}</p></div>` : ''}<div class="card"><b>${esc(s.demo.title)}</b><p>${esc(s.demo.body)}</p>${s.demo.approve ? '<div class="acts" aria-hidden="true"><span>Schváliť</span><span>Upraviť</span></div>' : ''}</div>${rich ? '</div>' : ''}
+    <div>${rich ? `<div class="mock"><div class="mb" aria-hidden="true"><i></i><i></i><i></i><span>Yanify</span></div><div class="msg"><img src="/mark.webp" alt="" width="34" height="34" loading="lazy"><p>${esc(SAY[id] || (s.demo.approve ? 'Návrh je pripravený. Pozriete sa naň?' : 'Tu je váš prehľad.'))}</p></div>` : ''}<div class="card"><b>${esc(s.demo.title)}</b><p>${esc(s.demo.body)}</p>${s.demo.approve ? '<div class="acts" aria-hidden="true"><span>Schváliť</span><span>Upraviť</span></div>' : ''}</div>${rich ? '</div>' : ''}
     <p class="smp">Ilustračná ukážka – nie je to skutočný zákazník ani výsledok.</p></div>
   </div>
 </section>
