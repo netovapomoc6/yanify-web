@@ -382,6 +382,18 @@ form.ask input{font-size:16px}
 #cennik .note{order:6}
 .mj #cennik .sub:not(.mo1),.mj #sluzby>h2,.mj #sluzby>.sub,.mj #sluzby>.pk:first-of-type{display:none}
 .mj #sluzby>.pk:first-of-type+.note{margin-top:0}
+#porovnanie h2{margin-bottom:10px}
+#porovnanie .cmp{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:3px}
+#porovnanie .cmp .h{display:none}
+#porovnanie .cmp .rl{grid-column:1/-1;border-top:0;padding:24px 0 9px;font:400 21px/1.1 var(--d);letter-spacing:.01em;text-transform:uppercase;color:var(--w)}
+#porovnanie .cmp>div:not(.rl):not(.h){border:0;padding:11px 12px 13px;font-size:14.5px;line-height:1.35;background:rgba(238,243,239,.07);color:#c9d6d2;hyphens:manual;overflow-wrap:normal}
+#porovnanie .cmp>div:nth-child(4n+2):not(.h){border-radius:14px 0 0 0}
+#porovnanie .cmp>div:nth-child(4n+3):not(.h){border-radius:0 14px 0 0}
+#porovnanie .cmp>div:not(.rl):not(.h)::before{display:block;font:700 11px/1.2 var(--b);letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-bottom:5px}
+#porovnanie .cmp>div:nth-child(4n+2):not(.h)::before{content:"Sám"}
+#porovnanie .cmp>div:nth-child(4n+3):not(.h)::before{content:"Agentúra"}
+#porovnanie .cmp>div.y:not(.h){grid-column:1/-1;margin-top:3px;border-radius:0 0 14px 14px;background:var(--m);color:#021413;font-size:16.5px;font-weight:700;padding:12px 14px 14px}
+#porovnanie .cmp>div.y:not(.h)::before{content:"Yanify";opacity:.75}
 }
 @media(max-width:820px) and (max-height:700px){.panel{padding-top:16px}.panel h3{font-size:29px}.panel>p{font-size:14.5px;line-height:1.4}.panel ul{margin-top:10px}.panel li{padding:6px 0;font-size:14.5px}.panel .ft>span{display:none}.fin h2{font-size:50px}.fin p{font-size:15.5px;margin:10px 0 16px}}
 @media(max-width:820px) and (prefers-reduced-motion:reduce){.panel{--b2:1}.pitch{--a:1}}
