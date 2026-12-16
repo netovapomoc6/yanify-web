@@ -284,6 +284,8 @@ header nav a.in{opacity:1;box-shadow:inset 0 -1.5px 0 currentColor}
 .by .btn{background:#021413;color:var(--w);align-self:flex-start}
 .src{color:var(--g);font-size:13px;line-height:1.5;margin-top:20px;max-width:980px}.src a{color:inherit}
 
+/* menu nad rozdelenou obrazovkou */
+header.sp::before{opacity:1;background:rgba(3,11,12,.9)}
 /* obrazovy predel medzi textovymi sekciami */
 #predel{position:relative;height:88vh;height:88svh;overflow:hidden;background:#010506;--p:.5}
 #predel img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;object-position:60% 50%;transform:translateY(calc((var(--p) - .5)*9%))}
@@ -685,7 +687,7 @@ function frame(){
   const sp=clamp((views[0].p-.2)/.5,0,1)*spans.length;
   spans.forEach((s,i)=>s.classList.toggle('on',reduce||i<sp));
   pitch.classList.toggle('live',pins[0].p>.58);
-  const mo=!mm.hidden;hd.classList.toggle('fl',!document.elementsFromPoint(innerWidth/2,42).some(e=>e.matches('.stage')));hd.classList.toggle('ll',!mo&&lit(70));hd.classList.toggle('rl',!mo&&lit(innerWidth-90));
+  const mo=!mm.hidden,st=document.elementsFromPoint(innerWidth/2,42).some(e=>e.matches('.stage'));const L=!mo&&lit(70),R=!mo&&lit(innerWidth-90),dk=st&&(L||R);hd.classList.toggle('fl',!st);hd.classList.toggle('sp',dk);hd.classList.toggle('ll',L&&!dk);hd.classList.toggle('rl',R&&!dk);
   requestAnimationFrame(frame)
 }
 requestAnimationFrame(frame);
