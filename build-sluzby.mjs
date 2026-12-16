@@ -111,7 +111,7 @@ const menuCss = `.dd summary{cursor:pointer;list-style:none;display:flex;align-i
 .ddp b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}.ddp b a{color:#5eead4;text-decoration:none}
 .ddp div>a{display:block;padding:6px 0;text-decoration:none;font-size:15px;opacity:1}.ddp div>a:hover{color:#5eead4}.ddp i,.ms i{font-style:normal;font-size:11px;color:#8ea5a0;margin-left:8px;white-space:nowrap}
 @media(max-width:820px){.ddp{grid-template-columns:minmax(0,1fr);gap:18px}}`;
-const menuGroups = (home) => GROUPS.map(([g, href]) => `<div><b><a href="${home ? href.slice(1) : href}">${g}</a></b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}${row(data.services[x].row).soon ? ' <i>pripravujeme</i>' : ''}</a>`).join('')}</div>`).join('');
+const menuGroups = (home) => GROUPS.map(([g, href]) => `<div><b><a href="${home ? href.slice(1) : href}">${g}</a></b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}</div>`).join('');
 const menu = (home) => `<details class="dd"><summary>Služby</summary><div class="ddp">${menuGroups(home)}</div></details>`;
 const menuJs = `<script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)})</script>`;
 
@@ -217,7 +217,7 @@ for (const id of ids) {
 }
 // menu „Služby“ v hlavičke a v mobilnom menu (značky <!--sl--> držia vložený kus, aby sa dal prepísať)
 next = next.replace(/<!--sl-->[\s\S]*?<!--\/sl-->/g, '').replace(/\/\*sl\*\/[\s\S]*?\/\*\/sl\*\//g, '');
-const mob = `<details class="ms"><summary>Služby</summary>${GROUPS.map(([g]) => `<b>${g}</b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}${row(data.services[x].row).soon ? ' <i>pripravujeme</i>' : ''}</a>`).join('')}`).join('')}</details>`;
+const mob = `<details class="ms"><summary>Služby</summary>${GROUPS.map(([g]) => `<b>${g}</b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}`).join('')}</details>`;
 const must = (a, b) => { if (!next.includes(a)) throw new Error('index.html: chýba ' + a); next = next.replace(a, b); };
 must('<nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${menu(true)}<!--/sl-->`);
 must('<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${mob}<!--/sl-->`);
