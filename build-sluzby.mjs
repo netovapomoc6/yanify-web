@@ -80,7 +80,30 @@ h1{font-size:clamp(42px,5.4vw,100px)}
 .end::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(3,11,12,.86),rgba(3,11,12,0) 62%)}.end>*:not(img){position:relative;z-index:2}
 .end h2{margin-bottom:16px}.end p{margin-bottom:28px;font-size:19px}
 footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;flex-direction:column;gap:14px}footer nav{display:flex;gap:20px;flex-wrap:wrap}
+.bx{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.bx li{display:flex;flex-direction:column;gap:8px;border:1px solid rgba(238,243,239,.14);border-radius:18px;overflow:hidden;padding:0 0 24px;background:#071517}.bx li::before{content:none}
+.bx .bi{position:relative;aspect-ratio:4/3;overflow:hidden;margin-bottom:8px;background:#010506}.bx .bi img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.bx li:hover .bi img{transform:scale(1.07)}
+.bx .bi::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071517,rgba(7,21,23,0) 55%)}
+.bx em{position:absolute;left:20px;bottom:2px;z-index:1;font:400 58px/1 var(--d);font-style:normal;color:var(--m)}
+.bx b,.bx span,.bx a{padding:0 22px}.bx a{margin-top:auto;padding-top:6px}
+.fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.fs li{position:relative;padding:30px 28px 0 0;border-top:2px solid rgba(3,11,12,.16);font-size:19px}
+.fs li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--k)}
+.fs i{display:block;font:400 clamp(64px,7vw,112px)/1 var(--d);font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--k);margin-bottom:14px}
+.fs::after{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--m);box-shadow:0 0 0 5px rgba(94,234,212,.4);animation:run 6s linear infinite}
+@keyframes run{from{left:0}to{left:calc(100% - 12px)}}
+.you2{display:flex;align-items:center;gap:22px;margin-top:clamp(36px,5vw,64px);background:var(--k);color:var(--w);border-radius:18px;padding:24px 28px}
+.you2 img{width:56px;height:56px;flex:none}.you2 b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--m);margin-bottom:4px}.you2 p{font-size:clamp(19px,1.8vw,24px);font-weight:600}
+.gl{background:radial-gradient(55% 75% at 78% 45%,rgba(94,234,212,.55),rgba(94,234,212,0) 70%),var(--w)}
+.mock{background:var(--k);color:var(--w);border-radius:22px;padding:14px;box-shadow:0 40px 90px rgba(3,11,12,.35);transform:rotate(1.2deg)}
+.mb{display:flex;align-items:center;gap:6px;padding:4px 8px 14px;font-size:13px;color:var(--g)}.mb i{width:9px;height:9px;border-radius:50%;background:rgba(238,243,239,.25)}.mb span{margin-left:8px}
+.msg{display:flex;align-items:flex-end;gap:10px;margin:0 6px 14px}.msg img{width:34px;height:34px}.msg p{background:#0d2326;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:15px}
+.mock .card{color:var(--k);border-radius:14px;box-shadow:none}
+@media(max-width:1100px){.bx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.fs::after{animation:none;display:none}}
 @media(max-width:820px){.ben,.how,.two,.hero{grid-template-columns:minmax(0,1fr)}
+.fs{grid-template-columns:minmax(0,1fr)}.fs li{border-top:0;border-left:2px solid rgba(3,11,12,.16);padding:0 0 30px 26px}.fs li::before{top:0;left:-8px}.fs li:last-child{padding-bottom:0}.fs::after{display:none}.fs i{font-size:64px;margin-bottom:8px}
+.you2{align-items:flex-start;padding:20px}.you2 img{width:44px;height:44px}.mock{transform:none}
 .hv{order:-1;height:42vh;min-height:250px}.hv::after{background:linear-gradient(0deg,var(--k),rgba(3,11,12,0) 46%)}.ht{padding:0 var(--gut) 44px;margin-top:-34px}
 header nav>a{display:none}header{gap:12px}.end>img{object-position:78% 50%}.end::before{background:linear-gradient(0deg,rgba(3,11,12,.9),rgba(3,11,12,.25))}.end{justify-content:flex-end}.pk li{padding:18px 10px}header .lg{font-size:23px}}
 `;
@@ -115,6 +138,8 @@ const menuGroups = (home) => GROUPS.map(([g, href]) => `<div><b><a href="${home 
 const menu = (home) => `<details class="dd"><summary>Služby</summary><div class="ddp">${menuGroups(home)}</div></details>`;
 const menuJs = `<script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)})</script>`;
 
+// bohatšia stredná časť (ukážka na schválenie); po schválení sem pridať všetky služby
+const RICH = new Set(['blog']);
 const footer = index.match(/<p class="op">[\s\S]*?<\/p>/)[0];
 const ids = Object.keys(data.services);
 // služby z tej istej skupiny; keď je služba v skupine sama, ponúkneme ostatné
@@ -128,6 +153,8 @@ for (const id of ids) {
   const s = data.services[id];
   const { cells, soon } = row(s.row);
   const [vis, pos, alt] = VIS[id];
+  const rich = RICH.has(id);
+  const src = (lab, url) => (url ? `<a href="${esc(url)}" rel="noopener nofollow" target="_blank">Zdroj: ${esc(lab)}</a>` : '');
   const value = (c) => (c === true ? 'v balíku' : c === false ? 'nie je v balíku' : c);
   const faq = [...s.faq];
   // limit sa berie z tabuľky, aby sa nerozišiel s úvodnou stránkou
@@ -159,15 +186,20 @@ for (const id of ids) {
 </section>
 <section>
   <h2 class="d">Čo vám to prinesie</h2>
-  <ul class="ben">${s.benefits.map(([b, sub, lab, url]) => `<li><b>${esc(b)}</b><span>${esc(sub)}</span>${url ? `<a href="${esc(url)}" rel="noopener nofollow" target="_blank">Zdroj: ${esc(lab)}</a>` : ''}</li>`).join('')}</ul>
+  ${rich
+    ? `<ul class="ben bx">${s.benefits.map(([b, sub, lab, url], n) => `<li><div class="bi"><img src="/sluzby/img/b${(n % 4) + 1}.webp" alt="" width="640" height="480" loading="lazy"><em>0${n + 1}</em></div><b>${esc(b)}</b><span>${esc(sub)}</span>${src(lab, url)}</li>`).join('')}</ul>`
+    : `<ul class="ben">${s.benefits.map(([b, sub, lab, url]) => `<li><b>${esc(b)}</b><span>${esc(sub)}</span>${src(lab, url)}</li>`).join('')}</ul>`}
   <p class="bn">Výsledok závisí od odboru, konkurencie a toho, ako službu využijete. Konkrétne čísla vopred nesľubujeme.</p>
 </section>
 <section class="light">
   <h2 class="d">Ako to funguje</h2>
-  <div class="how">
+  ${rich
+    ? `<ol class="fs">${s.ai.map((t, n) => `<li><i>0${n + 1}</i>${esc(t)}</li>`).join('')}</ol>
+  <div class="you2"><img src="/mark.webp" alt="" width="56" height="56"><div><b>Čo urobíte vy</b><p>${esc(s.you)}</p></div></div>`
+    : `<div class="how">
     <div><h3><img src="/mark.webp" alt="" width="26" height="26">Čo urobí AI</h3><ol>${s.ai.map((t) => `<li>${esc(t)}</li>`).join('')}</ol></div>
     <div class="you"><h3>Čo urobíte vy</h3><p>${esc(s.you)}</p></div>
-  </div>
+  </div>`}
 </section>
 <section>
   <h2 class="d">V ktorom balíku</h2>
@@ -175,10 +207,10 @@ for (const id of ids) {
   <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Službu pripravujeme a sprístupníme ju postupne.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
   ${s.cmp && !soon ? `<div class="cmp">${esc(s.cmp.text)}<a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank">Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
 </section>
-<section class="light">
+<section class="light${rich ? ' gl' : ''}">
   <div class="two">
     <div><h2 class="d">${esc(s.demo.heading)}</h2><p>${esc(s.demo.sub)}</p></div>
-    <div><div class="card"><b>${esc(s.demo.title)}</b><p>${esc(s.demo.body)}</p>${s.demo.approve ? '<div class="acts" aria-hidden="true"><span>Schváliť</span><span>Upraviť</span></div>' : ''}</div>
+    <div>${rich ? `<div class="mock"><div class="mb" aria-hidden="true"><i></i><i></i><i></i><span>Yanify · appka</span></div><div class="msg"><img src="/mark.webp" alt="" width="34" height="34" loading="lazy"><p>${s.demo.approve ? 'Návrh je pripravený. Pozriete sa naň?' : 'Tu je váš prehľad.'}</p></div>` : ''}<div class="card"><b>${esc(s.demo.title)}</b><p>${esc(s.demo.body)}</p>${s.demo.approve ? '<div class="acts" aria-hidden="true"><span>Schváliť</span><span>Upraviť</span></div>' : ''}</div>${rich ? '</div>' : ''}
     <p class="smp">Ilustračná ukážka – nie je to skutočný zákazník ani výsledok.</p></div>
   </div>
 </section>
