@@ -1,7 +1,7 @@
 // Stránky služieb: node build-sluzby.mjs
 // Texty sú v sluzby.json. Balíky, ceny, limity a stav „Pripravujeme“ sa čítajú z index.html (tam je pravda),
 // štýl (písma, farby, tlačidlá) tiež. Po zmene tabuľky na úvode stačí skript spustiť znova.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
 const index = readFileSync('index.html', 'utf8');
 const data = JSON.parse(readFileSync('sluzby.json', 'utf8'));
@@ -82,7 +82,7 @@ h1{font-size:clamp(42px,5.4vw,100px)}
 footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;flex-direction:column;gap:14px}footer nav{display:flex;gap:20px;flex-wrap:wrap}
 .bx{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .bx li{display:flex;flex-direction:column;gap:8px;border:1px solid rgba(238,243,239,.14);border-radius:18px;overflow:hidden;padding:0 0 24px;background:#071517}.bx li::before{content:none}
-.bx .bi{position:relative;aspect-ratio:4/3;overflow:hidden;margin-bottom:8px;background:#010506}.bx .bi img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.bx li:hover .bi img{transform:scale(1.07)}
+.bx .bi{position:relative;aspect-ratio:4/3;overflow:hidden;margin-bottom:8px;background:#010506}.bx .bi img,.bx .bi video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s}.bx li:hover .bi img,.bx li:hover .bi video{transform:scale(1.04)}
 .bx .bi::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071517,rgba(7,21,23,0) 55%)}
 .bx em{position:absolute;left:20px;bottom:2px;z-index:1;font:400 58px/1 var(--d);font-style:normal;color:var(--m)}
 .bx b,.bx span,.bx a{padding:0 22px}.bx a{margin-top:auto;padding-top:6px}
@@ -166,6 +166,18 @@ const related = (id) => {
   return same.length ? same : others;
 };
 
+// zdroje ostávajú v sluzby.json ako interný doklad, na stránke sa pri kartách nevypisujú
+// obrázok karty: vlastný k-<služba>-<č>.webp, inak spoločný; ak existuje aj .mp4, prehrá sa raz
+function media(id, n) {
+  const own = `k-${id}-${n + 1}`;
+  const img = existsSync(`sluzby/img/${own}.webp`) ? own : `b${(n % 4) + 1}`;
+  return existsSync(`sluzby/img/${own}.mp4`)
+    ? `<video class="kv" muted playsinline preload="none" poster="/sluzby/img/${img}.webp" width="640" height="480" aria-hidden="true"><source src="/sluzby/img/${own}.mp4" type="video/mp4"></video>`
+    : `<img src="/sluzby/img/${img}.webp" alt="" width="640" height="480" loading="lazy">`;
+}
+// video v karte: myš = po nabehnutí na kartu, dotyk = raz pri zobrazení; naraz hrá len jedno
+const vidJs = `<script>(()=>{const v=[...document.querySelectorAll('.kv')];if(!v.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const play=x=>{v.forEach(o=>{if(o!==x){o.pause();if(o.currentTime)o.currentTime=0}});x.currentTime=0;x.play().catch(()=>{})};if(matchMedia('(hover:hover)').matches){v.forEach(x=>x.closest('li').addEventListener('pointerenter',()=>play(x)));return}const q=[],next=()=>{if(q.length&&v.every(o=>o.paused||o.ended)){const x=q.shift();io.unobserve(x);play(x)}};const io=new IntersectionObserver(es=>es.forEach(e=>{const t=e.target,i=q.indexOf(t);if(!e.isIntersecting){if(i>-1)q.splice(i,1);return}if(i<0)q.push(t);next()}),{threshold:.7});v.forEach(x=>{io.observe(x);x.addEventListener('ended',next);x.addEventListener('pause',next)})})()</script>`;
+
 for (const id of ids) {
   const s = data.services[id];
   const { cells, soon } = row(s.row);
@@ -204,7 +216,7 @@ for (const id of ids) {
 <section>
   <h2 class="d">Čo vám to prinesie</h2>
   ${rich
-    ? `<ul class="ben bx">${s.benefits.map(([b, sub, lab, url], n) => `<li><div class="bi"><img src="/sluzby/img/b${(n % 4) + 1}.webp" alt="" width="640" height="480" loading="lazy"><em>0${n + 1}</em></div><b>${esc(b)}</b><span>${esc(sub)}</span>${src(lab, url)}</li>`).join('')}</ul>`
+    ? `<ul class="ben bx">${s.benefits.map(([b, sub, lab, url], n) => `<li><div class="bi">${media(id, n)}<em>0${n + 1}</em></div><b>${esc(b)}</b><span>${esc(sub)}</span></li>`).join('')}</ul>`
     : `<ul class="ben">${s.benefits.map(([b, sub, lab, url]) => `<li><b>${esc(b)}</b><span>${esc(sub)}</span>${src(lab, url)}</li>`).join('')}</ul>`}
   <p class="bn">Výsledok závisí od odboru, konkurencie a toho, ako službu využijete. Konkrétne čísla vopred nesľubujeme.</p>
 </section>
@@ -250,7 +262,7 @@ for (const id of ids) {
   <nav><a href="/">Úvod</a><a href="https://mintyrobot.com/legal/terms-sk">Obchodné podmienky</a><a href="https://mintyrobot.com/legal/privacy-sk">Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk">Kontakt</a></nav>
   ${footer}
 </footer>
-${menuJs}
+${menuJs}${vidJs}
 </body>
 </html>
 `;
