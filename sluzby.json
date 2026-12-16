@@ -1,0 +1,953 @@
+{
+ "services": {
+  "insights": {
+   "group": "AI Web+",
+   "row": "Prehľad návštevnosti a dopytov",
+   "name": "Prehľad návštevnosti a dopytov",
+   "short": "Návštevnosť, rýchlosť a dopyty v appke.",
+   "lead": "Každý deň zmeriame, koľko ľudí prišlo na váš web, odkiaľ prišli a koľko dopytov prišlo. Rýchlosť webu meriame raz týždenne. Všetko vidíte v appke.",
+   "ai": [
+    "Každý deň zbiera dáta z Google Analytics a Search Console.",
+    "Sleduje dostupnosť webu a raz týždenne zmeria rýchlosť.",
+    "Zobrazí to v appke v jednoduchých číslach."
+   ],
+   "you": "Pozriete sa, kedy chcete.",
+   "benefits": [
+    [
+     "Jasné čísla bez zložitých nástrojov",
+     "Nemusíte sa učiť analytické programy, všetko je na jednej obrazovke."
+    ],
+    [
+     "Viete, odkiaľ chodia zákazníci",
+     "Vidíte, ktorý zdroj vám privádza ľudí, a podľa toho sa rozhodujete."
+    ],
+    [
+     "Dostupnosť webu sledujeme priebežne",
+     "Na to, či web beží, nemusíte dohliadať sami."
+    ]
+   ],
+   "demo": {
+    "title": "Prehľad v appke",
+    "body": "Koľko ľudí prišlo na web\nOdkiaľ prišli: Google, priamo, sociálne siete\nKoľko prišlo dopytov\nČi web funguje",
+    "approve": false,
+    "heading": "Takto vyzerá výstup",
+    "sub": "Takto si môžete predstaviť, čo od služby dostanete."
+   },
+   "faq": [
+    [
+     "Musím niečo nastavovať?",
+     "Nie, meranie nastavíme pri spustení webu."
+    ],
+    [
+     "Je meranie v súlade s GDPR?",
+     "Áno, štatistiky sa zbierajú až po súhlase návštevníka."
+    ],
+    [
+     "Odkiaľ sa čísla berú?",
+     "Z Google Analytics a Google Search Console. Meria sa len pri návštevníkoch, ktorí s tým v cookie lište súhlasili."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ],
+    [
+     "Dostanem peniaze späť, ak mi to nesadne?",
+     "Ak do 14 dní od prvej platby predplatné zrušíte alebo od zmluvy odstúpite, vrátime vám celú prvú platbu."
+    ]
+   ]
+  },
+  "social-posts": {
+   "group": "AI Marketing+",
+   "row": "Príspevky na sociálne siete",
+   "name": "Príspevky na sociálne siete",
+   "short": "Grafika aj text vo farbách vašej značky.",
+   "lead": "AI pripraví príspevky s originálnou grafikou vo farbách vašej značky a po schválení ich zverejní na Facebooku, Instagrame či LinkedIne. Nič nevyjde, kým to neschválite.",
+   "ai": [
+    "Z vášho webu si zistí farby, logo a tón firmy.",
+    "K téme napíše text a vytvorí grafiku.",
+    "Schválený príspevok zverejní na prepojených sieťach."
+   ],
+   "you": "Príspevky v appke schválite alebo zamietnete.",
+   "benefits": [
+    [
+     "Pravidelné príspevky bez fotografa a grafika",
+     "Dostávate hotový text aj obrázok, nemusíte ich zháňať po ľuďoch."
+    ],
+    [
+     "Grafika vo vašich farbách, nie zo šablóny",
+     "Príspevky vyzerajú ako vaša firma a zákazník ich k nej priradí."
+    ],
+    [
+     "Každý príspevok schvaľujete vy",
+     "O tom, čo vyjde pod menom firmy, rozhodujete vy."
+    ]
+   ],
+   "demo": {
+    "title": "Príspevok na Facebook a Instagram",
+    "body": "Jeseň je správny čas na servis kotla. Vyberte si termín ešte pred zimou.\n#servis #kurenie",
+    "approve": true,
+    "heading": "Ako bude vyzerať schválenie",
+    "sub": "Službu pripravujeme. Po spustení si výstup najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Na ktoré siete príspevky idú?",
+     "Facebook, Instagram alebo LinkedIn (firemná stránka). Počet sietí závisí od balíka."
+    ],
+    [
+     "Čo ak sa mi príspevok nepáči?",
+     "Zamietnete ho a necháte si pripraviť nový, pri téme môžete napísať, čo chcete inak."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "Čo ak nič neschválim?",
+     "Bez vášho schválenia sa nič nezverejní ani neodošle."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "blog": {
+   "group": "AI Marketing+",
+   "row": "Články na blog",
+   "name": "Články na blog",
+   "short": "Témy, ktoré ľudia hľadajú, napísané a pripravené na web.",
+   "lead": "AI navrhne témy, na ktoré sa vaši zákazníci pýtajú, napíše článok a po vašom schválení ho zverejní na vašom WordPress webe.",
+   "ai": [
+    "Navrhne témy a otázky, ktoré ľudia vo vašom odbore pravdepodobne hľadajú.",
+    "Napíše článok v tóne vašej firmy, s nadpismi a odkazmi na vaše služby.",
+    "Po schválení ho zverejní na vašom WordPress webe."
+   ],
+   "you": "Článok si prečítate a schválite jedným klikom.",
+   "benefits": [
+    [
+     "Viac návštev z Googlu bez platenej reklamy",
+     "Na webe pribúdajú stránky, cez ktoré vás môžu ľudia nájsť vo vyhľadávaní."
+    ],
+    [
+     "Odpovede na otázky, ktoré zákazníci naozaj kladú",
+     "Zákazník si odpoveď prečíta na vašom webe a vidí, že sa vo veci vyznáte."
+    ],
+    [
+     "Web, ktorý stále rastie",
+     "Obsah pribúda bez toho, aby ste museli sami písať."
+    ]
+   ],
+   "demo": {
+    "title": "Článok na blog · úryvok",
+    "body": "Kedy dať skontrolovať kotol pred zimou?\nKontrolu sa oplatí naplánovať ešte pred vykurovacou sezónou. Technik preverí tlak, tesnosť aj horák…\n\nNadpisy a odkazy na vaše služby sú súčasťou článku.",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Výstup si najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Je text jedinečný?",
+     "Áno, každý článok sa píše pre vašu firmu a váš web, nie je skopírovaný."
+    ],
+    [
+     "Kedy uvidím výsledky na Googli?",
+     "Prvé návštevy z článkov zvyčajne prichádzajú po niekoľkých týždňoch, keď Google stránky zaradí."
+    ],
+    [
+     "Potrebujem na to WordPress?",
+     "Na automatické zverejnenie áno: v appke prepojíte svoj WordPress web heslom aplikácie. Bez prepojenia si schválený text môžete zdieľať a na web vložiť sami."
+    ],
+    [
+     "Čo ak článok neschválim?",
+     "Nezverejní sa. Môžete ho aj zamietnuť."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ]
+   ],
+   "cmp": {
+    "tool": "Koala",
+    "url": "https://koala.sh/pricing",
+    "text": "Samostatný nástroj na písanie článkov, napríklad Koala, stojí od 25 $ mesačne pri mesačnej platbe (20 $ mesačne pri ročnej)."
+   }
+  },
+  "seo": {
+   "group": "AI Marketing+",
+   "row": "Technické SEO a rýchlosť",
+   "name": "Technické SEO a rýchlosť",
+   "short": "Rýchly web, ktorý Google rád zobrazuje.",
+   "lead": "Web staviame tak, aby sa načítal rýchlo na mobile aj počítači a Google videl všetky jeho stránky. Rýchlosť meriame pred odovzdaním.",
+   "ai": [
+    "Zmeria rýchlosť a Core Web Vitals na mobile aj počítači.",
+    "Skontroluje indexáciu v Google Search Console.",
+    "Urobí dávku technických opráv so zálohou."
+   ],
+   "you": "Nič. Dostanete prehľadný report.",
+   "benefits": [
+    [
+     "Rýchlejší web, menej odchodov",
+     "Návštevník na web nečaká zbytočne dlho."
+    ],
+    [
+     "Vidíte, ktoré stránky Google pozná",
+     "Viete, či sa niektorá stránka do Googlu nedostala."
+    ],
+    [
+     "Opravy so zálohou, bez rizika",
+     "Ak by oprava niečo pokazila, dá sa vrátiť pôvodný stav."
+    ]
+   ],
+   "demo": {
+    "title": "Report kontroly webu",
+    "body": "✓ Rýchlosť na mobile: zmeraná\n✓ Rýchlosť na počítači: zmeraná\n! Stránka „Cenník“ zatiaľ nie je v Googli\n✓ Pred opravou je uložená záloha",
+    "approve": false,
+    "heading": "Ako bude vyzerať výstup",
+    "sub": "Službu pripravujeme. Takto si môžete predstaviť, čo od nej budete dostávať."
+   },
+   "faq": [
+    [
+     "Funguje to aj na mojom starom webe?",
+     "Táto služba je pre weby, ktoré hostujeme u nás. Tam vieme opravy robiť bezpečne a hneď."
+    ],
+    [
+     "Ako zistím, či to pomohlo?",
+     "V reporte vidíte rýchlosť a stav indexácie mesiac po mesiaci."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "geo": {
+   "group": "AI Marketing+",
+   "row": "Viditeľnosť v AI vyhľadávačoch",
+   "name": "Viditeľnosť v AI vyhľadávačoch",
+   "short": "Aby vás odporúčal ChatGPT, Gemini aj Perplexity.",
+   "lead": "Čoraz viac ľudí sa namiesto Googlu pýta ChatGPT. Váš web preto od začiatku obsahuje údaje o firme a službách v podobe, ktorú AI asistenti vedia prečítať, aby vás mohli odporúčať.",
+   "ai": [
+    "Každý mesiac sa pýta AI asistentov otázky, ktoré kladú vaši zákazníci.",
+    "Zistí, či vás spomínajú a koho odporúčajú namiesto vás.",
+    "Navrhne úpravy textov a po schválení ich urobí na webe, ktorý hostujeme u nás."
+   ],
+   "you": "Prečítate si mesačný prehľad a schválite navrhnuté úpravy.",
+   "benefits": [
+    [
+     "Prehľad, či vás odporúča ChatGPT a iné AI",
+     "Viete, či vás AI asistent pri otázke zákazníka spomenie."
+    ],
+    [
+     "Porovnanie s konkurenciou",
+     "Vidíte, koho odporúča namiesto vás."
+    ],
+    [
+     "Konkrétne úpravy, nie len čísla",
+     "K zisteniam dostanete návrh, čo na webe upraviť."
+    ]
+   ],
+   "demo": {
+    "title": "Prehľad z AI vyhľadávača",
+    "body": "Otázka: Kto v okolí robí servis kotlov?\nSpomenul vašu firmu: nie\nNávrh: doplniť na web zoznam obcí, v ktorých pracujete.",
+    "approve": true,
+    "heading": "Ako bude vyzerať schválenie",
+    "sub": "Službu pripravujeme. Po spustení si výstup najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Čo je GEO?",
+     "Optimalizácia pre AI vyhľadávače. Podobne ako SEO pre Google, len pre odpovede ChatGPT, Gemini či Perplexity."
+    ],
+    [
+     "Garantujete, že ma ChatGPT odporučí?",
+     "Nie, to nevie garantovať nikto. Meriame, ako často vás spomína, a robíme kroky, ktoré šancu zvyšujú."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "Čo ak nič neschválim?",
+     "Bez vášho schválenia sa nič nezverejní ani neodošle."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "newsletter": {
+   "group": "AI Marketing+",
+   "row": "E-maily zákazníkom",
+   "name": "E-maily zákazníkom",
+   "short": "E-mail zákazníkom aj s návrhom textu stránky.",
+   "lead": "AI napíše e-mail pre vašich zákazníkov a návrh textu stránky, na ktorú vedie. Po vašom schválení e-mail pošleme na adresy, ktoré vložíte.",
+   "ai": [
+    "Navrhne tému podľa vášho webu, alebo použije vašu.",
+    "Napíše predmet, e-mail a návrh textu stránky s ponukou.",
+    "Po schválení e-mail odošle na vložené adresy s odkazom na odhlásenie."
+   ],
+   "you": "Text skontrolujete, vložíte adresy a odošlete v appke.",
+   "benefits": [
+    [
+     "Pravidelný kontakt so zákazníkmi",
+     "Zákazníci o vás počujú aj vtedy, keď práve nič neobjednávajú."
+    ],
+    [
+     "Návrh textu stránky s ponukou ku každému e-mailu",
+     "K e-mailu dostanete aj text stránky, na ktorú môžete zákazníka poslať."
+    ],
+    [
+     "Odkaz na odhlásenie v každom e-maile",
+     "Kto e-maily nechce, odhlási sa sám a vy to nemusíte strážiť."
+    ]
+   ],
+   "demo": {
+    "title": "E-mail zákazníkom",
+    "body": "Predmet: Servis ešte pred zimou\nDobrý deň, vykurovacia sezóna sa blíži. Ozvite sa nám a dohodneme termín kontroly.\n\nOdhlásiť z odberu",
+    "approve": true,
+    "heading": "Ako bude vyzerať schválenie",
+    "sub": "Službu pripravujeme. Po spustení si výstup najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Koľko kontaktov môžem mať?",
+     "Jednou rozosielkou pošlete e-mail najviac na 100 adries."
+    ],
+    [
+     "Odkiaľ vezmem odberateľov?",
+     "Z vášho zoznamu zákazníkov, ktorí vám dali súhlas."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "Čo ak nič neschválim?",
+     "Bez vášho schválenia sa nič nezverejní ani neodošle."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "google-profile": {
+   "group": "AI Marketing+",
+   "row": "Novinky na Google profile",
+   "name": "Novinky na Google profile",
+   "short": "Príspevky na váš profil na Mapách.",
+   "lead": "AI pripravuje príspevky pre váš profil na Google Mapách a po schválení ich zverejní, aby bol profil aktívny.",
+   "ai": [
+    "Vychádza z vášho webu a témy, ktorú zadáte.",
+    "Pripraví text príspevku s výzvou na akciu.",
+    "Po schválení ho zverejní na Mapách."
+   ],
+   "you": "Príspevky schválite v appke.",
+   "benefits": [
+    [
+     "Lepšia pozícia na Mapách",
+     "Váš profil na Mapách pôsobí živo a aktuálne."
+    ],
+    [
+     "Text pripravený za vás",
+     "Nemusíte vymýšľať, čo na profil napísať."
+    ],
+    [
+     "Pravidelná aktivita, ktorú Google oceňuje",
+     "Zákazník na profile vidí čerstvé informácie o tom, čo ponúkate."
+    ]
+   ],
+   "demo": {
+    "title": "Príspevok na Google profil firmy",
+    "body": "Pred zimou si naplánujte kontrolu kotla. Radi vám potvrdíme termín.\nTlačidlo: Zavolať",
+    "approve": true,
+    "heading": "Ako bude vyzerať schválenie",
+    "sub": "Službu pripravujeme. Po spustení si výstup najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Potrebujem mať profil založený?",
+     "Ak ho nemáte, pomôžeme vám ho založiť a overiť."
+    ],
+    [
+     "Odpovedá AI aj na recenzie?",
+     "Zatiaľ nie. Odpovede na recenzie nepripravujeme; v AI Business+ je len žiadosť o recenziu pre vášho zákazníka."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "Čo ak nič neschválim?",
+     "Bez vášho schválenia sa nič nezverejní ani neodošle."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "push": {
+   "group": "AI Marketing+",
+   "row": "Upozornenia z webu",
+   "name": "Upozornenia z webu",
+   "short": "Akcia príde návštevníkom rovno na obrazovku.",
+   "lead": "Návštevníci webu si môžu zapnúť upozornenia. AI im pošle krátku správu o akcii alebo novinke, ktorá sa zobrazí priamo v telefóne či počítači.",
+   "ai": [
+    "Na web pridá jemnú ponuku zapnúť upozornenia.",
+    "Napíše krátku správu o akcii alebo novinke.",
+    "Po schválení ju pošle všetkým odberateľom."
+   ],
+   "you": "Správu schválite jedným klikom.",
+   "benefits": [
+    [
+     "Okamžitý dosah bez e-mailu",
+     "Správu pošlete aj ľuďom, ktorí vám e-mail nenechali."
+    ],
+    [
+     "Ideálne na akcie a novinky",
+     "Akcia alebo novinka sa ukáže priamo na obrazovke odberateľa."
+    ],
+    [
+     "Bez nákladov na reklamu",
+     "Za zobrazenie správy neplatíte reklamnej sieti."
+    ]
+   ],
+   "demo": {
+    "title": "Upozornenie v telefóne",
+    "body": "Vaša firma · teraz\nJesenné termíny servisu sú otvorené. Ťuknite a vyberte si deň.",
+    "approve": true,
+    "heading": "Ako bude vyzerať schválenie",
+    "sub": "Službu pripravujeme. Po spustení si výstup najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Musia si to ľudia zapnúť?",
+     "Áno, upozornenia dostanú len tí, ktorí s nimi súhlasili."
+    ],
+    [
+     "Funguje to na mobile?",
+     "Áno, na Androide aj na novších iPhonoch."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "Čo ak nič neschválim?",
+     "Bez vášho schválenia sa nič nezverejní ani neodošle."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "invoicing": {
+   "group": "AI Business+",
+   "row": "Výzvy na úhradu",
+   "name": "Výzvy na úhradu",
+   "short": "AI pripraví text výzvy na platbu, vy ju skontrolujete a odošlete; od balíka Business idú upomienky samy.",
+   "lead": "AI pripraví text výzvy na platbu podľa vášho zadania. Vy ho skontrolujete a odošlete zákazníkovi. Od balíka Business: ak zadáte splatnosť a zapnete upomienky, posielajú sa automaticky, kým neoznačíte platbu ako uhradenú.",
+   "ai": [
+    "Pripraví text výzvy na platbu podľa vášho zadania.",
+    "Po vašom schválení ju pošle zákazníkovi e-mailom.",
+    "Pri zapnutých upomienkach pošle pripomienku pred splatnosťou a po nej, kým platbu neoznačíte ako uhradenú."
+   ],
+   "you": "Zadáte, čo zákazník dlhuje, skontrolujete text, odošlete a po zaplatení platbu označíte ako uhradenú.",
+   "benefits": [
+    [
+     "Žiadna zabudnutá platba",
+     "Pri zapnutých upomienkach sa na termín nemusíte pamätať sami."
+    ],
+    [
+     "Upomienky bez písania",
+     "Od balíka Business nemusíte zdvorilú pripomienku vymýšľať ani posielať ručne."
+    ],
+    [
+     "Prehľad odoslaných výziev na jednom mieste",
+     "Na jednom mieste vidíte, čo ste poslali a čo je označené ako uhradené."
+    ]
+   ],
+   "demo": {
+    "title": "Výzva na platbu · e-mail",
+    "body": "Predmet: Výzva na platbu za servis\nDobrý deň, posielame výzvu na platbu za vykonané práce.\nSuma: [suma] · Splatnosť: [dátum]",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Výstup si najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Je to faktúra alebo daňový doklad?",
+     "Nie. Je to e-mail s výzvou na platbu, nevystavuje faktúru ani nenahrádza účtovníctvo. Faktúry si vystavujete vo svojom fakturačnom systéme."
+    ],
+    [
+     "Zistí AI sama, že zákazník zaplatil?",
+     "Nie. Úhradu označíte vy v appke a tým sa upomienky zastavia."
+    ],
+    [
+     "Čo sa stane, keď správu neschválim?",
+     "Nič neodíde. Koncept čaká v appke, kým ho odošlete alebo zamietnete."
+    ],
+    [
+     "Z akej adresy správa zákazníkovi príde?",
+     "Z našej e-mailovej adresy s vaším menom. Keď zákazník odpíše, odpoveď príde vám."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ]
+   ]
+  },
+  "reminders": {
+   "group": "AI Business+",
+   "row": "Pripomienky a upomienky",
+   "name": "Pripomienky a upomienky",
+   "short": "Potvrdenia a upomienky pripravené za vás.",
+   "lead": "AI pripraví potvrdenie zákazky či termínu alebo zdvorilú upomienku platby a po vašom schválení ju pošle zákazníkovi. Pri výzvach na platbu so splatnosťou môžete zapnúť automatické pripomienky.",
+   "ai": [
+    "Pripraví potvrdenie objednávky alebo termínu z vašich podkladov.",
+    "Pri zapnutom automate pripomenie výzvu na platbu pred splatnosťou.",
+    "Po splatnosti pošle upomienku po 3 dňoch a ešte jednu po 7 dňoch."
+   ],
+   "you": "Správu skontrolujete a odošlete. Automatické pripomienky si zapnete pri konkrétnej výzve.",
+   "benefits": [
+    [
+     "Menej zabudnutých platieb",
+     "Na neuhradenú výzvu sa zákazníkovi pripomeniete aj vtedy, keď na to nemáte čas."
+    ],
+    [
+     "Menej nepríjemných telefonátov",
+     "Nepríjemné pripomínanie vybaví zdvorilá správa namiesto hovoru."
+    ],
+    [
+     "Zdvorilý tón, ktorý chráni vzťah so zákazníkom",
+     "Zákazník dostane slušnú správu, ktorá ho neobviňuje."
+    ]
+   ],
+   "demo": {
+    "title": "Upomienka · po splatnosti",
+    "body": "Dobrý deň, dovoľujeme si pripomenúť platbu za servis so splatnosťou [dátum]. Ak ste už zaplatili, ďakujeme a správu prosím ignorujte.",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Výstup si najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Nebude to pôsobiť neosobne?",
+     "Potvrdenia a ručné upomienky píše AI podľa vašich podkladov a pred odoslaním ich vidíte. Automatické pripomienky majú pevný zdvorilý text a chodia v mene vašej firmy."
+    ],
+    [
+     "Dá sa upomienka zastaviť?",
+     "Áno, automatické pripomienky pri konkrétnej výzve zastavíte. Po označení výzvy ako zaplatenej sa už neposielajú."
+    ],
+    [
+     "Odíde niečo bez môjho schválenia?",
+     "Potvrdenia a ručné upomienky nie. Samy idú len automatické pripomienky pri výzve, pri ktorej ste ich zapli."
+    ],
+    [
+     "Z akej adresy správa zákazníkovi príde?",
+     "Z našej e-mailovej adresy s vaším menom. Keď zákazník odpíše, odpoveď príde vám."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ]
+   ],
+   "cmp": {
+    "tool": "Paidnice",
+    "url": "https://www.paidnice.com/pricing",
+    "text": "Samostatný nástroj na upomienky, napríklad Paidnice, stojí od 59 € mesačne."
+   }
+  },
+  "web-chat": {
+   "group": "AI Business+",
+   "row": "Chat na webe 24/7",
+   "name": "Chat na webe 24/7",
+   "short": "Odpovedá zákazníkom aj v noci a cez víkend.",
+   "lead": "AI chat na vašom webe odpovedá na bežné otázky v tóne vašej firmy. Keď treba vás, pošle vám správu s kontaktom.",
+   "ai": [
+    "Odpovedá na otázky o službách, cenách a termínoch.",
+    "Zozbiera kontakt, keď sa zákazník chce objednať.",
+    "Zložitejšie otázky pošle vám."
+   ],
+   "you": "Dostanete správu, keď treba vašu odpoveď.",
+   "benefits": [
+    [
+     "Odpoveď hneď, aj o polnoci",
+     "Zákazník dostane odpoveď aj vtedy, keď spíte alebo pracujete."
+    ],
+    [
+     "Viac dopytov z tých istých návštev",
+     "Kto sa chce objednať, môže nechať kontakt hneď a nemusí prísť znova."
+    ],
+    [
+     "Menej opakovaných otázok v telefóne",
+     "Na bežné otázky odpovie chat a vám zostanú tie, ktoré potrebujú vás."
+    ]
+   ],
+   "demo": {
+    "title": "Chat na webe",
+    "body": "Zákazník: Prídete aj v sobotu?\n\nAI: Podľa údajov na webe pracujeme v sobotu dopoludnia. Nechajte mi kontakt a termín vám potvrdíme.",
+    "approve": false,
+    "heading": "Takto vyzerá výstup",
+    "sub": "Takto si môžete predstaviť, čo od služby dostanete."
+   },
+   "faq": [
+    [
+     "Odkiaľ chat vie odpovede?",
+     "Z vášho webu a podkladov, ktoré mu dáte. Nevymýšľa si ceny ani termíny."
+    ],
+    [
+     "Čo je rozhovor?",
+     "Jedna konverzácia s jedným návštevníkom, bez ohľadu na počet správ."
+    ],
+    [
+     "Ako dostanem chat na svoj web?",
+     "V appke chat zapnete, doplníte, čo má vedieť, a na web vložíte jeden riadok kódu, ktorý vám appka ukáže."
+    ],
+    [
+     "Vie zákazník, že mu odpovedá AI?",
+     "Áno, chat na to upozorňuje. Odpovede môžu byť nepresné, preto udržiavajte podklady aktuálne."
+    ],
+    [
+     "V akých jazykoch je okno chatu?",
+     "Tlačidlá a úvodná správa okna chatu sú v slovenčine, češtine, nemčine a angličtine."
+    ]
+   ],
+   "cmp": {
+    "tool": "Chatbase",
+    "url": "https://www.chatbase.com/pricing",
+    "text": "Samostatný AI chat na web, napríklad Chatbase, má platený program od 32 $ mesačne pri ročnej platbe."
+   }
+  },
+  "owner-report": {
+   "group": "AI Business+",
+   "row": "Týždenný prehľad majiteľa",
+   "name": "Týždenný prehľad majiteľa",
+   "short": "Čísla o webe a správach raz týždenne.",
+   "lead": "Každý pondelok dostanete e-mailom súhrn za 7 dní: koľko správ systém pripravil a odoslal, koľko výziev na platbu je zaplatených a otvorených a koľko bolo návštevníkov a dopytov z webu.",
+   "ai": [
+    "Zozbiera čísla o správach, výzvach na platbu a webe za týždeň.",
+    "Zhrnie ich do krátkeho e-mailu.",
+    "Pošle prehľad e-mailom v pondelok ráno."
+   ],
+   "you": "Prečítate si ho pri káve.",
+   "benefits": [
+    [
+     "Čísla na rozhodovanie",
+     "Pri rozhodovaní sa opriete o čísla, nie o pocit."
+    ],
+    [
+     "Vidíte, čo AI reálne robí",
+     "V jednom e-maile máte, čo sa za týždeň pripravilo a odoslalo."
+    ],
+    [
+     "Bez otvárania tabuliek",
+     "Súhrn príde sám, nemusíte ho nikde skladať."
+    ]
+   ],
+   "demo": {
+    "title": "E-mail v pondelok · týždeň v skratke",
+    "body": "Pripravené a odoslané správy\nVýzvy na platbu: zaplatené a otvorené\nNávštevníci webu a dopyty",
+    "approve": false,
+    "heading": "Ako bude vyzerať výstup",
+    "sub": "Službu pripravujeme. Takto si môžete predstaviť, čo od nej budete dostávať."
+   },
+   "faq": [
+    [
+     "V ktorý deň prehľad chodí?",
+     "V pondelok ráno."
+    ],
+    [
+     "Komu prehľad príde?",
+     "Na e-mail vášho účtu."
+    ],
+    [
+     "Kedy bude služba dostupná?",
+     "Zatiaľ ju pripravujeme. Termín zverejníme, až keď ju overíme na reálnych weboch."
+    ],
+    [
+     "Platím za ňu niečo vopred?",
+     "Nedoplácate za ňu nič navyše. Je súčasťou ceny balíka a sprístupníme ju po spustení."
+    ],
+    [
+     "V ktorom balíku bude?",
+     "Ukazuje to tabuľka „V ktorom balíku“ na tejto stránke. Rozdelenie sa môže pri spustení ešte upresniť."
+    ]
+   ]
+  },
+  "quotes": {
+   "group": "AI Business+",
+   "row": "Cenové ponuky",
+   "name": "Cenové ponuky",
+   "short": "Vložíte dopyt, AI pripraví ponuku na kontrolu.",
+   "lead": "Vložíte dopyt zákazníka a AI pripraví návrh cenovej ponuky. Ceny berie len z vášho zadania alebo z textu vášho webu, inak nechá miesto na doplnenie. Vy ju skontrolujete a odošlete.",
+   "ai": [
+    "Z dopytu vyberie, čo zákazník chce.",
+    "Ceny doplní len z vášho zadania alebo z textu vášho webu.",
+    "Chýbajúce ceny nechá na doplnenie alebo pripraví otázky pre zákazníka."
+   ],
+   "you": "Dopyt vložíte, ponuku skontrolujete, doplníte ceny a odošlete.",
+   "benefits": [
+    [
+     "Ponuka za pár minút",
+     "Zákazníkovi môžete odpovedať, kým na dopyt ešte myslí."
+    ],
+    [
+     "Žiadne vymyslené ceny",
+     "V ponuke nie sú sumy, ktoré ste nezadali vy ani váš web."
+    ],
+    [
+     "Menej písania, viac času na prácu",
+     "Dostanete rozpísaný návrh a už ho len skontrolujete a doplníte."
+    ]
+   ],
+   "demo": {
+    "title": "Cenová ponuka · návrh",
+    "body": "Dopyt: výmena batérie v kúpeľni\n1. Demontáž starej batérie: [cena na doplnenie]\n2. Montáž novej batérie: [cena na doplnenie]\n3. Doprava: [cena na doplnenie]",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Výstup si najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Čo ak dopyt nie je jasný?",
+     "AI pripraví doplňujúce otázky pre zákazníka namiesto ponuky."
+    ],
+    [
+     "Odkiaľ berie ceny?",
+     "Z textu, ktorý zadáte, a z textu vášho webu. Ak cenu nenájde, nechá ju na vás."
+    ],
+    [
+     "Čo sa stane, keď správu neschválim?",
+     "Nič neodíde. Koncept čaká v appke, kým ho odošlete alebo zamietnete."
+    ],
+    [
+     "Z akej adresy správa zákazníkovi príde?",
+     "Z našej e-mailovej adresy s vaším menom. Keď zákazník odpíše, odpoveď príde vám."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ]
+   ],
+   "cmp": {
+    "tool": "Better Proposals",
+    "url": "https://betterproposals.io/pricing",
+    "text": "Samostatný nástroj na cenové ponuky, napríklad Better Proposals, stojí pre jedného používateľa od 19 $ mesačne pri mesačnej platbe (13 $ pri ročnej)."
+   }
+  },
+  "reviews": {
+   "group": "AI Business+",
+   "row": "Žiadosti o recenzie na Googli",
+   "name": "Žiadosti o recenzie na Googli",
+   "short": "Zadáte zákazníka, AI pripraví žiadosť o recenziu.",
+   "lead": "Zadáte meno a e-mail zákazníka a AI pripraví žiadosť o recenziu na Google. Vy ju skontrolujete, schválite a odošlete.",
+   "ai": [
+    "Pripraví krátku, slušnú žiadosť o recenziu.",
+    "Odkaz na recenziu vezme z vášho zadania alebo z webu.",
+    "Po vašom schválení ju pošle zákazníkovi e-mailom."
+   ],
+   "you": "Zadáte zákazníka, doplníte odkaz na recenziu, skontrolujete text a odošlete.",
+   "benefits": [
+    [
+     "Viac recenzií bez zdĺhavého písania",
+     "Máte pripravenú slušnú žiadosť, takže ju neodkladáte."
+    ],
+    [
+     "Zákazník dostane odkaz priamo do e-mailu",
+     "Zákazník nemusí hľadať, kam recenziu napísať."
+    ],
+    [
+     "Nič nepošle bez vášho schválenia",
+     "Sami vyberáte, koho a kedy o recenziu poprosíte."
+    ]
+   ],
+   "demo": {
+    "title": "Žiadosť o recenziu",
+    "body": "Dobrý deň, ďakujeme za objednávku. Ak máte chvíľu, napíšte nám prosím, ako ste boli spokojní:\n[odkaz na recenziu]",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Výstup si najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Zisťuje AI spokojnosť zákazníka?",
+     "Nie. Žiadosť posielate vy vybraným zákazníkom, nič sa nefiltruje."
+    ],
+    [
+     "Je to v súlade s pravidlami Googlu?",
+     "Každý zákazník môže napísať recenziu a nikoho neodmeňujeme."
+    ],
+    [
+     "Komu smiem žiadosť poslať?",
+     "Len ľuďom, ktorým ju posielať smiete, napríklad vlastným zákazníkom po zákazke. Nie ako nevyžiadanú reklamu."
+    ],
+    [
+     "Čo sa stane, keď správu neschválim?",
+     "Nič neodíde. Koncept čaká v appke, kým ho odošlete alebo zamietnete."
+    ],
+    [
+     "Z akej adresy správa zákazníkovi príde?",
+     "Z našej e-mailovej adresy s vaším menom. Keď zákazník odpíše, odpoveď príde vám."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ]
+   ],
+   "cmp": {
+    "tool": "Whitespark Reputation Builder",
+    "url": "https://whitespark.ca/reputation-builder/",
+    "text": "Samostatný nástroj na získavanie recenzií, napríklad Whitespark Reputation Builder, stojí od 79 $ mesačne za jednu prevádzku."
+   }
+  },
+  "onboarding": {
+   "group": "AI Business+",
+   "row": "Uvítanie nového klienta",
+   "name": "Uvítanie nového klienta",
+   "short": "Zadáte nového zákazníka, AI pripraví uvítaciu správu.",
+   "lead": "Zadáte meno a e-mail nového zákazníka a AI pripraví uvítaciu správu. Vy ju skontrolujete, schválite a odošlete.",
+   "ai": [
+    "Pripraví uvítaciu správu pre nového zákazníka.",
+    "Po vašom schválení ju pošle zákazníkovi e-mailom.",
+    "Odpovede zákazníka prídu priamo vám."
+   ],
+   "you": "Zadáte zákazníka, skontrolujete text a odošlete.",
+   "benefits": [
+    [
+     "Profesionálny prvý dojem",
+     "Nový zákazník dostane slušnú správu hneď na začiatku spolupráce."
+    ],
+    [
+     "Uvítanie za pár minút",
+     "Text nepíšete od nuly, len ho skontrolujete."
+    ],
+    [
+     "Nič nepošle bez vášho schválenia",
+     "Máte istotu, že zákazníkovi neodíde nič, čo ste nevideli."
+    ]
+   ],
+   "demo": {
+    "title": "Uvítacia správa",
+    "body": "Dobrý deň, vitajte medzi našimi zákazníkmi. Ak budete mať otázku, stačí odpísať na tento e-mail.",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Výstup si najprv pozriete a až potom rozhodnete, či pôjde ďalej."
+   },
+   "faq": [
+    [
+     "Zistí AI nového zákazníka sama?",
+     "Nie. Meno a e-mail zadáte vy."
+    ],
+    [
+     "Pripomína AI chýbajúce podklady?",
+     "Nie. Uvítaciu správu pripraví a odošle sa len po vašom schválení."
+    ],
+    [
+     "Čo sa stane, keď správu neschválim?",
+     "Nič neodíde. Koncept čaká v appke, kým ho odošlete alebo zamietnete."
+    ],
+    [
+     "Z akej adresy správa zákazníkovi príde?",
+     "Z našej e-mailovej adresy s vaším menom. Keď zákazník odpíše, odpoveď príde vám."
+    ],
+    [
+     "Komu sa správy posielajú počas skúšky?",
+     "Počas skúšobnej verzie sa správy posielajú len na váš vlastný e-mail, takže k zákazníkom nič neodíde."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ]
+   ]
+  },
+  "daily-brief": {
+   "group": "AI Business+",
+   "row": "Denný prehľad: komu sa ozvať",
+   "name": "Denný prehľad: komu sa ozvať",
+   "short": "Ráno e-mail s neuhradenými výzvami a novými dopytmi.",
+   "lead": "V pracovné dni ráno dostanete e-mail, ak je čo riešiť: neuhradené výzvy, čakajúce koncepty, odoslané upomienky a nové dopyty z webu s kontaktom.",
+   "ai": [
+    "Zoberie neuhradené výzvy po splatnosti.",
+    "Pridá koncepty, ktoré čakajú na vaše schválenie, a odoslané upomienky.",
+    "Doplní nové dopyty z webu, na ktoré ste zatiaľ nereagovali."
+   ],
+   "you": "Prečítate si ho a viete, komu sa ozvať.",
+   "benefits": [
+    [
+     "Nič vám neujde",
+     "Neuhradené výzvy a nové dopyty máte pred sebou na začiatku dňa."
+    ],
+    [
+     "Pár riadkov na jedno prečítanie",
+     "Prečítate ho rýchlo a môžete začať pracovať."
+    ],
+    [
+     "Žiadne zbytočné e-maily",
+     "Keď nie je čo riešiť, schránku vám nezapĺňame."
+    ]
+   ],
+   "demo": {
+    "title": "Ranný e-mail · komu sa ozvať",
+    "body": "Po splatnosti: výzva na platbu za servis kotla\nČaká na schválenie: cenová ponuka\nNový dopyt z webu s kontaktom",
+    "approve": false,
+    "heading": "Takto vyzerá výstup",
+    "sub": "Takto si môžete predstaviť, čo od služby dostanete."
+   },
+   "faq": [
+    [
+     "Príde e-mail aj vtedy, keď nie je čo riešiť?",
+     "Nie, posiela sa len keď je čo uviesť."
+    ],
+    [
+     "Kedy príde?",
+     "Ráno v pracovné dni; čas zatiaľ nenastavujete."
+    ],
+    [
+     "Zistí systém sám, že zákazník zaplatil?",
+     "Nie. Úhrady v banke nekontrolujeme, platbu označíte v appke vy."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ],
+    [
+     "Dostanem peniaze späť, ak mi to nesadne?",
+     "Ak do 14 dní od prvej platby predplatné zrušíte alebo od zmluvy odstúpite, vrátime vám celú prvú platbu."
+    ]
+   ]
+  }
+ }
+}
