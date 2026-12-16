@@ -17,22 +17,30 @@ img{display:block;max-width:100%}a{color:inherit}h1,h2,h3,p,ul,ol{margin:0;paddi
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--m);color:#021413;font:700 16px var(--b);text-decoration:none}
 .btn:hover{background:#fff}a:focus-visible,summary:focus-visible{outline:2px solid var(--m);outline-offset:3px}
 .ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.ghost:hover{background:var(--w);color:var(--k)}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px var(--gut)}
+header{position:relative;z-index:20;display:flex;align-items:center;gap:22px;padding:18px var(--gut)}
+header nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-weight:600;font-size:15px}header nav>a{text-decoration:none;opacity:.85}header nav>a:hover{opacity:1}
 .lg{display:flex;align-items:center;gap:12px;font:700 27px/1 var(--b);text-decoration:none;letter-spacing:-.02em}.lg img{width:42px;height:42px}
 header .btn{min-height:44px;padding:0 20px;font-size:15px}
 section{padding:clamp(56px,8vw,120px) var(--gut)}
 section h2{font-size:clamp(40px,6vw,96px);margin-bottom:clamp(24px,3vw,44px)}
-.hero{padding-top:clamp(28px,5vw,72px)}
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(76vh,720px)}
+.ht{padding:clamp(28px,4vw,64px) 0 clamp(40px,5vw,72px) var(--gut);align-self:center;position:relative;z-index:1}
+.hv{position:relative;overflow:hidden;min-height:340px}
+.hv img,.end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hv::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--k),rgba(3,11,12,0) 34%),linear-gradient(0deg,var(--k),rgba(3,11,12,0) 20%)}
 .back{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-weight:600;font-size:14px;color:var(--m);margin-bottom:22px}
 .chip{border:1px solid currentColor;border-radius:999px;padding:3px 12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-h1{font-size:clamp(46px,8vw,132px);max-width:1200px}
+h1{font-size:clamp(42px,5.4vw,100px)}
 .lead{max-width:640px;font-size:clamp(17px,1.5vw,21px);color:#d5e2de;margin:24px 0 30px}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
-.ben{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:clamp(44px,6vw,80px)}
-.ben li{border-top:1px solid rgba(238,243,239,.22);padding-top:18px}.ben b{display:block;font-size:19px;margin-bottom:6px}.ben span{color:var(--g)}
+.ben{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,48px) clamp(28px,5vw,80px);counter-reset:b}
+.ben li{counter-increment:b;border-top:1px solid rgba(238,243,239,.22);padding-top:18px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+.ben li::before{content:counter(b,decimal-leading-zero);font:400 34px/1 var(--d);color:var(--m);grid-row:span 3}
+.ben b{font-size:clamp(19px,1.7vw,24px);line-height:1.25}.ben span{color:#b6c8c3}.ben a{font-size:13px;color:var(--g);text-underline-offset:3px}.ben a:hover{color:var(--m)}
+.bn{margin-top:26px;font-size:13px;color:var(--g);max-width:760px}
 .light{background:var(--w);color:var(--k)}
 .how{display:grid;grid-template-columns:2fr 1fr;gap:clamp(28px,5vw,80px)}
-.how h3{font:700 14px var(--b);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.how h3{display:flex;align-items:center;gap:10px;font:700 14px var(--b);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}.how h3 img{width:26px;height:26px}
 .how ol{counter-reset:s}.how ol li{counter-increment:s;display:flex;gap:18px;padding:18px 0;border-top:1px solid rgba(3,11,12,.18);font-size:19px}
 .how ol li::before{content:counter(s,decimal-leading-zero);font:400 30px/1 var(--d)}
 .you{background:var(--m);padding:28px;align-self:start;font-size:19px}
@@ -51,25 +59,41 @@ h1{font-size:clamp(46px,8vw,132px);max-width:1200px}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-weight:700;font-size:19px}
 .faq summary::after{content:"+";color:var(--m)}.faq details[open] summary::after{content:"–"}.faq details p{padding:0 0 22px;color:#b6c8c3}
 .more{display:flex;flex-wrap:wrap;gap:12px}
-.end{background:var(--m);color:#021413}.end h2{margin-bottom:16px}.end p{margin-bottom:28px;font-size:19px}.end .btn{background:#021413;color:var(--w)}
+.end{position:relative;overflow:hidden;min-height:min(70vh,620px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.end>img{object-position:74% 50%}
+.end::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(3,11,12,.86),rgba(3,11,12,0) 62%)}.end>*:not(img){position:relative;z-index:2}
+.end h2{margin-bottom:16px}.end p{margin-bottom:28px;font-size:19px}
 footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;flex-direction:column;gap:14px}footer nav{display:flex;gap:20px;flex-wrap:wrap}
-@media(max-width:820px){.ben,.how,.two{grid-template-columns:minmax(0,1fr)}.pk li{padding:18px 10px}header .lg{font-size:23px}}
-</style>
+@media(max-width:820px){.ben,.how,.two,.hero{grid-template-columns:minmax(0,1fr)}
+.hv{order:-1;height:42vh;min-height:250px}.hv::after{background:linear-gradient(0deg,var(--k),rgba(3,11,12,0) 46%)}.ht{padding:0 var(--gut) 44px;margin-top:-34px}
+header nav>a{display:none}header{gap:12px}.end>img{object-position:78% 50%}.end::before{background:linear-gradient(0deg,rgba(3,11,12,.9),rgba(3,11,12,.25))}.end{justify-content:flex-end}.pk li{padding:18px 10px}header .lg{font-size:23px}}
+.dd summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;opacity:.85}.dd summary::-webkit-details-marker{display:none}.dd[open] summary,.dd summary:hover{opacity:1}
+.dd summary::after{content:"";width:7px;height:7px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg)}
+.ddp{position:absolute;top:100%;right:var(--gut);width:min(900px,calc(100vw - 2*var(--gut)));max-height:calc(100vh - 110px);overflow:auto;background:#071517;color:#eef3ef;border:1px solid rgba(238,243,239,.16);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:.8fr 1.2fr 1.2fr;gap:28px;box-shadow:0 30px 80px rgba(0,0,0,.55);font-weight:500}
+.ddp b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}.ddp b a{color:#5eead4;text-decoration:none}
+.ddp div>a{display:block;padding:6px 0;text-decoration:none;font-size:15px;opacity:1}.ddp div>a:hover{color:#5eead4}.ddp i,.ms i{font-style:normal;font-size:11px;color:#8ea5a0;margin-left:8px;white-space:nowrap}
+@media(max-width:820px){.ddp{grid-template-columns:minmax(0,1fr);gap:18px}}</style>
 </head>
 <body>
-<header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať</a></header>
+<header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><nav><details class="dd"><summary>Služby</summary><div class="ddp"><div><b><a href="/#web">AI Web+</a></b><a href="/sluzby/insights/">Prehľad návštevnosti a dopytov</a></div><div><b><a href="/#marketing">AI Marketing+</a></b><a href="/sluzby/social-posts/">Príspevky na sociálne siete <i>pripravujeme</i></a><a href="/sluzby/blog/">Články na blog</a><a href="/sluzby/seo/">Technické SEO a rýchlosť <i>pripravujeme</i></a><a href="/sluzby/geo/">Viditeľnosť v AI vyhľadávačoch <i>pripravujeme</i></a><a href="/sluzby/newsletter/">E-maily zákazníkom <i>pripravujeme</i></a><a href="/sluzby/google-profile/">Novinky na Google profile <i>pripravujeme</i></a><a href="/sluzby/push/">Upozornenia z webu <i>pripravujeme</i></a></div><div><b><a href="/#business">AI Business+</a></b><a href="/sluzby/invoicing/">Výzvy na úhradu</a><a href="/sluzby/reminders/">Pripomienky a upomienky</a><a href="/sluzby/web-chat/">Chat na webe 24/7</a><a href="/sluzby/owner-report/">Týždenný prehľad majiteľa <i>pripravujeme</i></a><a href="/sluzby/quotes/">Cenové ponuky</a><a href="/sluzby/reviews/">Žiadosti o recenzie na Googli</a><a href="/sluzby/onboarding/">Uvítanie nového klienta</a><a href="/sluzby/daily-brief/">Denný prehľad: komu sa ozvať</a></div></div></details><a href="/#cennik">Cenník</a><a href="https://mintyrobot.com/signin">Prihlásiť sa</a></nav><a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať</a></header>
 <main>
 <section class="hero">
-  <div class="back"><a href="/#sluzby">← Všetky služby</a><span>AI Business+</span></div>
-  <h1 class="d">Žiadosti o recenzie na Googli</h1>
-  <p class="lead">Zadáte meno a e-mail zákazníka a AI pripraví žiadosť o recenziu na Google. Vy ju skontrolujete, schválite a odošlete.</p>
-  <div class="acts"><a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik">Cenník</a></div>
-  <ul class="ben"><li><b>Viac recenzií bez zdĺhavého písania</b><span>Máte pripravenú slušnú žiadosť, takže ju neodkladáte.</span></li><li><b>Zákazník dostane odkaz priamo do e-mailu</b><span>Zákazník nemusí hľadať, kam recenziu napísať.</span></li><li><b>Nič nepošle bez vášho schválenia</b><span>Sami vyberáte, koho a kedy o recenziu poprosíte.</span></li></ul>
+  <div class="ht">
+    <div class="back"><a href="/#sluzby">← Všetky služby</a><span>AI Business+</span></div>
+    <h1 class="d">Žiadosti o recenzie na Googli</h1>
+    <p class="lead">Zadáte meno a e-mail zákazníka a AI pripraví žiadosť o recenziu na Google. Vy ju skontrolujete, schválite a odošlete.</p>
+    <div class="acts"><a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik">Cenník</a></div>
+  </div>
+  <div class="hv"><img src="/sluzby/img/business-1400.webp" srcset="/sluzby/img/business-760.webp 760w, /sluzby/img/business-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="AI robot Yanify pri práci" fetchpriority="high" style="object-position:14% 50%"></div>
+</section>
+<section>
+  <h2 class="d">Čo vám to prinesie</h2>
+  <ul class="ben"><li><b>Recenzie pomáhajú ľuďom rozhodnúť sa</b><span>Google uvádza, že recenzie pomáhajú firme vyniknúť a dávajú zákazníkom užitočné informácie.</span><a href="https://support.google.com/business/answer/3474122" rel="noopener nofollow" target="_blank">Zdroj: Pomocník Google</a></li><li><b>Môžu pomôcť aj pozícii na Mapách</b><span>Podľa Googlu môže viac recenzií a dobré hodnotenie pomôcť tomu, ako vysoko sa firma zobrazí v miestnom vyhľadávaní.</span><a href="https://support.google.com/business/answer/7091" rel="noopener nofollow" target="_blank">Zdroj: Pomocník Google</a></li><li><b>Zákazník dostane odkaz priamo</b><span>Nemusí hľadať, kam recenziu napísať. Poslať zákazníkovi odkaz odporúča aj Google.</span><a href="https://support.google.com/business/answer/3474122" rel="noopener nofollow" target="_blank">Zdroj: Pomocník Google</a></li><li><b>Slušne a podľa pravidiel</b><span>Žiadosť nič nesľubuje, lebo odmeny za recenzie Google zakazuje. Odíde až po vašom schválení.</span><a href="https://support.google.com/business/answer/3474122" rel="noopener nofollow" target="_blank">Zdroj: Pomocník Google</a></li></ul>
+  <p class="bn">Výsledok závisí od odboru, konkurencie a toho, ako službu využijete. Konkrétne čísla vopred nesľubujeme.</p>
 </section>
 <section class="light">
   <h2 class="d">Ako to funguje</h2>
   <div class="how">
-    <div><h3>Čo urobí AI</h3><ol><li>Pripraví krátku, slušnú žiadosť o recenziu.</li><li>Odkaz na recenziu vezme z vášho zadania alebo z webu.</li><li>Po vašom schválení ju pošle zákazníkovi e-mailom.</li></ol></div>
+    <div><h3><img src="/mark.webp" alt="" width="26" height="26">Čo urobí AI</h3><ol><li>Pripraví krátku, slušnú žiadosť o recenziu.</li><li>Odkaz na recenziu vezme z vášho zadania alebo z webu.</li><li>Po vašom schválení ju pošle zákazníkovi e-mailom.</li></ol></div>
     <div class="you"><h3>Čo urobíte vy</h3><p>Zadáte zákazníka, doplníte odkaz na recenziu, skontrolujete text a odošlete.</p></div>
   </div>
 </section>
@@ -96,6 +120,7 @@ footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;f
   <div class="more"><a class="btn ghost" href="/sluzby/invoicing/">Výzvy na úhradu</a><a class="btn ghost" href="/sluzby/reminders/">Pripomienky a upomienky</a><a class="btn ghost" href="/sluzby/web-chat/">Chat na webe 24/7</a><a class="btn ghost" href="/sluzby/owner-report/">Týždenný prehľad majiteľa</a><a class="btn ghost" href="/sluzby/quotes/">Cenové ponuky</a><a class="btn ghost" href="/sluzby/onboarding/">Uvítanie nového klienta</a><a class="btn ghost" href="/sluzby/daily-brief/">Denný prehľad: komu sa ozvať</a></div>
 </section>
 <section class="end">
+  <img src="/sluzby/img/end-1400.webp" srcset="/sluzby/img/end-760.webp 760w, /sluzby/img/end-1400.webp 1400w" sizes="100vw" width="1400" height="784" alt="AI robot Yanify sedí na streche a pozerá na východ slnka" loading="lazy">
   <h2 class="d">14 dní zadarmo</h2>
   <p>Zrušíte online kedykoľvek.</p>
   <a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať</a>
@@ -105,5 +130,6 @@ footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;f
   <nav><a href="/">Úvod</a><a href="https://mintyrobot.com/legal/terms-sk">Obchodné podmienky</a><a href="https://mintyrobot.com/legal/privacy-sk">Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk">Kontakt</a></nav>
   <p class="op">Prevádzkovateľ: Netova pomoc s. r. o., Karpatské námestie 7770/10A, 831 06 Bratislava. IČO 54 630 649, DIČ 2121741941, IČ DPH SK2121741941. Zapísaná v Obchodnom registri Mestského súdu Bratislava III, oddiel Sro, vložka 161114/B.</p>
 </footer>
+<script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)})</script>
 </body>
 </html>

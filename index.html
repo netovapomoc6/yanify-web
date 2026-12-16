@@ -320,16 +320,25 @@ form.ask input{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.pin{height:100vh!important;--p:.7!important}#say p span{opacity:1}.hint i{animation:none}}
 .pn a{text-underline-offset:3px;text-decoration-color:rgba(94,234,212,.5)}.pn a:hover{color:var(--m)}
-</style>
+/*sl*/.dd summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;opacity:.85}.dd summary::-webkit-details-marker{display:none}.dd[open] summary,.dd summary:hover{opacity:1}
+.dd summary::after{content:"";width:7px;height:7px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg)}
+.ddp{position:absolute;top:100%;right:var(--gut);width:min(900px,calc(100vw - 2*var(--gut)));max-height:calc(100vh - 110px);overflow:auto;background:#071517;color:#eef3ef;border:1px solid rgba(238,243,239,.16);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:.8fr 1.2fr 1.2fr;gap:28px;box-shadow:0 30px 80px rgba(0,0,0,.55);font-weight:500}
+.ddp b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}.ddp b a{color:#5eead4;text-decoration:none}
+.ddp div>a{display:block;padding:6px 0;text-decoration:none;font-size:15px;opacity:1}.ddp div>a:hover{color:#5eead4}.ddp i,.ms i{font-style:normal;font-size:11px;color:#8ea5a0;margin-left:8px;white-space:nowrap}
+@media(max-width:820px){.ddp{grid-template-columns:minmax(0,1fr);gap:18px}}
+header nav{align-items:center}header.rl .dd summary{color:var(--k)}
+#mm .ms summary{font:400 11vw/1.2 var(--d);text-transform:uppercase;cursor:pointer;list-style:none}#mm .ms summary::-webkit-details-marker{display:none}#mm .ms summary::after{content:" +";color:var(--m)}#mm .ms[open] summary::after{content:" –"}
+#mm .ms b{display:block;margin:16px 0 4px;font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--m)}#mm .ms a{display:block;font:600 18px/1.3 var(--b);text-transform:none;padding:7px 0}
+header nav>a,.dd summary{white-space:nowrap}@media(max-width:1060px){header nav>a[href="#appka"],header nav>a[href="#web"],header nav>a[href="#marketing"],header nav>a[href="#business"]{display:none}}/*/sl*/</style>
 </head>
 <body>
 <header id="hd">
   <a class="lg" href="#hero"><img src="mark.webp" alt="" width="42" height="42">Yanify</a>
-  <nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><a href="#appka">Appka</a><a href="#cennik">Cenník</a><a class="in" href="https://mintyrobot.com/signin" data-login>Prihlásiť sa</a></nav>
+  <nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl--><details class="dd"><summary>Služby</summary><div class="ddp"><div><b><a href="#web">AI Web+</a></b><a href="/sluzby/insights/">Prehľad návštevnosti a dopytov</a></div><div><b><a href="#marketing">AI Marketing+</a></b><a href="/sluzby/social-posts/">Príspevky na sociálne siete <i>pripravujeme</i></a><a href="/sluzby/blog/">Články na blog</a><a href="/sluzby/seo/">Technické SEO a rýchlosť <i>pripravujeme</i></a><a href="/sluzby/geo/">Viditeľnosť v AI vyhľadávačoch <i>pripravujeme</i></a><a href="/sluzby/newsletter/">E-maily zákazníkom <i>pripravujeme</i></a><a href="/sluzby/google-profile/">Novinky na Google profile <i>pripravujeme</i></a><a href="/sluzby/push/">Upozornenia z webu <i>pripravujeme</i></a></div><div><b><a href="#business">AI Business+</a></b><a href="/sluzby/invoicing/">Výzvy na úhradu</a><a href="/sluzby/reminders/">Pripomienky a upomienky</a><a href="/sluzby/web-chat/">Chat na webe 24/7</a><a href="/sluzby/owner-report/">Týždenný prehľad majiteľa <i>pripravujeme</i></a><a href="/sluzby/quotes/">Cenové ponuky</a><a href="/sluzby/reviews/">Žiadosti o recenzie na Googli</a><a href="/sluzby/onboarding/">Uvítanie nového klienta</a><a href="/sluzby/daily-brief/">Denný prehľad: komu sa ozvať</a></div></div></details><!--/sl--><a href="#appka">Appka</a><a href="#cennik">Cenník</a><a class="in" href="https://mintyrobot.com/signin" data-login>Prihlásiť sa</a></nav>
   <a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať zadarmo</a>
   <button id="mn" aria-label="Menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button>
 </header>
-<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><a href="#appka">Appka</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a><a class="s" href="https://mintyrobot.com/signin" data-login>Prihlásiť sa do appky</a></div>
+<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl--><details class="ms"><summary>Služby</summary><b>AI Web+</b><a href="/sluzby/insights/">Prehľad návštevnosti a dopytov</a><b>AI Marketing+</b><a href="/sluzby/social-posts/">Príspevky na sociálne siete <i>pripravujeme</i></a><a href="/sluzby/blog/">Články na blog</a><a href="/sluzby/seo/">Technické SEO a rýchlosť <i>pripravujeme</i></a><a href="/sluzby/geo/">Viditeľnosť v AI vyhľadávačoch <i>pripravujeme</i></a><a href="/sluzby/newsletter/">E-maily zákazníkom <i>pripravujeme</i></a><a href="/sluzby/google-profile/">Novinky na Google profile <i>pripravujeme</i></a><a href="/sluzby/push/">Upozornenia z webu <i>pripravujeme</i></a><b>AI Business+</b><a href="/sluzby/invoicing/">Výzvy na úhradu</a><a href="/sluzby/reminders/">Pripomienky a upomienky</a><a href="/sluzby/web-chat/">Chat na webe 24/7</a><a href="/sluzby/owner-report/">Týždenný prehľad majiteľa <i>pripravujeme</i></a><a href="/sluzby/quotes/">Cenové ponuky</a><a href="/sluzby/reviews/">Žiadosti o recenzie na Googli</a><a href="/sluzby/onboarding/">Uvítanie nového klienta</a><a href="/sluzby/daily-brief/">Denný prehľad: komu sa ozvať</a></details><!--/sl--><a href="#appka">Appka</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a><a class="s" href="https://mintyrobot.com/signin" data-login>Prihlásiť sa do appky</a></div>
 <div id="bar"></div>
 
 <section id="hero" class="pin">
@@ -699,5 +708,5 @@ document.getElementById('ask').addEventListener('submit',e=>{
   if(wide())set(0);
 })();
 </script>
-</body>
+<!--sl--><script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)})</script><!--/sl--></body>
 </html>
