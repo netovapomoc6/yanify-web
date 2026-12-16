@@ -64,7 +64,7 @@ h1{font-size:clamp(42px,5.4vw,100px)}
 .pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(238,243,239,.22);border-bottom:1px solid rgba(238,243,239,.22)}
 .pk li{padding:26px clamp(12px,2vw,32px);border-right:1px solid rgba(238,243,239,.22)}.pk li:last-child{border-right:0}
 .pk b{display:block}.pk i{display:block;font-style:normal;font-size:14px;color:var(--g);margin-bottom:16px}.pk strong{display:block;font:400 clamp(22px,2.6vw,40px)/1.15 var(--d);text-transform:uppercase}
-.pk .no strong{color:var(--g)}
+.pk .no strong{color:var(--g)}.pk strong s{text-decoration:none}
 .note{color:var(--g);font-size:14px;margin-top:18px;max-width:760px}
 .cmp{margin-top:36px;border-left:3px solid var(--m);padding-left:20px;max-width:760px;font-size:19px}.cmp a{display:block;margin-top:8px;font-size:14px;color:var(--m)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}.two h2{margin-bottom:18px}.two>div>p{color:#2c3f3b;max-width:440px;font-size:19px}
@@ -83,6 +83,7 @@ footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;f
 .bx{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .bx li{display:flex;flex-direction:column;gap:8px;border:1px solid rgba(238,243,239,.14);border-radius:18px;overflow:hidden;padding:0 0 24px;background:#071517}.bx li::before{content:none}
 .bx .bi{position:relative;aspect-ratio:4/3;overflow:hidden;margin-bottom:8px;background:#010506}.bx .bi img,.bx .bi video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s}.bx li:hover .bi img,.bx li:hover .bi video{transform:scale(1.04)}
+.bx .bi video{position:absolute;inset:0;opacity:0;transition:opacity .35s,transform .7s}.bx .bi video.on{opacity:1}
 .bx .bi::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071517,rgba(7,21,23,0) 55%)}
 .bx em{position:absolute;left:20px;bottom:2px;z-index:1;font:400 58px/1 var(--d);font-style:normal;color:var(--m)}
 .bx b,.bx span,.bx a{padding:0 22px}.bx a{margin-top:auto;padding-top:6px}
@@ -105,7 +106,7 @@ footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;f
 .fs{grid-template-columns:minmax(0,1fr)}.fs li{border-top:0;border-left:2px solid rgba(3,11,12,.16);padding:0 0 30px 26px}.fs li::before{top:0;left:-8px}.fs li:last-child{padding-bottom:0}.fs::after{display:none}.fs i{font-size:64px;margin-bottom:8px}
 .you2{align-items:flex-start;padding:20px}.you2 img{width:44px;height:44px}.mock{transform:none}
 .hv{order:-1;height:42vh;min-height:250px}.hv::after{background:linear-gradient(0deg,var(--k),rgba(3,11,12,0) 46%)}.ht{padding:0 var(--gut) 44px;margin-top:-34px}
-header nav>a{display:none}header{gap:12px}.end>img{object-position:78% 50%}.end::before{background:linear-gradient(0deg,rgba(3,11,12,.9),rgba(3,11,12,.25))}.end{justify-content:flex-end}.pk li{padding:18px 10px}header .lg{font-size:23px}}
+header nav>a{display:none}header{gap:12px}.end>img{object-position:78% 50%}.end::before{background:linear-gradient(0deg,rgba(3,11,12,.9),rgba(3,11,12,.25))}.end{justify-content:flex-end}.pk{grid-template-columns:minmax(0,1fr)}.pk li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px;padding:16px 0;border-right:0;border-top:1px solid rgba(238,243,239,.14)}.pk li:first-child{border-top:0}.pk b{font-size:18px}.pk i{margin:2px 0 0}.pk strong{grid-column:2;grid-row:1/3;text-align:right;font-size:24px}.pk strong span{display:block;white-space:nowrap}.pk strong s{display:none}header .lg{font-size:23px}}
 `;
 
 const GROUPS = [['AI Web+', '/#web'], ['AI Marketing+', '/#marketing'], ['AI Business+', '/#business']];
@@ -174,11 +175,11 @@ function media(id, n) {
   const own = `k-${id}-${n + 1}`;
   const img = existsSync(`sluzby/img/${own}.webp`) ? own : `b${(n % 4) + 1}`;
   return existsSync(`sluzby/img/${own}.mp4`)
-    ? `<video class="kv" muted playsinline preload="none" poster="/sluzby/img/${img}.webp" width="640" height="480" aria-hidden="true"><source src="/sluzby/img/${own}.mp4" type="video/mp4"></video>`
+    ? `<img src="/sluzby/img/${img}.webp" alt="" width="640" height="480" loading="lazy"><video class="kv" muted playsinline preload="none" width="640" height="480" aria-hidden="true"><source src="/sluzby/img/${own}.mp4" type="video/mp4"></video>`
     : `<img src="/sluzby/img/${img}.webp" alt="" width="640" height="480" loading="lazy">`;
 }
 // video v karte: myš = po nabehnutí na kartu, dotyk = raz pri zobrazení; naraz hrá len jedno
-const vidJs = `<script>(()=>{const v=[...document.querySelectorAll('.kv')];if(!v.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const play=x=>{v.forEach(o=>{if(o!==x){o.pause();if(o.currentTime)o.currentTime=0}});x.currentTime=0;x.play().catch(()=>{})};if(matchMedia('(hover:hover)').matches){v.forEach(x=>x.closest('li').addEventListener('pointerenter',()=>play(x)));return}const q=[],next=()=>{if(q.length&&v.every(o=>o.paused||o.ended)){const x=q.shift();io.unobserve(x);play(x)}};const io=new IntersectionObserver(es=>es.forEach(e=>{const t=e.target,i=q.indexOf(t);if(!e.isIntersecting){if(i>-1)q.splice(i,1);return}if(i<0)q.push(t);next()}),{threshold:.7});v.forEach(x=>{io.observe(x);x.addEventListener('ended',next);x.addEventListener('pause',next)})})()</script>`;
+const vidJs = `<script>(()=>{const v=[...document.querySelectorAll('.kv')];if(!v.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const show=x=>{const f=()=>{if(x.currentTime>0){x.classList.add('on');x.removeEventListener('timeupdate',f)}};x.addEventListener('timeupdate',f)};v.forEach(show);const play=x=>{v.forEach(o=>{if(o!==x){o.pause();if(o.currentTime)o.currentTime=0}});if(x.currentTime)x.currentTime=0;x.play().catch(()=>{})};if(matchMedia('(hover:hover)').matches){v.forEach(x=>x.closest('li').addEventListener('pointerenter',()=>play(x)));return}const pre=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){pre.unobserve(e.target);e.target.preload='auto';e.target.load()}}),{rootMargin:'700px 0px'});const q=[],next=()=>{if(q.length&&v.every(o=>o.paused||o.ended)){const x=q.shift();io.unobserve(x);play(x)}};const io=new IntersectionObserver(es=>es.forEach(e=>{const t=e.target,i=q.indexOf(t);if(!e.isIntersecting){if(i>-1)q.splice(i,1);return}if(i<0)q.push(t);next()}),{threshold:.35});v.forEach(x=>{pre.observe(x);io.observe(x);x.addEventListener('ended',next);x.addEventListener('pause',next)})})()</script>`;
 
 for (const id of ids) {
   const s = data.services[id];
@@ -234,7 +235,7 @@ for (const id of ids) {
 </section>
 <section>
   <h2 class="d">V ktorom balíku</h2>
-  <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : esc(value(cells[i]))}</strong></li>`).join('')}</ul>
+  <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : String(value(cells[i])).split(', ').map((x) => `<span>${esc(x)}</span>`).join('<s>, </s>')}</strong></li>`).join('')}</ul>
   <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Službu pripravujeme a sprístupníme ju postupne.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
   ${s.cmp && !soon ? `<div class="cmp">${esc(s.cmp.text)}<a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank">Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
 </section>

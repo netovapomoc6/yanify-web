@@ -329,6 +329,62 @@ form.ask input{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.pin{height:100vh!important;--p:.7!important}#say p span{opacity:1}.hint i{animation:none}}
 .pn a{text-underline-offset:3px;text-decoration-color:rgba(94,234,212,.5)}.pn a:hover{color:var(--m)}
+
+/* mobil: jeden cennik, kratsie sceny, robot v zabere */
+.mo1,.per{display:none}
+@media(max-width:820px){
+#hero{height:250svh}
+.pitch{--a:clamp(0,calc((var(--p) - .3)/.5),1)}
+.hl,.hr{font-size:min(21vw,10.4svh)}
+.hr{bottom:auto;top:calc(13vh + 2.24em + 8px)}
+#hero .sh::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,11,12,.94) 28%,rgba(3,11,12,0) 82%);opacity:clamp(0,calc((var(--p) - .3)/.4),1)}
+.ch{height:200svh}
+.ch .media{--a:clamp(0,calc(var(--p)/.2),1)}
+.panel{--b2:clamp(0,calc((var(--p) - .16)/.6),1);max-height:none;overflow:visible;padding-top:22px}
+.panel .k{margin-bottom:12px}.panel h3{font-size:34px;margin-bottom:10px}.panel>p{font-size:15.5px}.panel ul{margin-top:14px}.panel li{padding:8px 0}.panel .ft{padding-top:14px;gap:10px}
+#end{height:200svh}
+#end{--ih:max(240px,calc(100svh - 400px))}
+#end .media img{height:var(--ih);object-position:100% 50%;transform-origin:85% 60%}
+#end .sh{background:linear-gradient(180deg,rgba(3,11,12,0) calc(var(--ih) - 130px),var(--k) calc(var(--ih) + 4px))}
+.fin h2{font-size:64px}.fin p{margin:14px 0 20px;font-size:17px}
+#cennik{display:flex;flex-direction:column;padding-top:64px}
+#cennik .sub{margin:14px 0 22px;font-size:17px}
+.mo1{display:block}.sub.mo1{display:none}.mj .sub.mo1{display:block}
+.mj .per{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid rgba(238,243,239,.28);border-radius:999px}
+.per button{min-height:46px;border:0;border-radius:999px;background:none;color:var(--w);font:700 15px var(--b);cursor:pointer}
+.per button[aria-pressed=true]{background:var(--m);color:#021413}
+.per small{font:600 12px var(--b);opacity:.8;margin-left:6px}
+.pern{font-size:14px;color:var(--g);margin:10px 0 22px}
+.plans{border-top:0;gap:14px}
+.plan{border:1px solid rgba(238,243,239,.24);border-radius:18px;padding:22px 18px;gap:12px}
+.plan:last-child{border-right:1px solid rgba(238,243,239,.24)}
+.plan.top{border-color:transparent}
+.plan .pfor{font-size:15px;font-weight:600;opacity:.85;margin-top:-6px}
+.plan .pr{font-size:64px}.plan .pr small{margin-top:8px;font-size:14px}
+.plan .tot{margin-top:0;font-size:15px;opacity:1}
+.mj .plan>ul{display:none}
+.pls{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);padding-top:14px;margin-top:4px}
+.pls>p{font-weight:700;font-size:16px}
+.pls h4{margin:16px 0 2px;font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.pls ul{list-style:none;margin:0;padding:0}
+.pls li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-top:1px solid color-mix(in srgb,currentColor 14%,transparent);font-size:15px;line-height:1.3}
+.pls li:first-child{border-top:0}
+.pls li>span{flex:1}.pls li a{text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
+.pls li>b{font-weight:600;text-align:right;max-width:52%}.pls li>b u{display:block;text-decoration:none;white-space:nowrap}.pls li>b b{font-weight:700}
+.pls .ck{display:inline-block;width:11px;height:6px;border-left:2.5px solid;border-bottom:2.5px solid;transform:translateY(-3px) rotate(-45deg)}
+.pls .sn{display:table;margin:4px 0 0;color:inherit;border-color:color-mix(in srgb,currentColor 45%,transparent)}.pls .sn::before{background:currentColor}
+.plan .btn{margin-top:6px}
+.plan .tri{font-size:13px;text-align:center;opacity:.8;margin-top:-4px}
+.tags{order:5;display:block;columns:2;column-gap:14px;border:1px solid rgba(238,243,239,.22);border-radius:14px;padding:14px 16px;margin:22px 0 0}
+.tags span{display:block;position:relative;border:0;padding:3px 0 3px 18px;font:500 14px/1.35 var(--b);letter-spacing:0;text-transform:none;break-inside:avoid}
+.tags span::before{content:"";position:absolute;left:0;top:8px;width:9px;height:5px;border-left:2px solid var(--m);border-bottom:2px solid var(--m);transform:rotate(-45deg)}
+.tags span:first-child{column-span:all;background:none;color:var(--m);padding:0 0 8px;font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase}.tags span:first-child::before{content:none}
+#cennik .note{order:6}
+.mj #cennik .sub:not(.mo1),.mj #sluzby>h2,.mj #sluzby>.sub,.mj #sluzby>.pk:first-of-type{display:none}
+.mj #sluzby>.pk:first-of-type+.note{margin-top:0}
+}
+@media(max-width:820px) and (max-height:700px){.panel{padding-top:16px}.panel h3{font-size:29px}.panel>p{font-size:14.5px;line-height:1.4}.panel ul{margin-top:10px}.panel li{padding:6px 0;font-size:14.5px}.panel .ft>span{display:none}.fin h2{font-size:50px}.fin p{font-size:15.5px;margin:10px 0 16px}}
+@media(max-width:820px) and (prefers-reduced-motion:reduce){.panel{--b2:1}.pitch{--a:1}}
 /*sl*/.dd summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;opacity:.85}.dd summary::-webkit-details-marker{display:none}.dd[open] summary,.dd summary:hover{opacity:1}
 .dd summary::after{content:"";width:7px;height:7px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg);transition:transform .25s}.dd[open] summary::after{transform:translateY(2px) rotate(225deg)}
 .ddp{position:absolute;top:calc(100% + 4px);left:var(--gut);right:var(--gut);margin:0 auto;max-width:1120px;max-height:calc(100vh - 110px);overflow:auto;color:#eef3ef;background:radial-gradient(60% 90% at 0% 0%,rgba(94,234,212,.16),rgba(94,234,212,0) 60%),linear-gradient(160deg,#0b1e21,#030b0c);border:1px solid rgba(94,234,212,.24);border-radius:26px;padding:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;box-shadow:0 40px 120px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.08);font-weight:600}
@@ -545,13 +601,17 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
 <section id="cennik">
   <h2 class="d">Jedna cena.<br>Žiadne prekvapenia.</h2>
   <p class="sub">Čím vyšší balík, tým viac práce za vás urobí AI. Ceny sú mesačne bez DPH pri ročnej platbe.</p>
+  <p class="sub mo1">Čím vyšší balík, tým viac práce za vás urobí AI.</p>
+  <div class="per" role="group" aria-label="Ako chcete platiť"><button type="button" data-per="y" aria-pressed="true">Ročne<small>výhodnejšie</small></button><button type="button" data-per="m" aria-pressed="false">Mesačne</button></div>
+  <p class="pern mo1" id="pern">Platíte raz ročne. Veľká cena je prepočet na mesiac, bez DPH.</p>
   <div class="tags"><span>V každom balíku</span><span>Hosting v EÚ</span><span>SSL</span><span>Denné zálohy</span><span>Vlastná doména</span><span>Stráženie nonstop</span><span>Úpravy jednou vetou</span><span>Prehľad návštev a dopytov</span><span>Zrušenie online</span></div>
   <div class="plans">
-    <div class="plan"><div class="n">Start</div><div class="d pr">4,94 €<small>mesačne bez DPH, prvý rok</small></div><div class="tot">Prvý rok 72,90 € s DPH, potom 97,90 € ročne</div><ul><li>Web do 100 stránok</li><li>3 úpravy mesačne</li><li>Hosting, SSL, denné zálohy</li><li>Vlastná doména</li><li>Výzvy na úhradu: do 20 mesačne</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Start</a></div>
-    <div class="plan top"><div class="n">Business <span class="rb">Odporúčané</span></div><div class="d pr">14,97 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 220,90 € s DPH ročne</div><ul><li>Všetko zo Startu, 10 úprav mesačne</li><li>Doména a 3 firemné e-maily</li><li>Príspevky, blog a SEO</li><li>Chat na webe 24/7</li><li>Pripomienky a týždenný report</li></ul><a class="btn" href="/welcome">Vyskúšať Business</a></div>
-    <div class="plan"><div class="n">Business+</div><div class="d pr">29,94 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 441,90 € s DPH ročne</div><ul><li>Všetko z Businessu, drobné úpravy bez limitu</li><li>Online rezervácie a ďalší jazyk</li><li>12 príspevkov a 4 články mesačne</li><li>Cenové ponuky a recenzie</li><li>Denný prehľad: komu sa ozvať</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Business+</a></div>
+    <div class="plan"><div class="n">Start</div><p class="pfor mo1">Web, o ktorý sa nemusíte starať</p><div class="d pr">4,94 €<small>mesačne bez DPH, prvý rok</small></div><div class="tot">Prvý rok 72,90 € s DPH, potom 97,90 € ročne</div><ul><li>Web do 100 stránok</li><li>3 úpravy mesačne</li><li>Hosting, SSL, denné zálohy</li><li>Vlastná doména</li><li>Výzvy na úhradu: do 20 mesačne</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Start</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
+    <div class="plan top"><div class="n">Business <span class="rb">Odporúčané</span></div><p class="pfor mo1">Web, marketing aj pripomienky v jednom</p><div class="d pr">14,97 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 220,90 € s DPH ročne</div><ul><li>Všetko zo Startu, 10 úprav mesačne</li><li>Doména a 3 firemné e-maily</li><li>Príspevky, blog a SEO</li><li>Chat na webe 24/7</li><li>Pripomienky a týždenný report</li></ul><a class="btn" href="/welcome">Vyskúšať Business</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
+    <div class="plan"><div class="n">Business+</div><p class="pfor mo1">Všetko naplno: ponuky, recenzie, rezervácie</p><div class="d pr">29,94 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 441,90 € s DPH ročne</div><ul><li>Všetko z Businessu, drobné úpravy bez limitu</li><li>Online rezervácie a ďalší jazyk</li><li>12 príspevkov a 4 články mesačne</li><li>Cenové ponuky a recenzie</li><li>Denný prehľad: komu sa ozvať</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Business+</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
   </div>
   <p class="note">Pri pokladni sa DPH upraví podľa vašej krajiny. Vyšší balík si zvolíte kedykoľvek.</p>
+  <p class="note mo1">Služby označené „Pripravujeme“ sú súčasťou balíka a sprístupňujeme ich postupne.</p>
 </section>
 
 <section id="sluzby">
@@ -692,7 +752,7 @@ function frame(){
 }
 requestAnimationFrame(frame);
 
-document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');if(!l)return;const t=document.querySelector(l.getAttribute('href'));if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY+(t.id==='hero'?innerHeight*1.9:t.classList.contains('ch')?innerHeight*1.3:0),behavior:reduce?'auto':'smooth'})});
+document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');if(!l)return;const mob=innerWidth<=820;let h=l.getAttribute('href');if(mob&&h==='#sluzby'&&document.documentElement.classList.contains('mj'))h='#cennik';const t=document.querySelector(h);if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY+(mob?(t.id==='hero'||t.classList.contains('ch')?(t.offsetHeight-innerHeight)*.86:0):t.id==='hero'?innerHeight*1.9:t.classList.contains('ch')?innerHeight*1.3:0),behavior:reduce?'auto':'smooth'})});
 document.getElementById('ask').addEventListener('submit',e=>{
   e.preventDefault();
   const v=document.getElementById('biz').value.trim();
@@ -730,6 +790,43 @@ document.getElementById('ask').addEventListener('submit',e=>{
   addEventListener('scroll',function(){if(wide()&&x0===null)requestAnimationFrame(function(){requestAnimationFrame(function(){set(dx)})})},{passive:true});
   addEventListener('resize',function(){if(wide())set(dx);else{dx=0;r.style.removeProperty('--dx')}});
   if(wide())set(0);
+})();
+</script>
+<script>
+// mobil: jeden cennik. Zoznamy v kartach sa skladaju z tabulky #sluzby (tam je pravda), kazdy balik ukaze len to, co ma navyse.
+(function(){
+  var pk=document.querySelector('#sluzby .pk'),cards=[].slice.call(document.querySelectorAll('#cennik .plan'));
+  if(!pk||cards.length!==3)return;
+  var lead=['V balíku máte:','Všetko zo Startu a navyše:','Všetko z Businessu a navyše:'],last=[],g='';
+  var out=cards.map(function(c,i){var d=document.createElement('div');d.className='pls mo1';d.innerHTML='<p>'+lead[i]+'</p>';return d});
+  [].forEach.call(pk.children,function(r){
+    if(r.classList.contains('pgt')){g=r.querySelector('h3').textContent;return}
+    if(!r.classList.contains('pr'))return;
+    var n=r.querySelector('.pn'),v=r.querySelectorAll('.pv');
+    [].forEach.call(v,function(c,i){
+      if(c.querySelector('.na')||(i&&v[i-1].innerHTML===c.innerHTML))return;
+      if(last[i]!==g){last[i]=g;out[i].insertAdjacentHTML('beforeend','<h4>'+g+'</h4><ul></ul>')}
+      var li=document.createElement('li');
+      li.innerHTML='<span>'+n.innerHTML+'</span><b>'+(c.querySelector('.ok')?'<i class="ck" role="img" aria-label="áno"></i>':c.innerHTML.split(', ').map(function(x){return '<u>'+x+'</u>'}).join(''))+'</b>';
+      out[i].lastElementChild.appendChild(li);
+    });
+  });
+  cards.forEach(function(c,i){c.querySelector('.btn').before(out[i])});
+  document.documentElement.classList.add('mj');
+  // rocne / mesacne. Zdroj cien: appka src/lib/plan.ts (s DPH: mesacne 9,90 / 22,90 / 44,90; rocne 97,90 / 220,90 / 441,90; Start prvy rok 72,90), bez DPH = s DPH / 1,23
+  var M=[['8,05 €','mesačne bez DPH','Platíte 9,90 € s DPH každý mesiac'],['18,62 €','mesačne bez DPH','Platíte 22,90 € s DPH každý mesiac'],['36,50 €','mesačne bez DPH','Platíte 44,90 € s DPH každý mesiac']];
+  var Y=cards.map(function(c){return [c.querySelector('.pr').innerHTML,c.querySelector('.tot').innerHTML]});
+  var btn=[].slice.call(document.querySelectorAll('.per button')),pern=document.getElementById('pern'),pn0=pern.textContent;
+  function set(per){
+    btn.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.per===per)});
+    cards.forEach(function(c,i){
+      c.querySelector('.pr').innerHTML=per==='m'?M[i][0]+'<small>'+M[i][1]+'</small>':Y[i][0];
+      c.querySelector('.tot').innerHTML=per==='m'?M[i][2]:Y[i][1];
+    });
+    pern.textContent=per==='m'?'Platíte každý mesiac. Pri ročnej platbe vyjde balík lacnejšie.':pn0;
+  }
+  btn.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.per)})});
+  addEventListener('resize',function(){if(innerWidth>820&&btn[1].getAttribute('aria-pressed')==='true')set('y')});
 })();
 </script>
 <!--sl--><script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)});(()=>{const h=document.querySelector('header'),m=document.getElementById('mm');let l=scrollY;addEventListener('scroll',()=>{const y=scrollY;h.classList.toggle('fx',y>8);if(innerWidth>820||(m&&!m.hidden)||h.querySelector('details[open]')||y<120)h.classList.remove('hh');else if(y>l+6)h.classList.add('hh');else if(y<l-6)h.classList.remove('hh');l=y},{passive:true})})()</script><script>try{if(localStorage.getItem('aiwebplus.token'))document.querySelectorAll('a[data-login]').forEach(a=>{a.setAttribute('href','/account')})}catch(e){}</script><!--/sl--></body>
