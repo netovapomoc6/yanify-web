@@ -235,7 +235,7 @@ for (const id of ids) {
 <section>
   <h2 class="d">V ktorom balíku</h2>
   <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : esc(value(cells[i]))}</strong></li>`).join('')}</ul>
-  <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Službu pripravujeme a sprístupníme ju postupne.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
+  <p class="note">Ceny sú mesačne s DPH. ${soon ? 'Službu pripravujeme a sprístupníme ju postupne.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
   ${s.cmp && !soon ? `<div class="cmp">${esc(s.cmp.text)}<a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank">Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
 </section>
 <section class="light${rich ? ' gl' : ''}">
