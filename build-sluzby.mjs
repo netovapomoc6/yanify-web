@@ -86,7 +86,25 @@ header nav>a{display:none}header{gap:12px}.end>img{object-position:78% 50%}.end:
 `;
 
 const GROUPS = [['AI Web+', '/#web'], ['AI Marketing+', '/#marketing'], ['AI Business+', '/#business']];
-const VIS = { 'AI Web+': ['web', '82%'], 'AI Marketing+': ['marketing', '56%'], 'AI Business+': ['business', '14%'] };
+// scéna s robotom pre každú službu: [súbor v sluzby/img, vodorovné zarovnanie výrezu, popis]
+const VIS = {
+  insights: ['web', '82%', 'AI robot Yanify skladá web zo sklenených panelov s grafom'],
+  'social-posts': ['marketing', '56%', 'AI robot Yanify diriguje obrie obrazovky v nočnom meste'],
+  blog: ['blog', '92%', 'AI robot Yanify drží stĺpec svietiacich stránok článku'],
+  seo: ['seo', '100%', 'AI robot Yanify stojí pri ceste, po ktorej sa ženú pruhy svetla'],
+  geo: ['geo', '78%', 'AI robot Yanify sa díva na prepojené svietiace gule nad mestom'],
+  newsletter: ['newsletter', '82%', 'AI robot Yanify vypúšťa nad mesto svietiace papierové lietadielka'],
+  'google-profile': ['google-profile', '92%', 'AI robot Yanify kladie značku miesta na svietiaci model mesta'],
+  push: ['push', '100%', 'AI robot Yanify drží svietiaci zvonček, z ktorého sa šíria kruhy svetla'],
+  invoicing: ['business', '14%', 'AI robot Yanify kráča chodbou, okolo prúdia svietiace obálky'],
+  reminders: ['reminders', '100%', 'AI robot Yanify sa dotýka svietiaceho kruhu pripomínajúceho hodiny'],
+  'web-chat': ['web-chat', '90%', 'AI robot Yanify za výkladom v noci, okolo neho bubliny rozhovoru'],
+  'owner-report': ['owner-report', '86%', 'AI robot Yanify ukazuje na svietiace stĺpce grafu na terase'],
+  quotes: ['quotes', '92%', 'AI robot Yanify skladá ponuku zo sklenených tabuliek'],
+  reviews: ['reviews', '66%', 'AI robot Yanify vypúšťa nad mesto päť svietiacich hviezd'],
+  onboarding: ['onboarding', '100%', 'AI robot Yanify pozýva gestom do osvetlených dverí'],
+  'daily-brief': ['daily-brief', '100%', 'AI robot Yanify pri východe slnka podáva tri svietiace karty'],
+};
 const menuCss = `.dd summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;opacity:.85}.dd summary::-webkit-details-marker{display:none}.dd[open] summary,.dd summary:hover{opacity:1}
 .dd summary::after{content:"";width:7px;height:7px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg)}
 .ddp{position:absolute;top:100%;right:var(--gut);width:min(900px,calc(100vw - 2*var(--gut)));max-height:calc(100vh - 110px);overflow:auto;background:#071517;color:#eef3ef;border:1px solid rgba(238,243,239,.16);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:.8fr 1.2fr 1.2fr;gap:28px;box-shadow:0 30px 80px rgba(0,0,0,.55);font-weight:500}
@@ -109,7 +127,7 @@ const related = (id) => {
 for (const id of ids) {
   const s = data.services[id];
   const { cells, soon } = row(s.row);
-  const [vis, pos] = VIS[s.group];
+  const [vis, pos, alt] = VIS[id];
   const value = (c) => (c === true ? 'v balíku' : c === false ? 'nie je v balíku' : c);
   const faq = [...s.faq];
   // limit sa berie z tabuľky, aby sa nerozišiel s úvodnou stránkou
@@ -137,7 +155,7 @@ for (const id of ids) {
     <p class="lead">${esc(s.lead)}</p>
     <div class="acts"><a class="btn" href="${START}">Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik">Cenník</a></div>
   </div>
-  <div class="hv"><img src="/sluzby/img/${vis}-1400.webp" srcset="/sluzby/img/${vis}-760.webp 760w, /sluzby/img/${vis}-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="AI robot Yanify pri práci" fetchpriority="high" style="object-position:${pos} 50%"></div>
+  <div class="hv"><img src="/sluzby/img/${vis}-1400.webp" srcset="/sluzby/img/${vis}-760.webp 760w, /sluzby/img/${vis}-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="${esc(alt)}" fetchpriority="high" style="object-position:${pos} 50%"></div>
 </section>
 <section>
   <h2 class="d">Čo vám to prinesie</h2>
