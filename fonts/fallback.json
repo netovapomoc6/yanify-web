@@ -1,0 +1,64 @@
+{
+ "Anton_400Regular": {
+  "local": [
+   "Impact",
+   "Arial Narrow Bold",
+   "Haettenschweiler",
+   "Roboto Condensed Bold"
+  ],
+  "size": 99.73,
+  "ascent": 117.94,
+  "descent": 33.0,
+  "lineGap": 0.0
+ },
+ "InstrumentSans_400Regular": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Helvetica",
+   "Roboto"
+  ],
+  "size": 101.78,
+  "ascent": 95.3,
+  "descent": 24.56,
+  "lineGap": 0.0
+ },
+ "InstrumentSans_500Medium": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Helvetica",
+   "Roboto"
+  ],
+  "size": 103.24,
+  "ascent": 93.96,
+  "descent": 24.22,
+  "lineGap": 0.0
+ },
+ "InstrumentSans_600SemiBold": {
+  "local": [
+   "Arial Bold",
+   "Arial-BoldMT",
+   "Liberation Sans Bold",
+   "Helvetica Bold",
+   "Roboto Bold"
+  ],
+  "size": 97.51,
+  "ascent": 99.48,
+  "descent": 25.64,
+  "lineGap": 0.0
+ },
+ "InstrumentSans_700Bold": {
+  "local": [
+   "Arial Bold",
+   "Arial-BoldMT",
+   "Liberation Sans Bold",
+   "Helvetica Bold",
+   "Roboto Bold"
+  ],
+  "size": 98.87,
+  "ascent": 98.11,
+  "descent": 25.29,
+  "lineGap": 0.0
+ }
+}
