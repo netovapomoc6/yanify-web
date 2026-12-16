@@ -34,7 +34,7 @@ img{display:block;max-width:100%}a{color:inherit}h1,h2,h3,p,ul,ol{margin:0;paddi
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--m);color:#021413;font:700 16px var(--b);text-decoration:none}
 .btn:hover{background:#fff}a:focus-visible,summary:focus-visible{outline:2px solid var(--m);outline-offset:3px}
 .ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.ghost:hover{background:var(--w);color:var(--k)}
-header{position:relative;z-index:20;display:flex;align-items:center;gap:22px;padding:18px var(--gut)}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:18px var(--gut);background:rgba(3,11,12,.96)}header.fx{box-shadow:0 1px 0 rgba(238,243,239,.12)}html{scroll-padding-top:90px}header{transition:transform .3s}@media(max-width:820px){header.hh{transform:translateY(-100%)}header.hh:focus-within{transform:none}}@media(prefers-reduced-motion:reduce){header{transition:none}}
 header nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-weight:600;font-size:15px}header nav>a{text-decoration:none;opacity:.85}header nav>a:hover{opacity:1}
 .lg{display:flex;align-items:center;gap:12px;font:700 27px/1 var(--b);text-decoration:none;letter-spacing:-.02em}.lg img{width:42px;height:42px}
 header .btn{min-height:44px;padding:0 20px;font-size:15px}
@@ -129,14 +129,24 @@ const VIS = {
   'daily-brief': ['daily-brief', '100%', 'AI robot Yanify pri východe slnka podáva tri svietiace karty'],
 };
 const menuCss = `.dd summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;opacity:.85}.dd summary::-webkit-details-marker{display:none}.dd[open] summary,.dd summary:hover{opacity:1}
-.dd summary::after{content:"";width:7px;height:7px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg)}
-.ddp{position:absolute;top:100%;right:var(--gut);width:min(900px,calc(100vw - 2*var(--gut)));max-height:calc(100vh - 110px);overflow:auto;background:#071517;color:#eef3ef;border:1px solid rgba(238,243,239,.16);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:.8fr 1.2fr 1.2fr;gap:28px;box-shadow:0 30px 80px rgba(0,0,0,.55);font-weight:500}
-.ddp b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}.ddp b a{color:#5eead4;text-decoration:none}
-.ddp div>a{display:block;padding:6px 0;text-decoration:none;font-size:15px;opacity:1}.ddp div>a:hover{color:#5eead4}.ddp i,.ms i{font-style:normal;font-size:11px;color:#8ea5a0;margin-left:8px;white-space:nowrap}
-@media(max-width:820px){.ddp{grid-template-columns:minmax(0,1fr);gap:18px}}`;
-const menuGroups = (home) => GROUPS.map(([g, href]) => `<div><b><a href="${home ? href.slice(1) : href}">${g}</a></b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}</div>`).join('');
+.dd summary::after{content:"";width:7px;height:7px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg);transition:transform .25s}.dd[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.ddp{position:absolute;top:calc(100% + 4px);left:var(--gut);right:var(--gut);margin:0 auto;max-width:1120px;max-height:calc(100vh - 110px);overflow:auto;color:#eef3ef;background:radial-gradient(60% 90% at 0% 0%,rgba(94,234,212,.16),rgba(94,234,212,0) 60%),linear-gradient(160deg,#0b1e21,#030b0c);border:1px solid rgba(94,234,212,.24);border-radius:26px;padding:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;box-shadow:0 40px 120px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.08);font-weight:600}
+.dd[open] .ddp{animation:ddin .28s cubic-bezier(.2,.8,.2,1)}@keyframes ddin{from{opacity:0;transform:translateY(-10px) scale(.985)}to{opacity:1;transform:none}}
+.ddp>div{display:flex;flex-direction:column;gap:2px;padding:14px 10px 10px;border-radius:18px;background:rgba(238,243,239,.035);border:1px solid rgba(238,243,239,.06)}
+.ddp b{display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 8px 10px}.ddp b a{color:#5eead4;text-decoration:none}.ddp b u{text-decoration:none;font-size:11px;letter-spacing:0;color:#8ea5a0;border:1px solid rgba(238,243,239,.16);border-radius:999px;padding:2px 9px}
+.ddp div>a{display:flex;align-items:center;gap:12px;padding:6px 8px;border-radius:13px;text-decoration:none;font-size:15px;line-height:1.25;opacity:1;transition:background .18s,color .18s}
+.ddp div>a img{width:38px;height:38px;flex:none;border-radius:11px;box-shadow:0 0 0 1px rgba(238,243,239,.14);transition:transform .25s}
+.ddp div>a::after{content:"→";margin-left:auto;color:#5eead4;opacity:0;transform:translateX(-6px);transition:.2s}
+.ddp div>a:hover,.ddp div>a:focus-visible{background:rgba(94,234,212,.11);color:#fff}.ddp div>a:hover::after,.ddp div>a:focus-visible::after{opacity:1;transform:none}.ddp div>a:hover>img{transform:scale(1.08)}
+.ddp .ddx{position:relative;margin-top:auto;min-height:172px;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:8px;padding:16px;background:#010506}
+.ddp div>a.ddx>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:82% 50%;border-radius:0;box-shadow:none}.ddx::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(3,11,12,.92),rgba(3,11,12,.1) 75%)}
+.ddx em,.ddx span{position:relative;z-index:2}.ddx em{font:400 30px/1 var(--d);font-style:normal;text-transform:uppercase}.ddx span{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:999px;background:#5eead4;color:#021413;font-size:14px;font-weight:700}.ddp div>a.ddx::after{content:none}.ddp div>a.ddx:hover{background:#010506}.ddx:hover span{background:#fff}
+.ms i{font-style:normal;font-size:11px;color:#8ea5a0;margin-left:8px;white-space:nowrap}
+@media(max-width:820px){.ddp{grid-template-columns:minmax(0,1fr);border-radius:20px;left:10px;right:10px}.ddp .ddx{display:none}}
+@media(prefers-reduced-motion:reduce){.dd[open] .ddp{animation:none}}`;
+const menuGroups = (home) => GROUPS.map(([g, href], n) => { const l = ids.filter((x) => data.services[x].group === g); return `<div><b><a href="${home ? href.slice(1) : href}">${g}</a><u>${l.length}</u></b>${l.map((x) => `<a href="/sluzby/${x}/"><img src="/sluzby/img/t-${x}.webp" alt="" width="38" height="38" loading="lazy">${esc(data.services[x].name)}</a>`).join('')}${n === 0 ? `<a class="ddx" href="${START}"><img src="/sluzby/img/web-760.webp" alt="" width="760" height="426" loading="lazy"><em>14 dní zadarmo</em><span>Vyskúšať</span></a>` : ''}</div>`; }).join('');
 const menu = (home) => `<details class="dd"><summary>Služby</summary><div class="ddp">${menuGroups(home)}</div></details>`;
-const menuJs = `<script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)})</script>`;
+const menuJs = `<script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)});(()=>{const h=document.querySelector('header'),m=document.getElementById('mm');let l=scrollY;addEventListener('scroll',()=>{const y=scrollY;h.classList.toggle('fx',y>8);if(innerWidth>820||(m&&!m.hidden)||h.querySelector('details[open]')||y<120)h.classList.remove('hh');else if(y>l+6)h.classList.add('hh');else if(y<l-6)h.classList.remove('hh');l=y},{passive:true})})()</script>`;
 
 // bohatšia stredná časť (ukážka na schválenie); po schválení sem pridať všetky služby
 const RICH = new Set(['blog']);
@@ -265,7 +275,7 @@ next = next.replace(/<\/style>(?=\s*<\/head>)/, `/*sl*/${menuCss}
 header nav{align-items:center}header.rl .dd summary{color:var(--k)}
 #mm .ms summary{font:400 11vw/1.2 var(--d);text-transform:uppercase;cursor:pointer;list-style:none}#mm .ms summary::-webkit-details-marker{display:none}#mm .ms summary::after{content:" +";color:var(--m)}#mm .ms[open] summary::after{content:" –"}
 #mm .ms b{display:block;margin:16px 0 4px;font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--m)}#mm .ms a{display:block;font:600 18px/1.3 var(--b);text-transform:none;padding:7px 0}
-header nav>a,.dd summary{white-space:nowrap}@media(max-width:1060px){header nav>a[href="#appka"],header nav>a[href="#web"],header nav>a[href="#marketing"],header nav>a[href="#business"]{display:none}}/*/sl*/</style>`);
+header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{transition:transform .3s,color .3s}@media(max-width:820px){header.hh{transform:translateY(-100%)}header.hh:focus-within{transform:none}}@media(prefers-reduced-motion:reduce){header{transition:none}}@media(max-width:1060px){header nav>a[href="#appka"],header nav>a[href="#web"],header nav>a[href="#marketing"],header nav>a[href="#business"]{display:none}}/*/sl*/</style>`);
 if (!next.includes('.pn a{')) next = next.replace(/<\/style>(?=\s*<\/head>)/, '.pn a{text-underline-offset:3px;text-decoration-color:rgba(94,234,212,.5)}.pn a:hover{color:var(--m)}\n</style>');
 if (next !== index) writeFileSync('index.html', next);
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...ids.map((i) => `sluzby/${i}/`)].map((p) => `  <url><loc>https://yanify.com/${p}</loc></url>`).join('\n')}\n</urlset>\n`);
