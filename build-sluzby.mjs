@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 const index = readFileSync('index.html', 'utf8');
 const data = JSON.parse(readFileSync('sluzby.json', 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const START = 'https://mintyrobot.com/welcome';
+const START = '/welcome';
 
 const fonts = index.match(/<style>(@font-face[\s\S]*?)<\/style>/)[1].replace(/url\(fonts\//g, 'url(/fonts/');
 const plans = [...index.matchAll(/<div class="pc[^"]*">(?:<em>[^<]*<\/em>)?<b>([^<]+)<\/b><i>([^<]+)<\/i>/g)].map((m) => ({ name: m[1], price: m[2] }));
@@ -147,6 +147,8 @@ const menuCss = `.dd summary{cursor:pointer;list-style:none;display:flex;align-i
 const menuGroups = (home) => GROUPS.map(([g, href], n) => { const l = ids.filter((x) => data.services[x].group === g); return `<div><b><a href="${home ? href.slice(1) : href}">${g}</a><u>${l.length}</u></b>${l.map((x) => `<a href="/sluzby/${x}/"><img src="/sluzby/img/t-${x}.webp" alt="" width="38" height="38" loading="lazy">${esc(data.services[x].name)}</a>`).join('')}${n === 0 ? `<a class="ddx" href="${START}"><img src="/sluzby/img/web-760.webp" alt="" width="760" height="426" loading="lazy"><em>14 dní zadarmo</em><span>Vyskúšať</span></a>` : ''}</div>`; }).join('');
 const menu = (home) => `<details class="dd"><summary>Služby</summary><div class="ddp">${menuGroups(home)}</div></details>`;
 const menuJs = `<script>addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.open=false})});addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>d.open=false)});(()=>{const h=document.querySelector('header'),m=document.getElementById('mm');let l=scrollY;addEventListener('scroll',()=>{const y=scrollY;h.classList.toggle('fx',y>8);if(innerWidth>820||(m&&!m.hidden)||h.querySelector('details[open]')||y<120)h.classList.remove('hh');else if(y>l+6)h.classList.add('hh');else if(y<l-6)h.classList.remove('hh');l=y},{passive:true})})()</script>`;
+// Appka je na rovnakej doméne: prihlásenému (token v localStorage 'aiwebplus.token') vedú odkazy [data-login] rovno do appky
+const loginJs = `<script>try{if(localStorage.getItem('aiwebplus.token'))document.querySelectorAll('a[data-login]').forEach(a=>{a.setAttribute('href','/account')})}catch(e){}</script>`;
 
 // bohatšia stredná časť (ukážka na schválenie); po schválení sem pridať všetky služby
 const RICH = new Set(['blog']);
@@ -202,7 +204,7 @@ for (const id of ids) {
 <style>${css}${menuCss}</style>
 </head>
 <body>
-<header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><nav>${menu()}<a href="/#cennik">Cenník</a><a href="https://mintyrobot.com/signin">Prihlásiť sa</a></nav><a class="btn" href="${START}">Vyskúšať</a></header>
+<header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><nav>${menu()}<a href="/#cennik">Cenník</a><a href="/signin" data-login>Prihlásiť sa</a></nav><a class="btn" href="${START}">Vyskúšať</a></header>
 <main>
 <section class="hero">
   <div class="ht">
@@ -259,10 +261,10 @@ for (const id of ids) {
 </section>
 </main>
 <footer>
-  <nav><a href="/">Úvod</a><a href="https://mintyrobot.com/legal/terms-sk">Obchodné podmienky</a><a href="https://mintyrobot.com/legal/privacy-sk">Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk">Kontakt</a></nav>
+  <nav><a href="/">Úvod</a><a href="/legal/terms-sk">Obchodné podmienky</a><a href="/legal/privacy-sk">Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk">Kontakt</a></nav>
   ${footer}
 </footer>
-${menuJs}${vidJs}
+${menuJs}${loginJs}${vidJs}
 </body>
 </html>
 `;
@@ -282,7 +284,7 @@ const mob = `<details class="ms"><summary>Služby</summary>${GROUPS.map(([g]) =>
 const must = (a, b) => { if (!next.includes(a)) throw new Error('index.html: chýba ' + a); next = next.replace(a, b); };
 must('<nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${menu(true)}<!--/sl-->`);
 must('<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${mob}<!--/sl-->`);
-must('</body>', `<!--sl-->${menuJs}<!--/sl--></body>`);
+must('</body>', `<!--sl-->${menuJs}${loginJs}<!--/sl--></body>`);
 next = next.replace(/<\/style>(?=\s*<\/head>)/, `/*sl*/${menuCss}
 header nav{align-items:center}header.rl .dd summary{color:var(--k)}
 #mm .ms summary{font:400 11vw/1.2 var(--d);text-transform:uppercase;cursor:pointer;list-style:none}#mm .ms summary::-webkit-details-marker{display:none}#mm .ms summary::after{content:" +";color:var(--m)}#mm .ms[open] summary::after{content:" –"}
