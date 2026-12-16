@@ -50,7 +50,7 @@ header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(3
 .hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font:600 13px var(--b);letter-spacing:.14em;text-transform:uppercase;opacity:clamp(0,calc(1 - var(--p)*12),1);display:flex;flex-direction:column;align-items:center;gap:8px}
 .hint i{width:1.5px;height:34px;background:var(--w);animation:dr 1.6s infinite;transform-origin:50% 0}
 @keyframes dr{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
-.pitch{position:absolute;left:var(--gut);bottom:9vh;width:min(640px,calc(100% - 2*var(--gut)));--a:clamp(0,calc((var(--p) - .36)/.2),1);opacity:var(--a);transform:translateY(calc((1 - var(--a))*60px));pointer-events:none}
+.pitch{position:absolute;left:var(--gut);bottom:9vh;width:min(640px,calc(100% - 2*var(--gut)));--a:clamp(0,calc((var(--p) - .34)/.36),1);opacity:var(--a);transform:translateY(calc((1 - var(--a))*60px));pointer-events:none}
 .pitch.live{pointer-events:auto}
 .pitch h2{font-size:clamp(40px,5.6vw,92px);margin-bottom:18px}
 .pitch p{font-size:clamp(17px,1.35vw,20px);color:#d5e2de;max-width:520px;margin-bottom:26px}
@@ -291,7 +291,7 @@ header nav a.in{opacity:1;box-shadow:inset 0 -1.5px 0 currentColor}
 .fin{position:absolute;left:var(--gut);bottom:10vh;max-width:calc(100% - 2*var(--gut))}
 .fin h2{font-size:clamp(64px,12vw,220px)}
 .fin h2 span{display:block;overflow:hidden;padding-top:.24em;margin-top:-.24em}
-.fin h2 em{display:block;font-style:normal;transform:translateY(calc((1 - clamp(0,calc((var(--p) - var(--o))/.25),1))*135%))}
+.fin h2 em{display:block;font-style:normal;transform:translateY(calc((1 - clamp(0,calc((var(--p) - var(--o))/.5),1))*135%))}
 .fin p{margin:20px 0 26px;font-size:19px;max-width:480px;color:#f1ece0}
 footer{padding:clamp(40px,5vw,72px) var(--gut) 28px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px clamp(18px,3vw,44px);color:var(--g);font-size:15px;border-top:1px solid rgba(238,243,239,.14)}
 footer .lg{color:var(--w);margin-bottom:14px}footer nav{display:flex;flex-direction:column;gap:9px}footer nav b{font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--w);margin-bottom:4px}footer nav a{text-decoration:none}footer nav a:hover{color:var(--w)}
@@ -580,7 +580,7 @@ form.ask input{font-size:16px}
     <div class="media"><img src="c5.webp" alt="Robot sedí na streche a pozerá na východ slnka nad mestom"></div>
     <div class="sh"></div>
     <div class="fin">
-      <h2 class="d"><span><em style="--o:.1">Ráno</em></span><span><em style="--o:.22">je hotovo.</em></span></h2>
+      <h2 class="d"><span><em style="--o:.08">Ráno</em></span><span><em style="--o:.2">je hotovo.</em></span></h2>
       <p>Váš nový web môže byť hotový do troch pracovných dní. 14 dní zadarmo, zrušíte online kedykoľvek.</p>
       <a class="btn" href="https://mintyrobot.com/welcome">Vyskúšať 14 dní zadarmo</a>
     </div>
@@ -636,7 +636,7 @@ function frame(){
   for(const o of pins){
     const r=o.el.getBoundingClientRect();
     const t=clamp(-r.top/(r.height-vh),0,1);
-    o.p+=(t-o.p)*(reduce?1:.14);
+    o.p+=(t-o.p)*(reduce?1:(o.el.id==='hero'||o.el.id==='end')?.08:.14);
     if(Math.abs(t-o.p)<.0004)o.p=t;
     if(!reduce)o.el.style.setProperty('--p',o.p.toFixed(4));
     if(o.ok&&r.bottom>0&&r.top<vh){
@@ -652,7 +652,7 @@ function frame(){
   }
   const sp=clamp((views[0].p-.2)/.5,0,1)*spans.length;
   spans.forEach((s,i)=>s.classList.toggle('on',reduce||i<sp));
-  pitch.classList.toggle('live',pins[0].p>.5);
+  pitch.classList.toggle('live',pins[0].p>.58);
   const mo=!mm.hidden;hd.classList.toggle('fl',!document.elementsFromPoint(innerWidth/2,42).some(e=>e.matches('.stage')));hd.classList.toggle('ll',!mo&&lit(70));hd.classList.toggle('rl',!mo&&lit(innerWidth-90));
   requestAnimationFrame(frame)
 }
