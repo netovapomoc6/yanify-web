@@ -68,12 +68,12 @@
    "group": "AI Marketing+",
    "row": "Príspevky na sociálne siete",
    "name": "Príspevky na sociálne siete",
-   "short": "Grafika aj text vo farbách vašej značky.",
+   "short": "Grafika aj text vo farbách vašej značky, rovno aj zverejnené.",
    "lead": "AI pripraví príspevky s originálnou grafikou vo farbách vašej značky a po schválení ich zverejní na Facebooku, Instagrame či LinkedIne. Nič nevyjde, kým to neschválite.",
    "ai": [
     "Z vášho webu si zistí farby, logo a tón firmy.",
     "K téme napíše text a vytvorí grafiku.",
-    "Schválený príspevok zverejní na prepojených sieťach."
+    "Schválený príspevok sám zverejní na prepojených sieťach v naplánovaný čas."
    ],
    "you": "Príspevky v appke schválite alebo zamietnete.",
    "benefits": [
@@ -134,8 +134,8 @@
    "group": "AI Marketing+",
    "row": "Články na blog",
    "name": "Články na blog",
-   "short": "Témy, ktoré ľudia hľadajú, napísané a pripravené na web.",
-   "lead": "AI navrhne témy, na ktoré sa vaši zákazníci pýtajú, napíše článok a po vašom schválení ho zverejní na vašom WordPress webe.",
+   "short": "Články písané pre Google aj AI vyhľadávače.",
+   "lead": "Články píšeme pre Google aj AI vyhľadávače (ChatGPT, Gemini, Perplexity). AI navrhne témy, na ktoré sa vaši zákazníci pýtajú, napíše článok a po vašom schválení ho zverejní na vašom WordPress webe.",
    "ai": [
     "Navrhne témy a otázky, ktoré ľudia vo vašom odbore pravdepodobne hľadajú.",
     "Napíše článok v tóne vašej firmy, s nadpismi a odkazmi na vaše služby.",
@@ -205,18 +205,18 @@
    "group": "AI Marketing+",
    "row": "Technické SEO a rýchlosť",
    "name": "Technické SEO a rýchlosť",
-   "short": "Rýchly web, ktorý Google rád zobrazuje.",
-   "lead": "Web staviame tak, aby sa načítal rýchlo na mobile aj počítači a Google videl všetky jeho stránky. Rýchlosť meriame pred odovzdaním.",
+   "short": "Online kontrola rýchlosti a kľúčové slová z Google Search Console.",
+   "lead": "Web online kontrolujeme tak, aby skóre v PageSpeed Insights a Core Web Vitals (oficiálne nástroje Google) neklesalo pod 95. Až na technicky pripravenej stránke sa naplno prejavia blogy a texty. Do textov webu zapracujeme kľúčové slová z Google Search Console, teda len slová, ktoré vaši zákazníci vo vašej lokalite práve hľadajú.",
    "ai": [
-    "Zmeria rýchlosť a Core Web Vitals na mobile aj počítači.",
-    "Skontroluje indexáciu v Google Search Console.",
-    "Urobí dávku technických opráv so zálohou."
+    "Online kontroluje PageSpeed Insights a Core Web Vitals na mobile aj počítači, aby skóre neklesalo pod 95.",
+    "Z Google Search Console zistí, aké slová hľadajú vaši zákazníci vo vašej lokalite, a zapracuje ich do textov webu.",
+    "Skontroluje indexáciu a urobí dávku technických opráv so zálohou."
    ],
-   "you": "Nič. Dostanete prehľadný report.",
+   "you": "Nič. Dostanete prehľadný report a dohľadateľnosť držíme v kondícii za vás.",
    "benefits": [
     [
      "Rýchly web udrží návštevníka",
-     "Rýchlosť meriame na mobile aj počítači. Podľa Googlu rýchlo načítané stránky lepšie udržia návštevníkov.",
+     "Rýchlosť kontrolujeme online na mobile aj počítači a držíme ju nad 95 bodmi. Podľa Googlu rýchlo načítané stránky lepšie udržia návštevníkov.",
      "web.dev (Google)",
      "https://web.dev/learn/performance/why-speed-matters"
     ],
@@ -233,13 +233,19 @@
      "https://developers.google.com/search/docs/appearance/core-web-vitals"
     ],
     [
+     "Kľúčové slová, ktoré ľudia naozaj hľadajú",
+     "Do textov webu dopĺňame slová z Google Search Console, teda tie, ktoré vo vašej lokalite v danom čase naozaj hľadajú vaši zákazníci. Dohľadateľnosť potom udržiavame v plnej kondícii.",
+     "Google Search Console",
+     "https://support.google.com/webmasters/answer/7576553"
+    ],
+    [
      "Opravy so zálohou",
      "Pred technickou úpravou sa uloží záloha. Ak by oprava niečo pokazila, dá sa vrátiť pôvodný stav."
     ]
    ],
    "demo": {
     "title": "Report kontroly webu",
-    "body": "✓ Rýchlosť na mobile: zmeraná\n✓ Rýchlosť na počítači: zmeraná\n! Stránka „Cenník“ zatiaľ nie je v Googli\n✓ Pred opravou je uložená záloha",
+    "body": "✓ Rýchlosť na mobile: zmeraná, skóre nad 95\n✓ Rýchlosť na počítači: zmeraná, skóre nad 95\n✓ Kľúčové slová z Search Console: zapracované do textov\n! Stránka „Cenník“ zatiaľ nie je v Googli\n✓ Pred opravou je uložená záloha",
     "approve": false,
     "heading": "Ako bude vyzerať výstup",
     "sub": "Službu pripravujeme. Takto si môžete predstaviť, čo od nej budete dostávať."
@@ -337,9 +343,9 @@
   },
   "newsletter": {
    "group": "AI Marketing+",
-   "row": "E-maily zákazníkom",
-   "name": "E-maily zákazníkom",
-   "short": "E-mail zákazníkom aj s návrhom textu stránky.",
+   "row": "E-mail marketing zákazníkom",
+   "name": "E-mail marketing zákazníkom",
+   "short": "E-mail marketing zákazníkom aj s návrhom textu stránky.",
    "lead": "AI napíše e-mail pre vašich zákazníkov a návrh textu stránky, na ktorú vedie. Po vašom schválení e-mail pošleme na adresy, ktoré vložíte.",
    "ai": [
     "Navrhne tému podľa vášho webu, alebo použije vašu.",
