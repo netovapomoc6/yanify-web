@@ -163,6 +163,48 @@ const SAY = {
   'owner-report': 'Tu je váš týždeň v skratke.',
   'daily-brief': 'Dobré ráno. Dnes sa ozvite týmto ľuďom.',
 };
+
+// Nábeh stránky (hero + odkrývanie pri skrolovaní). Zapína sa po stránkach; najprv ukážka na jednej.
+const ANIM = new Set(Object.keys(data.services));
+const E = 'cubic-bezier(.2,.8,.2,1)';
+const animCss = `
+@keyframes an-up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes an-wipe{from{clip-path:inset(0 100% 0 0);transform:translateX(-14px)}to{clip-path:inset(0 0 0 0);transform:none}}
+@keyframes an-zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes an-glow{0%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@keyframes an-pop{0%{opacity:0;transform:translateY(10px) scale(.92)}100%{opacity:1;transform:none}}
+.an .back{animation:an-up .8s ${E} .05s both}
+.an h1{animation:an-wipe 1.05s cubic-bezier(.7,0,.2,1) .15s both}
+.an .lead{animation:an-up .9s ${E} .45s both}
+.an .acts{animation:an-up .9s ${E} .6s both}
+.an .hv img{animation:an-zoom 2.4s cubic-bezier(.2,.7,.2,1) both}
+.an .hv::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(100deg,rgba(94,234,212,0) 35%,rgba(94,234,212,.22) 50%,rgba(94,234,212,0) 65%);animation:an-glow 1.8s ease-out .5s both}
+.an.js [data-r]{opacity:0;transform:translateY(34px);transition:opacity .8s ${E},transform .9s ${E};transition-delay:calc(var(--i,0)*90ms);will-change:opacity,transform}
+.an.js [data-r].in{opacity:1;transform:none}
+.an.js section>h2.d[data-r]{transform:translateY(22px);clip-path:inset(0 0 0 0)}
+.an.js .bx li[data-r]{transform:translateY(48px) scale(.97)}.an.js .bx li[data-r].in{transform:none}
+.an.js .mock[data-r]{transform:translateY(50px) rotate(5deg)}.an.js .mock[data-r].in{transform:rotate(1.2deg)}
+.an .msg p{opacity:0}.an .mock.in .msg p{animation:an-pop .5s ${E} .7s both}
+.an.js .fs li{position:relative}
+.an.js .fs li::after{content:"";position:absolute;top:-2px;left:0;right:0;height:2px;background:var(--m);transform:scaleX(0);transform-origin:left;transition:transform .9s ${E};transition-delay:calc(var(--i,0)*.55s + .15s)}
+.an.js .fs.in li::after{transform:scaleX(1)}
+.an.js .fs li::before{transition:background .4s,box-shadow .6s;transition-delay:calc(var(--i,0)*.55s + .15s)}
+.an.js .fs.in li::before{background:var(--m);box-shadow:0 0 0 6px rgba(94,234,212,.35)}
+.an.js .fs li i{transition:-webkit-text-stroke-color .6s,color .6s;transition-delay:calc(var(--i,0)*.55s + .3s)}
+.an.js .fs.in li i{color:var(--m);-webkit-text-stroke-color:var(--k)}
+.an .fs::after{display:none}
+.an .pk li{transition:background .3s}.an .pk li:hover{background:rgba(94,234,212,.06)}
+.an header::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--m);transform-origin:left;transform:scaleX(var(--p,0))}
+@media(max-width:820px){.an.js .mock[data-r]{transform:translateY(40px)}.an.js .mock[data-r].in{transform:none}}
+@media(prefers-reduced-motion:reduce){.an *,.an *::before,.an *::after{animation:none!important;transition:none!important}.an.js [data-r]{opacity:1;transform:none}.an .msg p{opacity:1}.an header::after{display:none}}
+`;
+const animJs = `<script>(()=>{const d=document,r=d.documentElement,b=d.body;b.classList.add('js');const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sel='main section>h2,.bx li,.fs,.fs li,.you2,.pk li,.mock,.two>div:first-child,.card,.faq details,.more a,.end>h2,.end>p,.end>a,.bn,.note,.cmp';
+const els=[...d.querySelectorAll(sel)].filter(e=>!e.closest('.hero'));
+const groups=new Map();els.forEach(e=>{const p=e.parentElement;e.dataset.r='';if(e.matches('.fs li'))e.style.setProperty('--i',[...e.parentElement.children].indexOf(e));else{const n=groups.get(p)||0;groups.set(p,n+1);e.style.setProperty('--i',Math.min(n,6))}});
+if(rm||!('IntersectionObserver'in window)){els.forEach(e=>e.classList.add('in'));return}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});els.forEach(e=>io.observe(e));
+const h=d.querySelector('header');let t=0;addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;h.style.setProperty('--p',Math.min(1,scrollY/Math.max(1,r.scrollHeight-innerHeight)))})},{passive:true})})()</script>`;
 const footer = index.match(/<p class="op">[\s\S]*?<\/p>/)[0];
 const ids = Object.keys(data.services);
 // služby z tej istej skupiny; keď je služba v skupine sama, ponúkneme ostatné
@@ -205,9 +247,9 @@ for (const id of ids) {
 <link rel="canonical" href="https://yanify.com/sluzby/${id}/">
 <link rel="icon" href="/mark.webp">
 <style>${fonts}</style>
-<style>${css}${menuCss}</style>
+<style>${css}${menuCss}${ANIM.has(id) ? animCss : ''}</style>
 </head>
-<body>
+<body${ANIM.has(id) ? ' class="an"' : ''}>
 <header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><nav>${menu()}<a href="/#cennik">Cenník</a><a href="/signin" data-login>Prihlásiť sa</a></nav><a class="btn" href="${START}">Vyskúšať</a></header>
 <main>
 <section class="hero">
@@ -268,7 +310,7 @@ for (const id of ids) {
   <nav><a href="/">Úvod</a><a href="/legal/terms-sk">Obchodné podmienky</a><a href="/legal/privacy-sk">Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk">Kontakt</a></nav>
   ${footer}
 </footer>
-${menuJs}${loginJs}${vidJs}
+${menuJs}${loginJs}${vidJs}${ANIM.has(id) ? animJs : ''}
 </body>
 </html>
 `;
