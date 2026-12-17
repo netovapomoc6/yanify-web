@@ -113,6 +113,8 @@ const GROUPS = [['AI Web+', '/#web'], ['AI Marketing+', '/#marketing'], ['AI Bus
 // scéna s robotom pre každú službu: [súbor v sluzby/img, vodorovné zarovnanie výrezu, popis]
 const VIS = {
   insights: ['web', '82%', 'AI robot Yanify skladá web zo sklenených panelov s grafom'],
+  rychlost: ['seo', '100%', 'AI robot Yanify stojí pri ceste, po ktorej sa ženú pruhy svetla'],
+  'klucove-slova': ['geo', '78%', 'AI robot Yanify sa díva na prepojené svietiace gule nad mestom'],
   'social-posts': ['marketing', '56%', 'AI robot Yanify diriguje obrie obrazovky v nočnom meste'],
   blog: ['blog', '92%', 'AI robot Yanify drží stĺpec svietiacich stránok článku'],
   seo: ['seo', '100%', 'AI robot Yanify stojí pri ceste, po ktorej sa ženú pruhy svetla'],
