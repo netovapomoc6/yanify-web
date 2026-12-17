@@ -121,7 +121,6 @@ const VIS = {
   geo: ['geo', '78%', 'AI robot Yanify sa díva na prepojené svietiace gule nad mestom'],
   newsletter: ['newsletter', '82%', 'AI robot Yanify vypúšťa nad mesto svietiace papierové lietadielka'],
   'google-profile': ['google-profile', '92%', 'AI robot Yanify kladie značku miesta na svietiaci model mesta'],
-  push: ['push', '100%', 'AI robot Yanify drží svietiaci zvonček, z ktorého sa šíria kruhy svetla'],
   invoicing: ['business', '14%', 'AI robot Yanify kráča chodbou, okolo prúdia svietiace obálky'],
   reminders: ['reminders', '100%', 'AI robot Yanify sa dotýka svietiaceho kruhu pripomínajúceho hodiny'],
   'web-chat': ['web-chat', '90%', 'AI robot Yanify za výkladom v noci, okolo neho bubliny rozhovoru'],
@@ -256,7 +255,7 @@ for (const id of ids) {
 <main>
 <section class="hero">
   <div class="ht">
-    <div class="back"><a href="/#sluzby">← Všetky služby</a><span>${esc(s.group)}</span>${soon ? '<span class="chip">Pripravujeme</span>' : ''}</div>
+    <div class="back"><a href="/#sluzby">← Všetky služby</a><span>${esc(s.group)}</span></div>
     <h1 class="d">${esc(s.name)}</h1>
     <p class="lead">${esc(s.lead)}</p>
     <div class="acts"><a class="btn" href="${START}">Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik">Cenník</a></div>
@@ -283,7 +282,7 @@ for (const id of ids) {
 <section>
   <h2 class="d">V ktorom balíku</h2>
   <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : String(value(cells[i])).split(', ').map((x) => `<span>${esc(x)}</span>`).join('<s>, </s>')}</strong></li>`).join('')}</ul>
-  <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Službu pripravujeme a sprístupníme ju postupne.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
+  <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Pomlčka znamená, že služba v balíku nie je.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
   ${s.cmp && !soon ? `<div class="cmp">${esc(s.cmp.text)}<a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank">Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
 </section>
 <section class="light${rich ? ' gl' : ''}">
