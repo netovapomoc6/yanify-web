@@ -87,7 +87,7 @@ form.ask input::placeholder{color:#5b706b}
 
 /* marquee */
 #mq{background:var(--m);color:#021413;overflow:hidden;padding:3.4vw 0 3vw;--p:0}
-#mq div{white-space:nowrap;font-size:clamp(70px,13vw,240px);transform:translateX(calc(4vw - var(--p)*110vw));will-change:transform}
+#mq div{white-space:nowrap;font-size:clamp(70px,13vw,240px);transform:translateX(calc(4vw - clamp(0,(var(--p) - .12)/.62,1)*var(--t,110vw)));will-change:transform}
 
 /* trial timeline */
 #flow{background:var(--w);color:var(--k);padding:clamp(72px,10vw,160px) var(--gut);--p:0}
@@ -574,7 +574,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
 </section>
 
 <section id="mq" data-view aria-label="Náhľad za pár minút, od 4,99 € mesačne, 14 dní zadarmo">
-  <div class="d" aria-hidden="true">Náhľad za pár minút — od 4,99 € mesačne — 14 dní zadarmo — Náhľad za pár minút —</div>
+  <div class="d" aria-hidden="true">Náhľad za pár minút — od 4,99 € mesačne — 14 dní zadarmo</div>
 </section>
 
 <section id="flow" data-view data-light>
@@ -754,6 +754,7 @@ if(!reduce&&innerWidth>820)pins.filter(o=>o.v).reduce((q,o)=>q.then(()=>fetch(o.
 if(!reduce&&innerWidth<=820){const v=pins[0].v;v.muted=true;v.loop=true;v.autoplay=true;v.src='v1m.mp4';v.addEventListener('playing',()=>v.classList.add('on'),{once:true});v.play().catch(()=>{})}
 
 let snap=0;
+const mqd=document.querySelector('#mq .d');const mqFit=()=>mqd.parentNode.style.setProperty('--t',Math.max(0,mqd.scrollWidth-innerWidth*.92)+'px');mqFit();addEventListener('resize',mqFit);if(document.fonts)document.fonts.ready.then(mqFit);
 function frame(){
   if(snap>0)snap--;
   const vh=innerHeight,doc=document.documentElement;
