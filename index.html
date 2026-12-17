@@ -504,7 +504,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
         <li>Viditeľnosť v AI vyhľadávaní <span>aj v ChatGPT</span></li>
         <li>Firemný profil na Googli <span>pravidelné novinky</span></li>
       </ul>
-      <div class="ft"><span>Od balíka Pro, časť v Max</span><a class="btn" href="#cennik">Chcem marketing</a></div>
+      <div class="ft"><span>Od balíka Pro, časť v balíku Max</span><a class="btn" href="#cennik">Chcem marketing</a></div>
     </aside>
   </div>
 </section>
@@ -635,7 +635,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
   <div class="plans">
     <div class="plan"><div class="n">Start</div><p class="pfor mo1">Web, o ktorý sa nemusíte starať</p><div class="d pr">4,99 €<small>mesačne bez DPH, prvý rok</small></div><div class="tot">Prvý rok 73,65 € s DPH, potom 97,90 € ročne</div><ul><li>Web do 100 stránok</li><li>3 úpravy mesačne</li><li>Hosting, SSL, denné zálohy</li><li>Vlastná doména</li><li>Výzvy na úhradu: do 20 mesačne</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Start</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
     <div class="plan top"><div class="n">Pro <span class="rb">Odporúčané</span></div><p class="pfor mo1">Web, marketing aj pripomienky v jednom</p><div class="d pr">14,99 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 221,25 € s DPH ročne</div><ul><li>Všetko zo Startu, 10 úprav mesačne</li><li>Doména a 3 firemné e-maily</li><li>Príspevky, blog a SEO</li><li>Chat na webe 24/7</li><li>Pripomienky a týždenný report</li></ul><a class="btn" href="/welcome">Vyskúšať Pro</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
-    <div class="plan"><div class="n">Max</div><p class="pfor mo1">Všetko naplno: ponuky, recenzie, rezervácie</p><div class="d pr">29,99 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 442,65 € s DPH ročne</div><ul><li>Všetko z Pro, drobné úpravy bez limitu</li><li>Online rezervácie a ďalší jazyk</li><li>12 príspevkov a 4 články mesačne</li><li>Cenové ponuky a recenzie</li><li>Denný prehľad: komu sa ozvať</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Max</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
+    <div class="plan"><div class="n">Max</div><p class="pfor mo1">Všetko naplno: ponuky, recenzie, rezervácie</p><div class="d pr">29,99 €<small>mesačne bez DPH</small></div><div class="tot">Spolu 442,65 € s DPH ročne</div><ul><li>Všetko z balíka Pro, drobné úpravy bez limitu</li><li>Online rezervácie a ďalší jazyk</li><li>12 príspevkov a 4 články mesačne</li><li>Cenové ponuky a recenzie</li><li>Denný prehľad: komu sa ozvať</li></ul><a class="btn ghost" href="/welcome">Vyskúšať Max</a><p class="tri mo1">14 dní zadarmo, zrušíte online</p></div>
   </div>
   <p class="note">Pri pokladni sa DPH upraví podľa vašej krajiny. Vyšší balík si zvolíte kedykoľvek.</p>
   <p class="note mo1">Služby označené „Pripravujeme“ sú súčasťou balíka a sprístupňujeme ich postupne.</p>
@@ -675,7 +675,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
     <div class="pr"><div class="pn"><a href="/sluzby/daily-brief/">Denný prehľad: komu sa ozvať</a></div><div class="pv"><span class="na" role="img" aria-label="nie je v balíku"></span></div><div class="pv rec"><span class="na" role="img" aria-label="nie je v balíku"></span></div><div class="pv">v pracovné dni</div></div>
     <div class="pkf"><div></div><div><a class="btn ghost" href="/welcome"><span class="lw">Vyskúšať&nbsp;</span>Start</a></div><div class="rec"><a class="btn" href="/welcome"><span class="lw">Vyskúšať&nbsp;</span>Pro</a></div><div><a class="btn ghost" href="/welcome"><span class="lw">Vyskúšať&nbsp;</span>Max</a></div></div>
   </div>
-  <p class="note">Rozhýbané obrázky pridávame po prvej úhrade. Drobné úpravy v Max platia pri férovom používaní.</p>
+  <p class="note">Rozhýbané obrázky pridávame po prvej úhrade. Drobné úpravy v balíku Max platia pri férovom používaní.</p>
   <div class="pk"><div class="pgt"><div><h3>V cene</h3></div></div></div>
   <div class="adds">
     <div>Textové logo <span>v cene</span></div>
@@ -817,7 +817,7 @@ document.getElementById('ask').addEventListener('submit',e=>{
 (function(){
   var pk=document.querySelector('#sluzby .pk'),cards=[].slice.call(document.querySelectorAll('#cennik .plan'));
   if(!pk||cards.length!==3)return;
-  var lead=['V balíku máte:','Všetko zo Startu a navyše:','Všetko z Pro a navyše:'],last=[],g='';
+  var lead=['V balíku máte:','Všetko zo Startu a navyše:','Všetko z balíka Pro a navyše:'],last=[],g='';
   var out=cards.map(function(c,i){var d=document.createElement('div');d.className='pls mo1';d.innerHTML='<p>'+lead[i]+'</p>';return d});
   [].forEach.call(pk.children,function(r){
     if(r.classList.contains('pgt')){g=r.querySelector('h3').textContent;return}
