@@ -408,6 +408,13 @@ form.ask input{font-size:16px}
 #porovnanie .cmp>div:nth-child(4n+3):not(.h)::before{content:"Agentúra"}
 #porovnanie .cmp>div.y:not(.h)::before{content:"Yanify";opacity:.75}
 }
+/*pm*/#porovnanie .cmp>div.y:has(img){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center}
+#porovnanie .cmp>div.y:has(img)::before{grid-column:1;grid-row:1;align-self:end}
+#porovnanie .cmp>div.y .t{grid-column:1;grid-row:2;align-self:start}
+#porovnanie .cmp>div.y img{grid-column:2;grid-row:1/3;width:clamp(120px,13vw,200px);height:auto;border-radius:12px;display:block;margin:-4px -6px -8px 0;transform:rotate(2.5deg);box-shadow:0 6px 18px rgba(2,20,19,.35);transition:transform .35s}
+#porovnanie .cmp>div.y:hover img{transform:rotate(-1.5deg) scale(1.05)}
+@media(max-width:820px){#porovnanie .cmp>div.y img{width:112px}}
+@media(prefers-reduced-motion:reduce){#porovnanie .cmp>div.y img{transition:none}}
 @media(max-width:820px) and (max-height:700px){.panel{padding-top:16px}.panel h3{font-size:29px}.panel>p{font-size:14.5px;line-height:1.4}.panel ul{margin-top:10px}.panel li{padding:6px 0;font-size:14.5px}.panel .ft>span{display:none}.fin h2{font-size:50px}.fin p{font-size:15.5px;margin:10px 0 16px}}
 @media(max-width:820px) and (prefers-reduced-motion:reduce){.panel{--b2:1}.pitch{--a:1}}
 /*sl*/.dd summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;opacity:.85}.dd summary::-webkit-details-marker{display:none}.dd[open] summary,.dd summary:hover{opacity:1}
@@ -590,9 +597,9 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
   <h2 class="d">Tri cesty<br>k webu.</h2>
   <div class="cmp">
     <div class="h x"></div><div class="h">Robím si sám</div><div class="h">Agentúra</div><div class="h y">Yanify</div>
-    <div class="rl">Kedy uvidíte web</div><div>Keď si nájdete čas</div><div>Podľa ich kalendára</div><div class="y">Náhľad za pár minút</div>
-    <div class="rl">Kto robí prácu</div><div>Vy, po večeroch</div><div>Agentúra, vy pripomienkujete</div><div class="y">AI, vy len schvaľujete</div>
-    <div class="rl">Ako platíte</div><div>Každý nástroj zvlášť</div><div>Väčšia suma vopred</div><div class="y">Od 4,99 € mesačne, 14 dní zadarmo</div>
+    <div class="rl">Kedy uvidíte web</div><div>Keď si nájdete čas</div><div>Podľa ich kalendára</div><div class="y"><span class="t">Náhľad za pár minút</span><img src="pm1.webp" alt="Maskot Yanify so stopkami a hotovým webom, ktorý vyskočil z hriankovača" width="560" height="373" loading="lazy" decoding="async"></div>
+    <div class="rl">Kto robí prácu</div><div>Vy, po večeroch</div><div>Agentúra, vy pripomienkujete</div><div class="y"><span class="t">AI, vy len schvaľujete</span><img src="pm2.webp" alt="Maskot Yanify žongluje s webmi, kým si majiteľ pochutnáva na káve" width="560" height="373" loading="lazy" decoding="async"></div>
+    <div class="rl">Ako platíte</div><div>Každý nástroj zvlášť</div><div>Väčšia suma vopred</div><div class="y"><span class="t">Od 4,99 € mesačne, 14 dní zadarmo</span><img src="pm3.webp" alt="Maskot Yanify hádže mincu do prasiatka, smutný vrece peňazí je prečiarknuté" width="560" height="373" loading="lazy" decoding="async"></div>
     <div class="rl">Úpravy webu</div><div>Naučíte sa editor</div><div>E-mail a čakanie</div><div class="y">Jednou vetou v appke</div>
     <div class="rl">Príspevky a články</div><div>Píšete sami</div><div>Za príplatok</div><div class="y">V balíku Pro</div>
   </div>
