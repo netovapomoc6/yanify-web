@@ -753,13 +753,15 @@ if(!reduce&&innerWidth>820)pins.filter(o=>o.v).reduce((q,o)=>q.then(()=>fetch(o.
 
 if(!reduce&&innerWidth<=820){const v=pins[0].v;v.muted=true;v.loop=true;v.autoplay=true;v.src='v1m.mp4';v.addEventListener('playing',()=>v.classList.add('on'),{once:true});v.play().catch(()=>{})}
 
+let snap=0;
 function frame(){
+  if(snap>0)snap--;
   const vh=innerHeight,doc=document.documentElement;
   bar.style.transform='scaleX('+clamp(scrollY/(doc.scrollHeight-vh),0,1)+')';
   for(const o of pins){
     const r=o.el.getBoundingClientRect();
     const t=clamp(-r.top/(r.height-vh),0,1);
-    o.p+=(t-o.p)*(reduce?1:(o.el.id==='hero'||o.el.id==='end')?.08:.14);
+    o.p+=(t-o.p)*(reduce||snap>0?1:(o.el.id==='hero'||o.el.id==='end')?.08:.14);
     if(Math.abs(t-o.p)<.0004)o.p=t;
     if(!reduce)o.el.style.setProperty('--p',o.p.toFixed(4));
     if(o.ok&&r.bottom>0&&r.top<vh){
@@ -770,7 +772,7 @@ function frame(){
   for(const o of views){
     const r=o.el.getBoundingClientRect();
     const t=clamp((vh-r.top)/(vh+r.height),0,1);
-    o.p+=(t-o.p)*(reduce?1:.14);
+    o.p+=(t-o.p)*(reduce||snap>0?1:.14);
     o.el.style.setProperty('--p',o.p.toFixed(4));
   }
   const sp=clamp((views[0].p-.2)/.5,0,1)*spans.length;
@@ -781,7 +783,7 @@ function frame(){
 }
 requestAnimationFrame(frame);
 
-document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');if(!l)return;const mob=innerWidth<=820;let h=l.getAttribute('href');if(mob&&h==='#sluzby'&&document.documentElement.classList.contains('mj'))h='#cennik';const t=document.querySelector(h);if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY+(mob?(t.id==='hero'||t.classList.contains('ch')?(t.offsetHeight-innerHeight)*.86:0):t.id==='hero'?innerHeight*1.9:t.classList.contains('ch')?innerHeight*1.3:0),behavior:reduce?'auto':'smooth'})});
+document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');if(!l)return;const mob=innerWidth<=820;let h=l.getAttribute('href');if(mob&&h==='#sluzby'&&document.documentElement.classList.contains('mj'))h='#cennik';const t=document.querySelector(h);if(!t)return;e.preventDefault();snap=4;scrollTo({top:t.getBoundingClientRect().top+scrollY+(mob?(t.id==='hero'||t.classList.contains('ch')?(t.offsetHeight-innerHeight)*.86:0):t.id==='hero'?innerHeight*1.9:t.classList.contains('ch')?innerHeight*1.3:0),behavior:'auto'})});
 // mobil: príchod z inej stránky na /#produkt skončí na celom paneli
 if(innerWidth<=820&&location.hash.length>1){let t=null;try{t=document.querySelector(location.hash)}catch(e){}if(t&&t.classList.contains('ch')){const go=()=>scrollTo(0,t.getBoundingClientRect().top+scrollY+(t.offsetHeight-innerHeight)*.86);const sh=()=>hd.classList.remove('hh');go();addEventListener('load',()=>{go();setTimeout(sh,120);setTimeout(sh,500)})}}
 document.getElementById('ask').addEventListener('submit',e=>{
