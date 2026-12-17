@@ -135,6 +135,7 @@ form.ask input::placeholder{color:#5b706b}
 .win .nv i{font-style:normal;font-weight:500;opacity:.75;word-spacing:.6em}
 .win b{font:400 clamp(30px,4.4vw,76px)/1.06 var(--d);text-transform:uppercase;margin-top:auto;max-width:78%}
 .win .cta{align-self:flex-start;margin-top:5%;background:var(--c2);color:var(--c1);font:700 clamp(10px,.95vw,15px) var(--b);padding:.8em 1.4em}
+.win.img{padding:0;display:block}.win.img::after{display:none}.win.img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}.win.img:hover img{transform:scale(1.04)}
 .cap{display:flex;justify-content:space-between;gap:12px;padding-top:14px;font-weight:600}
 .cap span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--m)}
 /* B: compare */
@@ -561,6 +562,9 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
 <section id="ukazky" data-view>
   <div class="shd"><h2 class="d">Takto môže<br>vyzerať váš.</h2><p>Ukážky webov podľa remesla. Nie sú to weby skutočných zákazníkov, slúžia na predstavu.</p></div>
   <div class="rail">
+    <div class="demo"><a class="win img" href="ukazky/geodezia/" target="_blank" rel="noopener" aria-label="Ukážka: Geodézia"><img src="ukazky/geodezia/nahlad.webp" width="1200" height="900" loading="lazy" alt="Ukážka webu geodetickej firmy"></a><div class="cap">Geodézia <span>Ukážka</span></div></div>
+    <div class="demo"><a class="win img" href="ukazky/makler/" target="_blank" rel="noopener" aria-label="Ukážka: Realitný maklér"><img src="ukazky/makler/nahlad.webp" width="1200" height="900" loading="lazy" alt="Ukážka webu realitného makléra"></a><div class="cap">Realitný maklér <span>Ukážka</span></div></div>
+    <div class="demo"><a class="win img" href="ukazky/ubytovanie/" target="_blank" rel="noopener" aria-label="Ukážka: Ubytovanie"><img src="ukazky/ubytovanie/nahlad.webp" width="1200" height="900" loading="lazy" alt="Ukážka webu ubytovania"></a><div class="cap">Ubytovanie <span>Ukážka</span></div></div>
     <div class="demo"><div class="win" style="--c1:#f3e7da;--c2:#2a1711;--c3:#d9764f"><div class="nv"><span>Salón Lea</span><i>Služby Cenník Rezervácia</i></div><b>Strih, ktorý drží.</b><span class="cta">Rezervovať termín</span></div><div class="cap">Kaderníctvo <span>Ukážka</span></div></div>
     <div class="demo"><div class="win" style="--c1:#f6d21f;--c2:#101010;--c3:#fff3a6"><div class="nv"><span>Elektro Hronec</span><i>Práce Referencie Kontakt</i></div><b>Zapojíme. Opravíme.</b><span class="cta">Poslať dopyt</span></div><div class="cap">Elektrikár <span>Ukážka</span></div></div>
     <div class="demo"><div class="win" style="--c1:#12372a;--c2:#f4ecd8;--c3:#c9a25d"><div class="nv"><span>Kaviareň Pod vežou</span><i>Menu Otvorené Kde sme</i></div><b>Káva pražená tu.</b><span class="cta">Pozrieť menu</span></div><div class="cap">Kaviareň <span>Ukážka</span></div></div>

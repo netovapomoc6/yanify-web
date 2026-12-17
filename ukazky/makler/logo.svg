@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-label="Alvern Reality">
+  <g fill="none" stroke="#12271F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 40V20a13 13 0 0 1 26 0v20"/>
+    <path d="M17 40V28a5 5 0 0 1 10 0v12"/>
+    <path d="M4 40h36"/>
+  </g>
+  <circle cx="22" cy="14.5" r="1.7" fill="#B48A4E"/>
+  <text x="54" y="29" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="25" letter-spacing="4.5" fill="#12271F">ALVERN</text>
+  <text x="55" y="42" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="8" font-weight="600" letter-spacing="4.6" fill="#8A6532">REALITY</text>
+</svg>
