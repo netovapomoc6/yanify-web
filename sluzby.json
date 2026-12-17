@@ -671,6 +671,66 @@
     "text": "Samostatný AI chat na web, napríklad Chatbase, má platený program od 32 $ mesačne pri ročnej platbe."
    }
   },
+  "email-replies": {
+   "group": "AI Business+",
+   "row": "E-maily so zákazníkmi",
+   "name": "E-maily so zákazníkmi",
+   "short": "Odpovede zákazníkom pripravené na jedno kliknutie.",
+   "lead": "AI pozná vašu firmu z podkladov a na e-maily zákazníkov pripraví odpoveď vo vašom štýle. Vám ju stačí schváliť jedným klikom. Keď si na AI zvyknete, môžete v profile zapnúť automatické odpovedanie.",
+   "ai": [
+    "Prečíta e-mail zákazníka a pripraví odpoveď z podkladov vašej firmy.",
+    "Píše vo vašom štýle a vašim tónom.",
+    "Zložitejšie a citlivé veci nechá na vás."
+   ],
+   "you": "Odpoveď schválite jedným klikom alebo upravíte. Automatické odpovedanie si zapnete a vypnete v profile.",
+   "benefits": [
+    [
+     "Odpoveď stačí odkliknúť",
+     "Namiesto písania celého e-mailu si odpoveď prečítate a schválite jedným klikom. Zákazník dostane odpoveď rýchlejšie a vy ušetríte čas."
+    ],
+    [
+     "Píše podľa vašej firmy",
+     "AI vychádza z cenníka, služieb a podkladov, ktoré jej dáte. Preto odpovedá k veci a vo vašom štýle, nie všeobecne."
+    ],
+    [
+     "Dôveru si budujete postupne",
+     "Najprv každú odpoveď schvaľujete vy. Keď uvidíte, že AI odpovedá dobre, môžete v profile jedným klikom zapnúť automatické odpovedanie."
+    ],
+    [
+     "Kontrolu máte vždy vy",
+     "Automatické odpovedanie môžete kedykoľvek vypnúť. Veci, ktoré vyžadujú vás, vám AI nechá."
+    ]
+   ],
+   "demo": {
+    "title": "E-mail · odpoveď zákazníkovi",
+    "body": "Dobrý deň, ďakujeme za správu. V sobotu máme otvorené do 12:00. Ak vám vyhovuje 10:00, termín vám rezervujeme.",
+    "approve": true,
+    "heading": "Takto vyzerá schválenie",
+    "sub": "Odpoveď si najprv pozriete a až potom rozhodnete, či pôjde zákazníkovi."
+   },
+   "faq": [
+    [
+     "Odíde e-mail bez môjho schválenia?",
+     "Nie. Predvolene každú odpoveď najprv schvaľujete vy. Až keď sami zapnete automatické odpovedanie v profile, odpovedá AI sama."
+    ],
+    [
+     "Čo je automatické odpovedanie?",
+     "Voliteľné nastavenie v profile. AI vtedy odošle odpoveď bez schvaľovania. Môžete ho kedykoľvek vypnúť."
+    ],
+    [
+     "Môže AI odpovedať nepresne?",
+     "Áno, sem-tam sa môže stať nedorozumenie alebo nesprávna informácia. Zapnutím automatického odpovedania s tým súhlasíte podľa obchodných podmienok. Preto odporúčame začať pri bežných otázkach a udržiavať podklady aktuálne."
+    ],
+    [
+     "Odkiaľ AI vie, čo odpovedať?",
+     "Z podkladov vašej firmy, teda z webu, cenníka a informácií, ktoré jej dáte. Nevymýšľa si ceny ani termíny."
+    ],
+    [
+     "Z akej adresy odpoveď odíde?",
+     "Odíde s vaším menom a odpovede zákazníka prídu vám."
+    ]
+   ]
+  },
   "owner-report": {
    "group": "AI Business+",
    "row": "Týždenný prehľad majiteľa",

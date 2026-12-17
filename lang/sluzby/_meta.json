@@ -188,6 +188,9 @@
  "web-chat.name": {
   "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
  },
+ "email-replies.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
  "owner-report.name": {
   "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
  },
@@ -1232,6 +1235,105 @@
  "web-chat.a5": {
   "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
  },
+ "email-replies.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "email-replies.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "email-replies.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "email-replies.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "email-replies.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "email-replies.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "email-replies.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "email-replies.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "email-replies.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "email-replies.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "email-replies.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "email-replies.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "email-replies.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "email-replies.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "email-replies.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "email-replies.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "email-replies.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "email-replies.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "email-replies.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "email-replies.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "email-replies.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "email-replies.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "email-replies.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "email-replies.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
  "owner-report.title": {
   "ctx": "titulok stránky: názov služby – Yanify"
  },
@@ -1797,6 +1899,9 @@
   "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
  },
  "m:Chat na webe 24/7": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:E-maily so zákazníkmi": {
   "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
  },
  "m:Týždenný prehľad majiteľa": {
