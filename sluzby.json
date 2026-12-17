@@ -64,6 +64,140 @@
     ]
    ]
   },
+  "rychlost": {
+   "group": "AI Web+",
+   "row": "Rýchlosť webu 95–100 bodov",
+   "name": "Rýchlosť webu 95–100 bodov",
+   "short": "Meriame oficiálnymi nástrojmi Googlu, cieľ je 95–100 bodov.",
+   "lead": "Web meriame v PageSpeed Insights a Core Web Vitals, čo sú oficiálne nástroje Googlu. Cieľ je 95 až 100 bodov na mobile aj na počítači. Meranie opakujeme každý týždeň a keď sa hodnota zhorší, AI to opraví.",
+   "ai": [
+    "Zmeria web v PageSpeed Insights na mobile aj počítači.",
+    "Skontroluje Core Web Vitals: rýchle načítanie, stabilné rozloženie a rýchlu odozvu.",
+    "Pri poklese nájde príčinu, opraví ju so zálohou a meria znova."
+   ],
+   "you": "Nič. Aktuálne body vidíte v appke.",
+   "benefits": [
+    [
+     "Meriame tým, čím meria Google",
+     "PageSpeed Insights a Core Web Vitals sú oficiálne nástroje Googlu. Nespoliehame sa na vlastné merania, ktoré by vyzerali lepšie.",
+     "PageSpeed Insights (Google)",
+     "https://developers.google.com/speed/docs/insights/v5/about"
+    ],
+    [
+     "Zelená škála je od 90 bodov",
+     "Google označuje výsledok 90 až 100 ako dobrý. Náš cieľ je 95 až 100, aby ste mali rezervu aj pri kolísaní merania.",
+     "Google",
+     "https://developers.google.com/speed/docs/insights/v5/about"
+    ],
+    [
+     "Limity spĺňa len polovica webov",
+     "Podľa HTTP Archive (Web Almanac 2025) má dobré Core Web Vitals 48 % webov na mobile a 56 % na počítači. Rýchly web je teda stále výhoda.",
+     "HTTP Archive, Web Almanac 2025",
+     "https://almanac.httparchive.org/en/2025/performance"
+    ],
+    [
+     "Kontrola každý týždeň",
+     "Rýchlosť sa časom zhoršuje, keď pribúdajú obrázky a skripty. Preto meriame pravidelne a opravujeme skôr, než si to všimnú návštevníci."
+    ]
+   ],
+   "demo": {
+    "title": "Rýchlosť v appke",
+    "body": "Mobil: cieľ 95–100 bodov\nPočítač: cieľ 95–100 bodov\nCore Web Vitals: načítanie, stabilita, odozva\nPosledné meranie: tento týždeň",
+    "approve": false,
+    "heading": "Takto vyzerá výstup",
+    "sub": "Takto si môžete predstaviť, čo od služby dostanete."
+   },
+   "faq": [
+    [
+     "Garantujete 100 bodov?",
+     "Nie. Cieľ je 95 až 100 bodov, ale body závisia aj od obsahu, ktorý na web pridáte (veľké videá, cudzie skripty). Keď hodnota klesne, opravíme ju."
+    ],
+    [
+     "Zaručí vysoké skóre prvé miesto v Googli?",
+     "Nie. Rýchlosť je jedným z mnohých faktorov a poradie nezaručí nikto. Rýchly web ale návštevníkov menej odradí."
+    ],
+    [
+     "Kde vidím výsledky?",
+     "V appke a priamo v PageSpeed Insights, kde si ich môžete overiť sami."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ],
+    [
+     "Dostanem peniaze späť, ak mi to nesadne?",
+     "Ak do 14 dní od prvej platby predplatné zrušíte alebo od zmluvy odstúpite, vrátime vám celú prvú platbu."
+    ]
+   ]
+  },
+  "klucove-slova": {
+   "group": "AI Web+",
+   "row": "Kľúčové slová z Googlu",
+   "name": "Kľúčové slová z Googlu",
+   "short": "Texty webu píšeme so slovami, ktoré ľudia naozaj hľadajú.",
+   "lead": "Pred stavbou webu zistíme, ako vaše služby hľadajú zákazníci. Použijeme nástroje Googlu: Keyword Planner a Search Console. Tieto slová potom dáme do nadpisov, textov a popisov stránok, aby ste sa v Googli aj v AI nachádzali.",
+   "ai": [
+    "Z Google Keyword Planner zistí, aké slová zákazníci hľadajú a koľkokrát mesačne.",
+    "Najvhodnejšie slová zapracuje do nadpisov, textov a popisov stránok.",
+    "Keď web beží, v Search Console sleduje, podľa čoho vás ľudia naozaj nachádzajú, a texty dolaďuje."
+   ],
+   "you": "Nič. Slová a ich zapracovanie vidíte v appke.",
+   "benefits": [
+    [
+     "Slová, ktoré ľudia naozaj hľadajú",
+     "Keyword Planner je oficiálny nástroj Googlu, ktorý ukazuje, ako často sa výrazy hľadajú. Nehádame, čo by zákazníci mohli zadať.",
+     "Google Ads Pomocník",
+     "https://support.google.com/google-ads/answer/7337243"
+    ],
+    [
+     "Vidíte, ako vás nachádzajú",
+     "Search Console ukazuje, na aké dotazy sa váš web zobrazil v Googli a koľkokrát naň ľudia klikli. Podľa toho texty dolaďujeme.",
+     "Google Search Console",
+     "https://support.google.com/webmasters/answer/7576553"
+    ],
+    [
+     "Slová na správnych miestach",
+     "Google odporúča písať texty tak, ako by o téme hovorili ľudia, a mať jasné nadpisy a popisy stránok. Presne tam kľúčové slová umiestňujeme.",
+     "Google Search Central",
+     "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    ],
+    [
+     "Bez natláčania slov do textu",
+     "Opakovanie slov na silu Google považuje za spam, preto texty ostávajú prirodzené a čitateľné.",
+     "Google Search Central",
+     "https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing"
+    ]
+   ],
+   "demo": {
+    "title": "Kľúčové slová v appke",
+    "body": "Hľadané slovo a mesačný počet hľadaní\nNa ktorej stránke je slovo použité\nNa aké dotazy sa web zobrazil v Googli\nČo sme v texte upravili",
+    "approve": false,
+    "heading": "Takto vyzerá výstup",
+    "sub": "Takto si môžete predstaviť, čo od služby dostanete."
+   },
+   "faq": [
+    [
+     "Garantujete prvé miesto v Googli?",
+     "Nie. Správne slová pomôžu, ale poradie nezaručí nikto. Slová vyberáme podľa skutočných dát Googlu, nie odhadom."
+    ],
+    [
+     "Čo ak je web nový a nemá návštevnosť?",
+     "Na začiatku vychádzame z Keyword Planner. Keď web získa návštevnosť, pridáme údaje zo Search Console, ktoré ukazujú skutočné dotazy."
+    ],
+    [
+     "Je to súčasť SEO a GEO?",
+     "Áno, je to jeho základ. Rovnaké slová a jasné texty pomáhajú aj AI asistentom pochopiť, čo ponúkate."
+    ],
+    [
+     "Ako predplatné zruším?",
+     "Kedykoľvek v appke (Účet → Zrušiť predplatné → Potvrdiť) alebo e-mailom. Služba beží do konca zaplateného obdobia."
+    ],
+    [
+     "Dostanem peniaze späť, ak mi to nesadne?",
+     "Ak do 14 dní od prvej platby predplatné zrušíte alebo od zmluvy odstúpite, vrátime vám celú prvú platbu."
+    ]
+   ]
+  },
   "social-posts": {
    "group": "AI Marketing+",
    "row": "Príspevky na sociálne siete",
