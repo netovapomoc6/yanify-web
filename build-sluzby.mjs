@@ -3,7 +3,9 @@
 // štýl (písma, farby, tlačidlá) tiež. Po zmene tabuľky na úvode stačí skript spustiť znova.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
-const index = readFileSync('index.html', 'utf8');
+// index.html je označený pre preklady (data-i18n, pozri build-i18n.mjs): čítame ho bez týchto atribútov, zapisujeme pôvodný text s nimi
+const raw = readFileSync('index.html', 'utf8');
+const index = raw.replace(/ data-i18n(-attr)?="[^"]*"/g, '');
 const data = JSON.parse(readFileSync('sluzby.json', 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const START = '/welcome';
@@ -119,10 +121,10 @@ const VIS = {
   geo: ['geo', '78%', 'AI robot Yanify sa díva na prepojené svietiace gule nad mestom'],
   newsletter: ['newsletter', '82%', 'AI robot Yanify vypúšťa nad mesto svietiace papierové lietadielka'],
   'google-profile': ['google-profile', '92%', 'AI robot Yanify kladie značku miesta na svietiaci model mesta'],
-  push: ['push', '100%', 'AI robot Yanify drží svietiaci zvonček, z ktorého sa šíria kruhy svetla'],
   invoicing: ['business', '14%', 'AI robot Yanify kráča chodbou, okolo prúdia svietiace obálky'],
   reminders: ['reminders', '100%', 'AI robot Yanify sa dotýka svietiaceho kruhu pripomínajúceho hodiny'],
   'web-chat': ['web-chat', '90%', 'AI robot Yanify za výkladom v noci, okolo neho bubliny rozhovoru'],
+  'email-replies': ['email-replies', '90%', 'AI robot Yanify schvaľuje svietiace obálky e-mailov jedným kliknutím'],
   'owner-report': ['owner-report', '86%', 'AI robot Yanify ukazuje na svietiace stĺpce grafu na terase'],
   quotes: ['quotes', '92%', 'AI robot Yanify skladá ponuku zo sklenených tabuliek'],
   reviews: ['reviews', '66%', 'AI robot Yanify vypúšťa nad mesto päť svietiacich hviezd'],
@@ -160,6 +162,7 @@ const RICH = new Set(['blog']);
 const SAY = {
   seo: 'Kontrola webu je hotová.',
   'web-chat': 'Takto odpovedám na vašom webe.',
+  'email-replies': 'Takto vám pripravím odpoveď.',
   'owner-report': 'Tu je váš týždeň v skratke.',
   'daily-brief': 'Dobré ráno. Dnes sa ozvite týmto ľuďom.',
 };
@@ -254,7 +257,7 @@ for (const id of ids) {
 <main>
 <section class="hero">
   <div class="ht">
-    <div class="back"><a href="/#sluzby">← Všetky služby</a><span>${esc(s.group)}</span>${soon ? '<span class="chip">Pripravujeme</span>' : ''}</div>
+    <div class="back"><a href="/#sluzby">← Všetky služby</a><span>${esc(s.group)}</span></div>
     <h1 class="d">${esc(s.name)}</h1>
     <p class="lead">${esc(s.lead)}</p>
     <div class="acts"><a class="btn" href="${START}">Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik">Cenník</a></div>
@@ -281,7 +284,7 @@ for (const id of ids) {
 <section>
   <h2 class="d">V ktorom balíku</h2>
   <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : String(value(cells[i])).split(', ').map((x) => `<span>${esc(x)}</span>`).join('<s>, </s>')}</strong></li>`).join('')}</ul>
-  <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Službu pripravujeme a sprístupníme ju postupne.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
+  <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Pomlčka znamená, že služba v balíku nie je.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
   ${s.cmp && !soon ? `<div class="cmp">${esc(s.cmp.text)}<a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank">Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
 </section>
 <section class="light${rich ? ' gl' : ''}">
@@ -319,7 +322,7 @@ ${menuJs}${loginJs}${vidJs}${ANIM.has(id) ? animJs : ''}
 }
 
 // odkazy z tabuľky na úvodnej stránke + mapa stránok
-let next = index;
+let next = raw;
 for (const id of ids) {
   const name = data.services[id].row;
   next = next.replace(`<div class="pn">${name}<`, `<div class="pn"><a href="/sluzby/${id}/">${name}</a><`);
@@ -337,6 +340,6 @@ header nav{align-items:center}header.rl .dd summary{color:var(--k)}
 #mm .ms b{display:block;margin:16px 0 4px;font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--m)}#mm .ms a{display:block;font:600 18px/1.3 var(--b);text-transform:none;padding:7px 0}
 header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{transition:transform .3s,color .3s}@media(max-width:820px){header.hh{transform:translateY(-100%)}header.hh:focus-within{transform:none}}@media(prefers-reduced-motion:reduce){header{transition:none}}@media(max-width:1060px){header nav>a[href="#appka"],header nav>a[href="#web"],header nav>a[href="#marketing"],header nav>a[href="#business"]{display:none}}/*/sl*/</style>`);
 if (!next.includes('.pn a{')) next = next.replace(/<\/style>(?=\s*<\/head>)/, '.pn a{text-underline-offset:3px;text-decoration-color:rgba(94,234,212,.5)}.pn a:hover{color:var(--m)}\n</style>');
-if (next !== index) writeFileSync('index.html', next);
+if (next !== raw) writeFileSync('index.html', next);
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...ids.map((i) => `sluzby/${i}/`)].map((p) => `  <url><loc>https://yanify.com/${p}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`${ids.length} stránok`);

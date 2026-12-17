@@ -1,0 +1,132 @@
+// Preklady úvodnej stránky do lang/<kód>.json (zdroj: lang/sk.json z build-i18n.mjs).
+//   node translate-i18n.mjs                 preloží len chýbajúce a zmenené kľúče vo všetkých jazykoch
+//   node translate-i18n.mjs pl de           len vybrané jazyky
+//   node translate-i18n.mjs --check         overí všetky jazykové súbory (počet kľúčov, prázdne, značky, ceny, značky produktov)
+// Prekladá lacný model cez OpenRouter (skript ~/.claude/bin/openrouter.py), posiela sa len text stránky.
+import { readFileSync, writeFileSync, existsSync, mkdtempSync } from 'node:fs';
+import { execFile } from 'node:child_process';
+import { tmpdir, homedir } from 'node:os';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+
+const MODEL = 'deepseek/deepseek-v4.1-flash';
+const PY = join(homedir(), '.claude', 'bin', 'openrouter.py');
+const LANGS = {
+  cs: 'Czech', en: 'English', de: 'German', pl: 'Polish', hu: 'Hungarian', uk: 'Ukrainian', es: 'Spanish (Spain)', pt: 'Portuguese (Portugal)',
+  fr: 'French', it: 'Italian', nl: 'Dutch', ro: 'Romanian', hr: 'Croatian', sl: 'Slovenian', sv: 'Swedish', da: 'Danish', fi: 'Finnish',
+  no: 'Norwegian (Bokmål)', el: 'Greek', tr: 'Turkish', bg: 'Bulgarian', ar: 'Arabic (Modern Standard)', ja: 'Japanese', zh: 'Chinese (Simplified)',
+};
+const sk = JSON.parse(readFileSync('lang/sk.json', 'utf8'));
+const meta = existsSync('lang/_meta.json') ? JSON.parse(readFileSync('lang/_meta.json', 'utf8')) : {};
+const statusFile = 'lang/_status.json';
+const status = existsSync(statusFile) ? JSON.parse(readFileSync(statusFile, 'utf8')) : {};
+const hash = (t) => createHash('sha1').update(t).digest('hex').slice(0, 10);
+
+// ---------- kontrola jedného prekladu ----------
+const tagSeq = (s) => [...s.matchAll(/<\/?([a-z0-9]+)((?:\s+[a-z-]+(?:="[^"]*")?)*)\s*\/?>/gi)]
+  .filter((m) => m[1].toLowerCase() !== 'br').map((m) => m[0].replace(/\s+/g, ' ').toLowerCase()).join('|');
+const digits = (s) => (s.replace(/&[a-z#0-9]+;/gi, ' ').replace(/<[^>]*>/g, ' ').match(/\d+/g) || []).sort().join(',');
+const BR = /(?<![A-Za-z])(Yanify|AI Web\+|AI Marketing\+|AI Business\+|Appka|Start|Pro|Max)(?![A-Za-z])/g;
+const count = (re, s) => (s.match(re) || []).length;
+function problem(key, src, tr) {
+  if (typeof tr !== 'string' || !tr.trim()) return 'prázdny preklad';
+  if (tagSeq(src) !== tagSeq(tr)) return 'iné HTML značky';
+  const ds = digits(src), dt = digits(tr);
+  if (ds !== dt) {
+    const need = ds ? ds.split(',') : [], have = dt ? dt.split(',') : [];
+    const rest = [...have];
+    for (const d of need) { const i = rest.indexOf(d); if (i < 0) return 'čísla sa nezhodujú (' + ds + ' vs ' + dt + ')'; rest.splice(i, 1); }
+    // navyše pridané číslice sú len varovanie (napr. „dve“ -> 2), pozri warn()
+  }
+  if (count(/€/g, src) !== count(/€/g, tr)) return 'počet znakov € sa líši';
+  if (count(BR, tr) < count(BR, src)) return 'chýba názov značky alebo balíka';
+  if (/^(hero\.|mq$)/.test(key) === false && tr.length > Math.max(40, src.length * 2.6)) return 'príliš dlhý preklad';
+  return null;
+}
+const warn = (src, tr) => (digits(src) !== digits(tr) ? 'pridané číslice' : null);
+
+// ---------- --check ----------
+if (process.argv.includes('--check')) {
+  let bad = 0;
+  const srcKeys = Object.keys(sk);
+  for (const code of Object.keys(LANGS)) {
+    const f = `lang/${code}.json`;
+    if (!existsSync(f)) { console.log(code + ': chýba súbor'); bad++; continue; }
+    const d = JSON.parse(readFileSync(f, 'utf8'));
+    const keys = Object.keys(d);
+    const missing = srcKeys.filter((k) => d[k] === undefined), extra = keys.filter((k) => sk[k] === undefined);
+    const probs = srcKeys.filter((k) => d[k] !== undefined).map((k) => [k, problem(k, sk[k], d[k])]).filter((x) => x[1]);
+    const same = srcKeys.filter((k) => d[k] === sk[k] && /\p{L}{4,}/u.test(sk[k].replace(BR, '')) && !['js.yes'].includes(k) && !/^[A-Z0-9 .,+€\-–—]+$/.test(sk[k]));
+    const msg = `${code}: ${keys.length}/${srcKeys.length} kľúčov`;
+    if (missing.length || extra.length || probs.length) {
+      bad++;
+      console.log(msg, 'CHYBY:', missing.length ? 'chýba ' + missing.length : '', extra.length ? 'navyše ' + extra.length : '', probs.slice(0, 5).map((p) => p.join(': ')).join('; '));
+    } else console.log(msg + (same.length ? `, nepreložené (rovnaké ako SK): ${same.length}` : ''), 'OK');
+  }
+  process.exit(bad ? 1 : 0);
+}
+
+// ---------- preklad ----------
+const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.
+The site: Yanify, a service that builds a small business a website in minutes, after which AI prepares marketing posts, articles, e-mails, payment requests and reminders, a website chat and price quotes; the owner only approves. Customers are small firms and sole traders.
+Input is a JSON array of objects {"k": key, "t": Slovak text, "c": context hint, "n": optional special note}. Output ONLY one JSON object mapping every k to its translation (no markdown, no comments).
+Rules:
+1. Keep HTML tags exactly as in the source (same tags, attributes and order), translate only the text between them. <br> may be moved to a natural place. Keep entities such as &nbsp; and &amp; unchanged.
+2. Never translate or change product/brand names: Yanify, AI Web+, AI Marketing+, AI Business+, Appka, Start, Pro, Max; also not the invented business names Salón Lea, Elektro Hronec, Kaviareň Pod vežou, Fyzio Brod. Keep "AI" as "AI".
+3. Keep every number, price and currency exactly as in the source (e.g. "4,99 €", "14,99 €", "24/7", "73,65 €", "15."). Use Western digits 0-9 even in Arabic. Do not turn spelled-out numbers into digits.
+4. Tone: short, human, friendly, professional; address the reader politely (formal "you" where the language has it). UI space is tight: keep each translation about as long as the source, buttons and labels very short. Do not add or drop information.
+5. In the legal/operator paragraph keep the company name, address, registration and tax numbers exactly; translate only the descriptive words.
+6. Glossary: "balík" = plan/package (pricing tier), "DPH" = VAT (use the usual local term and abbreviation), "výzva na úhradu" = payment request, "upomienka" = payment reminder, "Pripravujeme" = Coming soon, "appka" (lowercase) = the app, "schváliť" = approve, "úprava" = edit/change, "zadarmo" = free.
+7. Follow the "n" note when present. Translate alt/aria-label texts as natural descriptions.`;
+
+function ask(lang, items, extra = '') {
+  return new Promise((resolve, reject) => {
+    const dir = mkdtempSync(join(tmpdir(), 'i18n-'));
+    const file = join(dir, 'in.json');
+    writeFileSync(file, JSON.stringify(items));
+    execFile('python', ['-I', PY, MODEL, RULES(lang) + extra + '\n\nINPUT:', file], { maxBuffer: 1e8, timeout: 280000, env: { ...process.env, PYTHONIOENCODING: 'utf-8' } }, (err, out) => {
+      if (err) return reject(err);
+      const a = out.indexOf('{'), b = out.lastIndexOf('}');
+      try { resolve(JSON.parse(out.slice(a, b + 1))); } catch (e) { reject(new Error('neplatný JSON: ' + out.slice(0, 120))); }
+    });
+  });
+}
+const pack = (k) => ({ k, t: sk[k], c: meta[k]?.ctx, ...(meta[k]?.note ? { n: meta[k].note } : {}) });
+
+async function doLang(code) {
+  const f = `lang/${code}.json`;
+  const have = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {};
+  const st = (status[code] ||= {});
+  const out = {};
+  for (const k of Object.keys(sk)) if (have[k] !== undefined && st[k] === hash(sk[k])) out[k] = have[k];
+  let todo = Object.keys(sk).filter((k) => out[k] === undefined);
+  const lang = LANGS[code];
+  let round = 0, warns = 0;
+  while (todo.length && round < 4) {
+    round++;
+    const chunks = [];
+    for (let i = 0; i < todo.length; i += 60) chunks.push(todo.slice(i, i + 60));
+    const failed = [];
+    for (const ch of chunks) {
+      let res;
+      try { res = await ask(lang, ch.map(pack), round > 1 ? '\nThe previous answer for these keys broke the rules (tags, numbers, brand names or length); follow rules 1-3 strictly.' : ''); }
+      catch (e) { console.log(`${code}: chyba volania (${e.message.slice(0, 80)}), kolo ${round}`); failed.push(...ch); continue; }
+      for (const k of ch) {
+        const tr = res[k], pr = problem(k, sk[k], tr);
+        if (pr) { failed.push(k); if (round === 4) console.log(`${code}: ${k}: ${pr}`); }
+        else { out[k] = tr.trim(); st[k] = hash(sk[k]); if (warn(sk[k], tr)) warns++; }
+      }
+    }
+    todo = failed;
+  }
+  const ordered = {};
+  for (const k of Object.keys(sk)) if (out[k] !== undefined) ordered[k] = out[k];
+  writeFileSync(f, JSON.stringify(ordered, null, 1) + '\n');
+  console.log(`${code}: hotovo ${Object.keys(ordered).length}/${Object.keys(sk).length}${todo.length ? ', NEPRELOŽENÉ: ' + todo.join(' ') : ''}${warns ? ', varovania (pridané číslice): ' + warns : ''}`);
+}
+
+const want = process.argv.slice(2).filter((a) => LANGS[a]);
+const list = want.length ? want : Object.keys(LANGS);
+const queue = [...list];
+const workers = Array.from({ length: 6 }, async () => { while (queue.length) { const c = queue.shift(); await doLang(c); writeFileSync(statusFile, JSON.stringify(status, null, 1) + '\n'); } });
+await Promise.all(workers);
