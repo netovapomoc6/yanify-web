@@ -1,0 +1,871 @@
+{
+ "js.yes": {
+  "ctx": "aria-label ikony zaškrtnutia"
+ },
+ "js.lead0": {
+  "ctx": "úvod zoznamu v karte balíka Start"
+ },
+ "js.lead1": {
+  "ctx": "úvod zoznamu v karte balíka Pro (Start = názov balíka)"
+ },
+ "js.lead2": {
+  "ctx": "úvod zoznamu v karte balíka Max (Pro = názov balíka)"
+ },
+ "js.m.small": {
+  "ctx": "pod cenou pri mesačnej platbe"
+ },
+ "js.m.t0": {
+  "ctx": "pod cenou karty pri mesačnej platbe"
+ },
+ "js.m.t1": {
+  "ctx": "pod cenou karty pri mesačnej platbe"
+ },
+ "js.m.t2": {
+  "ctx": "pod cenou karty pri mesačnej platbe"
+ },
+ "js.pern.m": {
+  "ctx": "poznámka pri prepínači Mesačne"
+ },
+ "js.fine.err": {
+  "ctx": "chybová hláška pod políčkom"
+ },
+ "meta.title": {
+  "ctx": "title"
+ },
+ "meta.description": {
+  "ctx": "meta description"
+ },
+ "hdr.3": {
+  "ctx": "a"
+ },
+ "hdr.4": {
+  "ctx": "a.in"
+ },
+ "hdr.5": {
+  "ctx": "summary [aria-label]"
+ },
+ "hdr.6": {
+  "ctx": "a.btn"
+ },
+ "hdr.7": {
+  "ctx": "button [aria-label]"
+ },
+ "x.2": {
+  "ctx": "a"
+ },
+ "x.3": {
+  "ctx": "a.s"
+ },
+ "hero.1": {
+  "ctx": "img [alt]"
+ },
+ "hero.l": {
+  "ctx": "h1",
+  "note": "ľavá polovica veľkého nadpisu na úvodnej obrazovke, spolu s kľúčom hero.r tvorí vetu „Firma, ktorá beží sama.“ (spolu: The business that runs by itself.). Vždy dva riadky oddelené <br>, každý riadok najviac 9 znakov (veľké písmo), ak sa to dá"
+ },
+ "hero.r": {
+  "ctx": "div",
+  "note": "pravá polovica veľkého nadpisu, nadväzuje na hero.l. Dva riadky oddelené <br>, druhý riadok je v <span>, každý riadok najviac 9 znakov (veľké písmo), ak sa to dá"
+ },
+ "hero.2": {
+  "ctx": "div"
+ },
+ "hero.3": {
+  "ctx": "h2"
+ },
+ "hero.4": {
+  "ctx": "p"
+ },
+ "hero.5": {
+  "ctx": "label"
+ },
+ "hero.6": {
+  "ctx": "input [placeholder]"
+ },
+ "hero.7": {
+  "ctx": "button"
+ },
+ "hero.8": {
+  "ctx": "div"
+ },
+ "words": {
+  "ctx": "p",
+  "note": "odsek, ktorého slová sa postupne rozsvecujú pri rolovaní; <b> označuje zvýraznené slová, ponechaj <b> okolo zodpovedajúcej časti"
+ },
+ "web.1": {
+  "ctx": "img [alt]"
+ },
+ "web.2": {
+  "ctx": "h3"
+ },
+ "web.3": {
+  "ctx": "p"
+ },
+ "web.4": {
+  "ctx": "li"
+ },
+ "web.5": {
+  "ctx": "li"
+ },
+ "web.6": {
+  "ctx": "li"
+ },
+ "web.7": {
+  "ctx": "li"
+ },
+ "web.8": {
+  "ctx": "li"
+ },
+ "web.9": {
+  "ctx": "li"
+ },
+ "web.10": {
+  "ctx": "li"
+ },
+ "web.11": {
+  "ctx": "li"
+ },
+ "web.12": {
+  "ctx": "span"
+ },
+ "web.13": {
+  "ctx": "a"
+ },
+ "marketing.1": {
+  "ctx": "img [alt]"
+ },
+ "marketing.2": {
+  "ctx": "h3"
+ },
+ "marketing.3": {
+  "ctx": "p"
+ },
+ "marketing.4": {
+  "ctx": "li"
+ },
+ "marketing.5": {
+  "ctx": "li"
+ },
+ "marketing.6": {
+  "ctx": "li"
+ },
+ "marketing.7": {
+  "ctx": "li"
+ },
+ "marketing.8": {
+  "ctx": "li"
+ },
+ "marketing.9": {
+  "ctx": "li"
+ },
+ "marketing.10": {
+  "ctx": "span"
+ },
+ "marketing.11": {
+  "ctx": "a"
+ },
+ "business.1": {
+  "ctx": "img [alt]"
+ },
+ "business.2": {
+  "ctx": "h3"
+ },
+ "business.3": {
+  "ctx": "p"
+ },
+ "business.4": {
+  "ctx": "li"
+ },
+ "business.5": {
+  "ctx": "li"
+ },
+ "business.6": {
+  "ctx": "li"
+ },
+ "business.7": {
+  "ctx": "li"
+ },
+ "business.8": {
+  "ctx": "li"
+ },
+ "business.9": {
+  "ctx": "li"
+ },
+ "business.10": {
+  "ctx": "span"
+ },
+ "business.11": {
+  "ctx": "a"
+ },
+ "appka.1": {
+  "ctx": "h2"
+ },
+ "appka.2": {
+  "ctx": "p"
+ },
+ "appka.3": {
+  "ctx": "b"
+ },
+ "appka.4": {
+  "ctx": "div"
+ },
+ "appka.5": {
+  "ctx": "div"
+ },
+ "appka.6": {
+  "ctx": "div"
+ },
+ "appka.7": {
+  "ctx": "div"
+ },
+ "appka.8": {
+  "ctx": "p"
+ },
+ "appka.9": {
+  "ctx": "b"
+ },
+ "appka.10": {
+  "ctx": "div"
+ },
+ "appka.11": {
+  "ctx": "span"
+ },
+ "appka.12": {
+  "ctx": "span"
+ },
+ "appka.13": {
+  "ctx": "p"
+ },
+ "appka.14": {
+  "ctx": "b"
+ },
+ "appka.15": {
+  "ctx": "div"
+ },
+ "appka.16": {
+  "ctx": "span"
+ },
+ "appka.17": {
+  "ctx": "span"
+ },
+ "appka.18": {
+  "ctx": "span"
+ },
+ "appka.19": {
+  "ctx": "p"
+ },
+ "appka.20": {
+  "ctx": "b"
+ },
+ "appka.21": {
+  "ctx": "div"
+ },
+ "appka.22": {
+  "ctx": "div"
+ },
+ "appka.23": {
+  "ctx": "div"
+ },
+ "appka.24": {
+  "ctx": "p"
+ },
+ "appka.25": {
+  "ctx": "p"
+ },
+ "ukazky.1": {
+  "ctx": "h2"
+ },
+ "ukazky.2": {
+  "ctx": "p"
+ },
+ "ukazky.3": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.4": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.5": {
+  "ctx": "div.cap"
+ },
+ "ukazky.6": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.7": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.8": {
+  "ctx": "div.cap"
+ },
+ "ukazky.9": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.10": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.11": {
+  "ctx": "div.cap"
+ },
+ "ukazky.12": {
+  "ctx": "button [aria-label]"
+ },
+ "ukazky.13": {
+  "ctx": "button [aria-label]"
+ },
+ "mq.label": {
+  "ctx": "section [aria-label]",
+  "note": "aria-label bežiaceho pásu (ten istý obsah ako pás, čítačka obrazovky)"
+ },
+ "mq": {
+  "ctx": "div",
+  "note": "bežiaci pás veľkým písmom, krátky slogan, pomlčky „—“ ostanú"
+ },
+ "flow.1": {
+  "ctx": "h2"
+ },
+ "flow.2": {
+  "ctx": "p"
+ },
+ "flow.3": {
+  "ctx": "p"
+ },
+ "flow.4": {
+  "ctx": "b"
+ },
+ "flow.5": {
+  "ctx": "p"
+ },
+ "flow.6": {
+  "ctx": "b"
+ },
+ "flow.7": {
+  "ctx": "p"
+ },
+ "flow.8": {
+  "ctx": "b"
+ },
+ "flow.9": {
+  "ctx": "p"
+ },
+ "flow.10": {
+  "ctx": "h3"
+ },
+ "flow.11": {
+  "ctx": "b"
+ },
+ "flow.12": {
+  "ctx": "p"
+ },
+ "flow.13": {
+  "ctx": "span"
+ },
+ "flow.14": {
+  "ctx": "span"
+ },
+ "flow.15": {
+  "ctx": "span"
+ },
+ "flow.16": {
+  "ctx": "b"
+ },
+ "flow.17": {
+  "ctx": "p"
+ },
+ "flow.18": {
+  "ctx": "b"
+ },
+ "flow.19": {
+  "ctx": "p"
+ },
+ "porovnanie.1": {
+  "ctx": "h2"
+ },
+ "porovnanie.2": {
+  "ctx": "div.h"
+ },
+ "porovnanie.3": {
+  "ctx": "div.h"
+ },
+ "porovnanie.4": {
+  "ctx": "div.rl"
+ },
+ "porovnanie.5": {
+  "ctx": "div"
+ },
+ "porovnanie.6": {
+  "ctx": "div"
+ },
+ "porovnanie.7": {
+  "ctx": "span.t"
+ },
+ "porovnanie.8": {
+  "ctx": "img [alt]"
+ },
+ "porovnanie.9": {
+  "ctx": "div.rl"
+ },
+ "porovnanie.10": {
+  "ctx": "div"
+ },
+ "porovnanie.11": {
+  "ctx": "div"
+ },
+ "porovnanie.12": {
+  "ctx": "span.t"
+ },
+ "porovnanie.13": {
+  "ctx": "img [alt]"
+ },
+ "porovnanie.14": {
+  "ctx": "div.rl"
+ },
+ "porovnanie.15": {
+  "ctx": "div"
+ },
+ "porovnanie.16": {
+  "ctx": "div"
+ },
+ "porovnanie.17": {
+  "ctx": "span.t"
+ },
+ "porovnanie.18": {
+  "ctx": "img [alt]"
+ },
+ "porovnanie.19": {
+  "ctx": "div"
+ },
+ "porovnanie.20": {
+  "ctx": "div"
+ },
+ "porovnanie.21": {
+  "ctx": "span.t"
+ },
+ "porovnanie.22": {
+  "ctx": "img [alt]"
+ },
+ "porovnanie.23": {
+  "ctx": "div.rl"
+ },
+ "porovnanie.24": {
+  "ctx": "div"
+ },
+ "porovnanie.25": {
+  "ctx": "div"
+ },
+ "porovnanie.26": {
+  "ctx": "span.t"
+ },
+ "porovnanie.27": {
+  "ctx": "img [alt]"
+ },
+ "ucet.1": {
+  "ctx": "h2"
+ },
+ "ucet.2": {
+  "ctx": "div"
+ },
+ "ucet.3": {
+  "ctx": "dt"
+ },
+ "ucet.4": {
+  "ctx": "dt"
+ },
+ "ucet.5": {
+  "ctx": "dt"
+ },
+ "ucet.6": {
+  "ctx": "dt"
+ },
+ "ucet.7": {
+  "ctx": "p"
+ },
+ "ucet.8": {
+  "ctx": "a"
+ },
+ "ucet.9": {
+  "ctx": "p"
+ },
+ "predel.1": {
+  "ctx": "img [alt]"
+ },
+ "predel.2": {
+  "ctx": "p"
+ },
+ "cennik.1": {
+  "ctx": "h2"
+ },
+ "cennik.2": {
+  "ctx": "p"
+ },
+ "cennik.3": {
+  "ctx": "p"
+ },
+ "cennik.4": {
+  "ctx": "div [aria-label]"
+ },
+ "cennik.5": {
+  "ctx": "button"
+ },
+ "cennik.6": {
+  "ctx": "button"
+ },
+ "cennik.7": {
+  "ctx": "p"
+ },
+ "cennik.8": {
+  "ctx": "span"
+ },
+ "cennik.9": {
+  "ctx": "span"
+ },
+ "cennik.10": {
+  "ctx": "span"
+ },
+ "cennik.11": {
+  "ctx": "span"
+ },
+ "cennik.12": {
+  "ctx": "span"
+ },
+ "cennik.13": {
+  "ctx": "span"
+ },
+ "cennik.14": {
+  "ctx": "span"
+ },
+ "cennik.15": {
+  "ctx": "span"
+ },
+ "cennik.16": {
+  "ctx": "span"
+ },
+ "cennik.17": {
+  "ctx": "span"
+ },
+ "cennik.18": {
+  "ctx": "p"
+ },
+ "cennik.19": {
+  "ctx": "div"
+ },
+ "cennik.20": {
+  "ctx": "div"
+ },
+ "cennik.21": {
+  "ctx": "li"
+ },
+ "cennik.22": {
+  "ctx": "li"
+ },
+ "cennik.23": {
+  "ctx": "li"
+ },
+ "cennik.24": {
+  "ctx": "li"
+ },
+ "cennik.25": {
+  "ctx": "li"
+ },
+ "cennik.26": {
+  "ctx": "a"
+ },
+ "cennik.27": {
+  "ctx": "p"
+ },
+ "cennik.28": {
+  "ctx": "div"
+ },
+ "cennik.29": {
+  "ctx": "p"
+ },
+ "cennik.30": {
+  "ctx": "div"
+ },
+ "cennik.31": {
+  "ctx": "div"
+ },
+ "cennik.32": {
+  "ctx": "li"
+ },
+ "cennik.33": {
+  "ctx": "li"
+ },
+ "cennik.34": {
+  "ctx": "li"
+ },
+ "cennik.35": {
+  "ctx": "li"
+ },
+ "cennik.36": {
+  "ctx": "li"
+ },
+ "cennik.37": {
+  "ctx": "li"
+ },
+ "cennik.38": {
+  "ctx": "a"
+ },
+ "cennik.39": {
+  "ctx": "p"
+ },
+ "cennik.40": {
+  "ctx": "div"
+ },
+ "cennik.41": {
+  "ctx": "div"
+ },
+ "cennik.42": {
+  "ctx": "li"
+ },
+ "cennik.43": {
+  "ctx": "li"
+ },
+ "cennik.44": {
+  "ctx": "li"
+ },
+ "cennik.45": {
+  "ctx": "li"
+ },
+ "cennik.46": {
+  "ctx": "li"
+ },
+ "cennik.47": {
+  "ctx": "li"
+ },
+ "cennik.48": {
+  "ctx": "a"
+ },
+ "cennik.49": {
+  "ctx": "p.note"
+ },
+ "cennik.50": {
+  "ctx": "p.note"
+ },
+ "sluzby.1": {
+  "ctx": "h2.d"
+ },
+ "sluzby.2": {
+  "ctx": "p.sub"
+ },
+ "sluzby.3": {
+  "ctx": "div"
+ },
+ "sluzby.4": {
+  "ctx": "i"
+ },
+ "sluzby.5": {
+  "ctx": "em"
+ },
+ "sluzby.6": {
+  "ctx": "i"
+ },
+ "sluzby.7": {
+  "ctx": "i"
+ },
+ "sluzby.8": {
+  "ctx": "div"
+ },
+ "sluzby.9": {
+  "ctx": "div"
+ },
+ "sluzby.10": {
+  "ctx": "div"
+ },
+ "sluzby.11": {
+  "ctx": "div"
+ },
+ "sluzby.12": {
+  "ctx": "div"
+ },
+ "sluzby.13": {
+  "ctx": "div"
+ },
+ "sluzby.14": {
+  "ctx": "div"
+ },
+ "sluzby.15": {
+  "ctx": "div"
+ },
+ "sluzby.16": {
+  "ctx": "div"
+ },
+ "sluzby.17": {
+  "ctx": "div"
+ },
+ "sluzby.18": {
+  "ctx": "a"
+ },
+ "sluzby.19": {
+  "ctx": "div"
+ },
+ "sluzby.20": {
+  "ctx": "div"
+ },
+ "sluzby.21": {
+  "ctx": "div"
+ },
+ "sluzby.22": {
+  "ctx": "span [aria-label]"
+ },
+ "sluzby.23": {
+  "ctx": "div"
+ },
+ "sluzby.24": {
+  "ctx": "div"
+ },
+ "sluzby.25": {
+  "ctx": "a"
+ },
+ "sluzby.26": {
+  "ctx": "div.pv"
+ },
+ "sluzby.27": {
+  "ctx": "div.pv"
+ },
+ "sluzby.28": {
+  "ctx": "a"
+ },
+ "sluzby.29": {
+  "ctx": "div.pv"
+ },
+ "sluzby.30": {
+  "ctx": "div.pv"
+ },
+ "sluzby.31": {
+  "ctx": "a"
+ },
+ "sluzby.32": {
+  "ctx": "a"
+ },
+ "sluzby.33": {
+  "ctx": "a"
+ },
+ "sluzby.34": {
+  "ctx": "a"
+ },
+ "sluzby.35": {
+  "ctx": "div.pv"
+ },
+ "sluzby.36": {
+  "ctx": "div.pv"
+ },
+ "sluzby.37": {
+  "ctx": "div.pv"
+ },
+ "sluzby.38": {
+  "ctx": "div.pv"
+ },
+ "sluzby.39": {
+  "ctx": "a"
+ },
+ "sluzby.40": {
+  "ctx": "div.pv"
+ },
+ "sluzby.41": {
+  "ctx": "div.pv"
+ },
+ "sluzby.42": {
+  "ctx": "div.pv"
+ },
+ "sluzby.43": {
+  "ctx": "div.pv"
+ },
+ "sluzby.44": {
+  "ctx": "a"
+ },
+ "sluzby.45": {
+  "ctx": "a"
+ },
+ "sluzby.46": {
+  "ctx": "div.pv"
+ },
+ "sluzby.47": {
+  "ctx": "a"
+ },
+ "sluzby.48": {
+  "ctx": "a"
+ },
+ "sluzby.49": {
+  "ctx": "div.pv"
+ },
+ "sluzby.50": {
+  "ctx": "a.btn"
+ },
+ "sluzby.51": {
+  "ctx": "a.btn"
+ },
+ "sluzby.52": {
+  "ctx": "a.btn"
+ },
+ "sluzby.55": {
+  "ctx": "p"
+ },
+ "kontakt.1": {
+  "ctx": "h2"
+ },
+ "kontakt.2": {
+  "ctx": "p"
+ },
+ "kontakt.3": {
+  "ctx": "a"
+ },
+ "end.1": {
+  "ctx": "img [alt]"
+ },
+ "end.2": {
+  "ctx": "em"
+ },
+ "end.3": {
+  "ctx": "em"
+ },
+ "end.4": {
+  "ctx": "p"
+ },
+ "end.5": {
+  "ctx": "a"
+ },
+ "mb.1": {
+  "ctx": "span"
+ },
+ "mb.2": {
+  "ctx": "a"
+ },
+ "ftr.1": {
+  "ctx": "p"
+ },
+ "ftr.2": {
+  "ctx": "nav [aria-label]"
+ },
+ "hdr.1": {
+  "ctx": "a"
+ },
+ "ftr.3": {
+  "ctx": "a"
+ },
+ "ftr.4": {
+  "ctx": "nav [aria-label]"
+ },
+ "hdr.2": {
+  "ctx": "a"
+ },
+ "x.1": {
+  "ctx": "a"
+ },
+ "ftr.5": {
+  "ctx": "a"
+ },
+ "ftr.6": {
+  "ctx": "a"
+ },
+ "ftr.7": {
+  "ctx": "nav [aria-label]"
+ },
+ "ftr.8": {
+  "ctx": "a"
+ },
+ "ftr.9": {
+  "ctx": "a"
+ },
+ "ftr.10": {
+  "ctx": "p"
+ }
+}
