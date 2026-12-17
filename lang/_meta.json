@@ -39,13 +39,13 @@
   "ctx": "a"
  },
  "hdr.4": {
-  "ctx": "a.in"
+  "ctx": "a"
  },
  "hdr.5": {
   "ctx": "summary [aria-label]"
  },
  "hdr.6": {
-  "ctx": "a.btn"
+  "ctx": "a"
  },
  "hdr.7": {
   "ctx": "button [aria-label]"
@@ -54,7 +54,7 @@
   "ctx": "a"
  },
  "x.3": {
-  "ctx": "a.s"
+  "ctx": "a"
  },
  "hero.1": {
   "ctx": "img [alt]"
@@ -168,7 +168,7 @@
   "ctx": "img [alt]"
  },
  "business.2": {
-  "ctx": "h3"
+  "ctx": "h3.d"
  },
  "business.3": {
   "ctx": "p"
@@ -195,7 +195,7 @@
   "ctx": "span"
  },
  "business.11": {
-  "ctx": "a"
+  "ctx": "a.btn"
  },
  "appka.1": {
   "ctx": "h2"
@@ -285,7 +285,7 @@
   "ctx": "img [alt]"
  },
  "ukazky.5": {
-  "ctx": "div.cap"
+  "ctx": "div"
  },
  "ukazky.6": {
   "ctx": "a [aria-label]"
@@ -294,7 +294,7 @@
   "ctx": "img [alt]"
  },
  "ukazky.8": {
-  "ctx": "div.cap"
+  "ctx": "div"
  },
  "ukazky.9": {
   "ctx": "a [aria-label]"
@@ -303,7 +303,7 @@
   "ctx": "img [alt]"
  },
  "ukazky.11": {
-  "ctx": "div.cap"
+  "ctx": "div"
  },
  "ukazky.12": {
   "ctx": "button [aria-label]"
@@ -380,13 +380,13 @@
   "ctx": "h2"
  },
  "porovnanie.2": {
-  "ctx": "div.h"
+  "ctx": "div"
  },
  "porovnanie.3": {
-  "ctx": "div.h"
+  "ctx": "div"
  },
  "porovnanie.4": {
-  "ctx": "div.rl"
+  "ctx": "div"
  },
  "porovnanie.5": {
   "ctx": "div"
@@ -395,13 +395,13 @@
   "ctx": "div"
  },
  "porovnanie.7": {
-  "ctx": "span.t"
+  "ctx": "span"
  },
  "porovnanie.8": {
   "ctx": "img [alt]"
  },
  "porovnanie.9": {
-  "ctx": "div.rl"
+  "ctx": "div"
  },
  "porovnanie.10": {
   "ctx": "div"
@@ -410,13 +410,13 @@
   "ctx": "div"
  },
  "porovnanie.12": {
-  "ctx": "span.t"
+  "ctx": "span"
  },
  "porovnanie.13": {
   "ctx": "img [alt]"
  },
  "porovnanie.14": {
-  "ctx": "div.rl"
+  "ctx": "div"
  },
  "porovnanie.15": {
   "ctx": "div"
@@ -425,7 +425,7 @@
   "ctx": "div"
  },
  "porovnanie.17": {
-  "ctx": "span.t"
+  "ctx": "span"
  },
  "porovnanie.18": {
   "ctx": "img [alt]"
@@ -437,13 +437,13 @@
   "ctx": "div"
  },
  "porovnanie.21": {
-  "ctx": "span.t"
+  "ctx": "span"
  },
  "porovnanie.22": {
   "ctx": "img [alt]"
  },
  "porovnanie.23": {
-  "ctx": "div.rl"
+  "ctx": "div"
  },
  "porovnanie.24": {
   "ctx": "div"
@@ -452,7 +452,7 @@
   "ctx": "div"
  },
  "porovnanie.26": {
-  "ctx": "span.t"
+  "ctx": "span"
  },
  "porovnanie.27": {
   "ctx": "img [alt]"
@@ -635,16 +635,16 @@
   "ctx": "a"
  },
  "cennik.49": {
-  "ctx": "p.note"
+  "ctx": "p"
  },
  "cennik.50": {
-  "ctx": "p.note"
+  "ctx": "p"
  },
  "sluzby.1": {
-  "ctx": "h2.d"
+  "ctx": "h2"
  },
  "sluzby.2": {
-  "ctx": "p.sub"
+  "ctx": "p"
  },
  "sluzby.3": {
   "ctx": "div"
@@ -716,19 +716,19 @@
   "ctx": "a"
  },
  "sluzby.26": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.27": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.28": {
   "ctx": "a"
  },
  "sluzby.29": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.30": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.31": {
   "ctx": "a"
@@ -743,31 +743,34 @@
   "ctx": "a"
  },
  "sluzby.35": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.36": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.37": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.38": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.39": {
   "ctx": "a"
  },
  "sluzby.40": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.41": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.42": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.43": {
-  "ctx": "div.pv"
+  "ctx": "div"
+ },
+ "sluzby.53": {
+  "ctx": "a"
  },
  "sluzby.44": {
   "ctx": "a"
@@ -776,7 +779,7 @@
   "ctx": "a"
  },
  "sluzby.46": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.47": {
   "ctx": "a"
@@ -785,16 +788,16 @@
   "ctx": "a"
  },
  "sluzby.49": {
-  "ctx": "div.pv"
+  "ctx": "div"
  },
  "sluzby.50": {
-  "ctx": "a.btn"
+  "ctx": "a"
  },
  "sluzby.51": {
-  "ctx": "a.btn"
+  "ctx": "a"
  },
  "sluzby.52": {
-  "ctx": "a.btn"
+  "ctx": "a"
  },
  "sluzby.55": {
   "ctx": "p"

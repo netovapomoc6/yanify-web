@@ -124,6 +124,7 @@ const VIS = {
   invoicing: ['business', '14%', 'AI robot Yanify kráča chodbou, okolo prúdia svietiace obálky'],
   reminders: ['reminders', '100%', 'AI robot Yanify sa dotýka svietiaceho kruhu pripomínajúceho hodiny'],
   'web-chat': ['web-chat', '90%', 'AI robot Yanify za výkladom v noci, okolo neho bubliny rozhovoru'],
+  'email-replies': ['email-replies', '90%', 'AI robot Yanify schvaľuje svietiace obálky e-mailov jedným kliknutím'],
   'owner-report': ['owner-report', '86%', 'AI robot Yanify ukazuje na svietiace stĺpce grafu na terase'],
   quotes: ['quotes', '92%', 'AI robot Yanify skladá ponuku zo sklenených tabuliek'],
   reviews: ['reviews', '66%', 'AI robot Yanify vypúšťa nad mesto päť svietiacich hviezd'],
@@ -161,6 +162,7 @@ const RICH = new Set(['blog']);
 const SAY = {
   seo: 'Kontrola webu je hotová.',
   'web-chat': 'Takto odpovedám na vašom webe.',
+  'email-replies': 'Takto vám pripravím odpoveď.',
   'owner-report': 'Tu je váš týždeň v skratke.',
   'daily-brief': 'Dobré ráno. Dnes sa ozvite týmto ľuďom.',
 };
