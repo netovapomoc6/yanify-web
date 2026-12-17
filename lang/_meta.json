@@ -320,10 +320,10 @@
   "note": "bežiaci pás veľkým písmom, krátky slogan, pomlčky „—“ ostanú"
  },
  "flow.1": {
-  "ctx": "h2.d"
+  "ctx": "h2"
  },
  "flow.2": {
-  "ctx": "p.sub"
+  "ctx": "p"
  },
  "flow.3": {
   "ctx": "p"
