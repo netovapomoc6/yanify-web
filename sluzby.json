@@ -539,8 +539,8 @@
    "group": "AI Business+",
    "row": "Výzvy na úhradu",
    "name": "Výzvy na úhradu",
-   "short": "AI pripraví text výzvy na platbu, vy ju skontrolujete a odošlete; od balíka Business idú upomienky samy.",
-   "lead": "AI pripraví text výzvy na platbu podľa vášho zadania. Vy ho skontrolujete a odošlete zákazníkovi. Od balíka Business: ak zadáte splatnosť a zapnete upomienky, posielajú sa automaticky, kým neoznačíte platbu ako uhradenú.",
+   "short": "AI pripraví text výzvy na platbu, vy ju skontrolujete a odošlete; od balíka Pro idú upomienky samy.",
+   "lead": "AI pripraví text výzvy na platbu podľa vášho zadania. Vy ho skontrolujete a odošlete zákazníkovi. Od balíka Pro: ak zadáte splatnosť a zapnete upomienky, posielajú sa automaticky, kým neoznačíte platbu ako uhradenú.",
    "ai": [
     "Pripraví text výzvy na platbu podľa vášho zadania.",
     "Po vašom schválení ju pošle zákazníkovi e-mailom.",
@@ -550,7 +550,7 @@
    "benefits": [
     [
      "Na termíny nemusíte myslieť",
-     "Od balíka Business dostane zákazník pri zapnutých upomienkach pripomienku pred splatnosťou aj po nej, kým platbu neoznačíte ako uhradenú."
+     "Od balíka Pro dostane zákazník pri zapnutých upomienkach pripomienku pred splatnosťou aj po nej, kým platbu neoznačíte ako uhradenú."
     ],
     [
      "Začnete zdvorilou pripomienkou",
@@ -560,7 +560,7 @@
     ],
     [
      "Peniaze nemusíte pýtať osobne",
-     "Od balíka Business pošle pripomienku systém, takže vám odpadne nepríjemné pripomínanie sa zákazníkovi.",
+     "Od balíka Pro pošle pripomienku systém, takže vám odpadne nepríjemné pripomínanie sa zákazníkovi.",
      "Xero",
      "https://www.xero.com/us/guides/late-payment-small-business/"
     ],
