@@ -676,13 +676,13 @@
    "row": "E-maily so zákazníkmi",
    "name": "E-maily so zákazníkmi",
    "short": "Odpovede zákazníkom pripravené na jedno kliknutie.",
-   "lead": "AI pozná vašu firmu z podkladov a na e-maily zákazníkov pripraví odpoveď vo vašom štýle. Vám ju stačí schváliť jedným klikom. Keď si na AI zvyknete, môžete v profile zapnúť automatické odpovedanie.",
+   "lead": "AI pozná vašu firmu z podkladov a na e-maily zákazníkov pripraví odpoveď vo vašom štýle. Vám ju stačí schváliť jedným klikom. Keď si na AI zvyknete, môžete v nastaveniach e-mailov v appke zapnúť automatické odpovedanie.",
    "ai": [
     "Prečíta e-mail zákazníka a pripraví odpoveď z podkladov vašej firmy.",
     "Píše vo vašom štýle a vašim tónom.",
     "Zložitejšie a citlivé veci nechá na vás."
    ],
-   "you": "Odpoveď schválite jedným klikom alebo upravíte. Automatické odpovedanie si zapnete a vypnete v profile.",
+   "you": "Odpoveď schválite jedným klikom alebo upravíte. Automatické odpovedanie si zapnete a vypnete v nastaveniach e-mailov v appke.",
    "benefits": [
     [
      "Odpoveď stačí odkliknúť",
@@ -694,7 +694,7 @@
     ],
     [
      "Dôveru si budujete postupne",
-     "Najprv každú odpoveď schvaľujete vy. Keď uvidíte, že AI odpovedá dobre, môžete v profile jedným klikom zapnúť automatické odpovedanie."
+     "Najprv každú odpoveď schvaľujete vy. Keď uvidíte, že AI odpovedá dobre, môžete v nastaveniach e-mailov v appke jedným klikom zapnúť automatické odpovedanie."
     ],
     [
      "Kontrolu máte vždy vy",
@@ -711,11 +711,11 @@
    "faq": [
     [
      "Odíde e-mail bez môjho schválenia?",
-     "Nie. Predvolene každú odpoveď najprv schvaľujete vy. Až keď sami zapnete automatické odpovedanie v profile, odpovedá AI sama."
+     "Nie. Predvolene každú odpoveď najprv schvaľujete vy. Až keď sami zapnete automatické odpovedanie v nastaveniach e-mailov v appke, odpovedá AI sama."
     ],
     [
      "Čo je automatické odpovedanie?",
-     "Voliteľné nastavenie v profile. AI vtedy odošle odpoveď bez schvaľovania. Môžete ho kedykoľvek vypnúť."
+     "Voliteľné nastavenie v nastaveniach e-mailov v appke. AI vtedy odošle odpoveď bez schvaľovania. Môžete ho kedykoľvek vypnúť."
     ],
     [
      "Môže AI odpovedať nepresne?",
