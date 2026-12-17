@@ -341,7 +341,7 @@ form.ask input{font-size:16px}
 #hero .sh::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,11,12,.94) 28%,rgba(3,11,12,0) 82%);opacity:clamp(0,calc((var(--p) - .3)/.4),1)}
 .ch{height:200svh}
 .ch .media{--a:clamp(0,calc(var(--p)/.2),1)}
-.panel{--b2:clamp(0,calc((var(--p) - .16)/.6),1);max-height:none;overflow:visible;padding-top:22px}
+.panel{--b2:clamp(0,calc((var(--p) - .16)/.6),1);max-height:calc(100svh - 76px);overflow:auto;overscroll-behavior:contain;padding-top:22px}
 .panel .k{margin-bottom:12px}.panel h3{font-size:34px;margin-bottom:10px}.panel>p{font-size:15.5px}.panel ul{margin-top:14px}.panel li{padding:8px 0}.panel .ft{padding-top:14px;gap:10px}
 #end{height:200svh}
 #end{--ih:max(240px,calc(100svh - 400px))}
