@@ -1,7 +1,8 @@
 // Preklady úvodnej stránky do lang/<kód>.json (zdroj: lang/sk.json z build-i18n.mjs).
 //   node translate-i18n.mjs                 preloží len chýbajúce a zmenené kľúče vo všetkých jazykoch
 //   node translate-i18n.mjs pl de           len vybrané jazyky
-//   node translate-i18n.mjs --check         overí všetky jazykové súbory (počet kľúčov, prázdne, značky, ceny, značky produktov)
+//   node translate-i18n.mjs --check         overí všetky jazykové súbory (počet kľúčov, prázdne, značky, čísla, ceny, značky produktov)
+//   node translate-i18n.mjs --set sluzby [pl de] [--check]   to isté pre podstránky služieb (lang/sluzby/<kód>.json, zdroj lang/sluzby/sk.json z build-sluzby.mjs)
 // Prekladá lacný model cez OpenRouter (skript ~/.claude/bin/openrouter.py), posiela sa len text stránky.
 import { readFileSync, writeFileSync, existsSync, mkdtempSync } from 'node:fs';
 import { execFile } from 'node:child_process';
@@ -16,9 +17,13 @@ const LANGS = {
   fr: 'French', it: 'Italian', nl: 'Dutch', ro: 'Romanian', hr: 'Croatian', sl: 'Slovenian', sv: 'Swedish', da: 'Danish', fi: 'Finnish',
   no: 'Norwegian (Bokmål)', el: 'Greek', tr: 'Turkish', bg: 'Bulgarian', ar: 'Arabic (Modern Standard)', ja: 'Japanese', zh: 'Chinese (Simplified)',
 };
-const sk = JSON.parse(readFileSync('lang/sk.json', 'utf8'));
-const meta = existsSync('lang/_meta.json') ? JSON.parse(readFileSync('lang/_meta.json', 'utf8')) : {};
-const statusFile = 'lang/_status.json';
+const SI = process.argv.indexOf('--set');
+const SET = SI > 0 ? process.argv[SI + 1] : '';
+if (SET && SET !== 'sluzby') throw new Error('neznáma sada: ' + SET);
+const DIR = SET ? `lang/${SET}` : 'lang';
+const sk = JSON.parse(readFileSync(`${DIR}/sk.json`, 'utf8'));
+const meta = existsSync(`${DIR}/_meta.json`) ? JSON.parse(readFileSync(`${DIR}/_meta.json`, 'utf8')) : {};
+const statusFile = `${DIR}/_status.json`;
 const status = existsSync(statusFile) ? JSON.parse(readFileSync(statusFile, 'utf8')) : {};
 const hash = (t) => createHash('sha1').update(t).digest('hex').slice(0, 10);
 
@@ -29,6 +34,7 @@ const digits = (s) => (s.replace(/&[a-z#0-9]+;/gi, ' ').replace(/<[^>]*>/g, ' ')
 const BR = /(?<![A-Za-z])(Yanify|AI Web\+|AI Marketing\+|AI Business\+|Appka|Start|Pro|Max)(?![A-Za-z])/g;
 const count = (re, s) => (s.match(re) || []).length;
 function problem(key, src, tr) {
+  for (const w of meta[key]?.keep || []) if (typeof tr === 'string' && !tr.includes(w)) return 'chýba nepreložený názov „' + w + '“';
   if (typeof tr !== 'string' || !tr.trim()) return 'prázdny preklad';
   if (tagSeq(src) !== tagSeq(tr)) return 'iné HTML značky';
   const ds = digits(src), dt = digits(tr);
@@ -50,7 +56,7 @@ if (process.argv.includes('--check')) {
   let bad = 0;
   const srcKeys = Object.keys(sk);
   for (const code of Object.keys(LANGS)) {
-    const f = `lang/${code}.json`;
+    const f = `${DIR}/${code}.json`;
     if (!existsSync(f)) { console.log(code + ': chýba súbor'); bad++; continue; }
     const d = JSON.parse(readFileSync(f, 'utf8'));
     const keys = Object.keys(d);
@@ -67,7 +73,9 @@ if (process.argv.includes('--check')) {
 }
 
 // ---------- preklad ----------
-const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.
+const SET_RULES = SET === 'sluzby' ? `
+Context of this batch: sub-pages of the site, each describes ONE AI service of Yanify (benefits, how it works, which plan includes it, FAQ, a sample output card) plus the shared header menu, buttons and footer. Texts with the same Slovak wording must get the same translation. Names of third-party products and companies (Google, Google Analytics, Search Console, Google Business Profile, Facebook, Instagram, etc.) stay in Latin letters as in the source. A "keep" hint in "n" names a word that must appear unchanged. Plan cell values like "4 mesačne" or "v balíku" are very short labels (e.g. "4 per month", "included"): keep them short.` : '';
+const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.${SET_RULES}
 The site: Yanify, a service that builds a small business a website in minutes, after which AI prepares marketing posts, articles, e-mails, payment requests and reminders, a website chat and price quotes; the owner only approves. Customers are small firms and sole traders.
 Input is a JSON array of objects {"k": key, "t": Slovak text, "c": context hint, "n": optional special note}. Output ONLY one JSON object mapping every k to its translation (no markdown, no comments).
 Rules:
@@ -91,15 +99,19 @@ function ask(lang, items, extra = '') {
     });
   });
 }
-const pack = (k) => ({ k, t: sk[k], c: meta[k]?.ctx, ...(meta[k]?.note ? { n: meta[k].note } : {}) });
+const pack = (k) => ({ k, t: sk[k], c: meta[k]?.ctx, ...(meta[k]?.note || meta[k]?.keep ? { n: [meta[k].note, meta[k].keep ? 'keep unchanged: ' + meta[k].keep.join(', ') : ''].filter(Boolean).join('; ') } : {}) });
 
 async function doLang(code) {
-  const f = `lang/${code}.json`;
+  const f = `${DIR}/${code}.json`;
   const have = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {};
   const st = (status[code] ||= {});
   const out = {};
   for (const k of Object.keys(sk)) if (have[k] !== undefined && st[k] === hash(sk[k])) out[k] = have[k];
   let todo = Object.keys(sk).filter((k) => out[k] === undefined);
+  // rovnaký slovenský text (aj s rovnakou poznámkou) sa prekladá raz a použije sa na všetkých miestach
+  const same = (k) => sk[k] + '\u0000' + (meta[k]?.note || '') + (meta[k]?.keep || []).join(',');
+  const lead = new Map(), follow = [];
+  todo = todo.filter((k) => { const g = same(k); if (lead.has(g)) { follow.push([k, lead.get(g)]); return false; } lead.set(g, k); return true; });
   const lang = LANGS[code];
   let round = 0, warns = 0;
   while (todo.length && round < 4) {
@@ -119,10 +131,11 @@ async function doLang(code) {
     }
     todo = failed;
   }
+  for (const [k, l] of follow) if (out[l] !== undefined) { out[k] = out[l]; st[k] = hash(sk[k]); }
   const ordered = {};
   for (const k of Object.keys(sk)) if (out[k] !== undefined) ordered[k] = out[k];
   writeFileSync(f, JSON.stringify(ordered, null, 1) + '\n');
-  console.log(`${code}: hotovo ${Object.keys(ordered).length}/${Object.keys(sk).length}${todo.length ? ', NEPRELOŽENÉ: ' + todo.join(' ') : ''}${warns ? ', varovania (pridané číslice): ' + warns : ''}`);
+  console.log(`${code}: hotovo ${Object.keys(ordered).length}/${Object.keys(sk).length}${Object.keys(sk).length > Object.keys(ordered).length ? ', NEPRELOŽENÉ: ' + Object.keys(sk).filter((k) => ordered[k] === undefined).join(' ') : ''}${warns ? ', varovania (pridané číslice): ' + warns : ''}`);
 }
 
 const want = process.argv.slice(2).filter((a) => LANGS[a]);

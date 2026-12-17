@@ -1,0 +1,1931 @@
+{
+ "c.op": {
+  "ctx": "odsek o prevádzkovateľovi vo vzdialenej päte: názov spoločnosti, adresu, čísla zachovať"
+ },
+ "c.lang": {
+  "ctx": "aria-label prepínača jazyka"
+ },
+ "insights.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "insights.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "c.price": {
+  "ctx": "odkaz v hlavičke"
+ },
+ "c.signin": {
+  "ctx": "odkaz v hlavičke (prihlásenie do appky)"
+ },
+ "c.try": {
+  "ctx": "krátke tlačidlo (hlavička a koniec stránky)"
+ },
+ "c.all": {
+  "ctx": "odkaz späť na zoznam služieb"
+ },
+ "insights.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "insights.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "c.try14": {
+  "ctx": "tlačidlo"
+ },
+ "insights.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "c.h.ben": {
+  "ctx": "nadpis sekcie"
+ },
+ "insights.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "insights.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "insights.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "insights.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "insights.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "insights.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "insights.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "insights.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "c.bn": {
+  "ctx": "poznámka pod výhodami"
+ },
+ "c.h.how": {
+  "ctx": "nadpis sekcie"
+ },
+ "insights.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "insights.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "insights.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "c.you": {
+  "ctx": "malý nadpis nad textom o úlohe majiteľa"
+ },
+ "insights.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "c.h.plan": {
+  "ctx": "nadpis sekcie (balík = cenový balík Start, Pro, Max)"
+ },
+ "plan0.price": {
+  "ctx": "cena balíka pod jeho názvom"
+ },
+ "insights.v0.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "plan1.price": {
+  "ctx": "cena balíka pod jeho názvom"
+ },
+ "insights.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "plan2.price": {
+  "ctx": "cena balíka pod jeho názvom"
+ },
+ "insights.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "c.note": {
+  "ctx": "poznámka pod tabuľkou balíkov (Start = názov balíka)"
+ },
+ "insights.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "insights.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "insights.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "insights.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "insights.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "c.smp": {
+  "ctx": "drobná poznámka pod ukážkou"
+ },
+ "c.h.faq": {
+  "ctx": "nadpis sekcie"
+ },
+ "insights.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "insights.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "insights.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "insights.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "insights.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "insights.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "insights.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "insights.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "insights.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "insights.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "c.h.more": {
+  "ctx": "nadpis sekcie"
+ },
+ "social-posts.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "blog.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "seo.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "geo.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "newsletter.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "google-profile.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "invoicing.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "reminders.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "web-chat.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "email-replies.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "owner-report.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "quotes.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "reviews.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "onboarding.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "daily-brief.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
+ "c.endalt": {
+  "ctx": "alt záverečného obrázka"
+ },
+ "c.end.h": {
+  "ctx": "záverečný nadpis"
+ },
+ "c.end.p": {
+  "ctx": "záverečná veta"
+ },
+ "c.f.home": {
+  "ctx": "odkaz v päte"
+ },
+ "c.f.terms": {
+  "ctx": "odkaz v päte"
+ },
+ "c.f.priv": {
+  "ctx": "odkaz v päte"
+ },
+ "c.f.contact": {
+  "ctx": "odkaz v päte (e-mail)"
+ },
+ "social-posts.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "social-posts.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "social-posts.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "social-posts.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "social-posts.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "social-posts.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "social-posts.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "social-posts.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "social-posts.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "social-posts.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "social-posts.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "social-posts.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "social-posts.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "social-posts.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "social-posts.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "social-posts.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "social-posts.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "social-posts.v1.1": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "social-posts.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "social-posts.v2.1": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "social-posts.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "social-posts.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "social-posts.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "social-posts.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "social-posts.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "c.approve": {
+  "ctx": "tlačidlo v ukážke"
+ },
+ "c.edit": {
+  "ctx": "tlačidlo v ukážke"
+ },
+ "social-posts.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "social-posts.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "social-posts.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "social-posts.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "social-posts.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "social-posts.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "social-posts.q6": {
+  "ctx": "často kladená otázka"
+ },
+ "social-posts.a6": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "blog.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "blog.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "blog.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "blog.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "blog.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "blog.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "blog.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "blog.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "blog.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "blog.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "blog.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "blog.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "blog.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "blog.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "blog.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "blog.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "blog.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "blog.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "blog.cmp": {
+  "ctx": "porovnanie s cenou konkurenčného nástroja",
+  "keep": [
+   "Koala"
+  ]
+ },
+ "blog.cmpl": {
+  "ctx": "odkaz na cenník cudzieho nástroja; názov nástroja nepreložiť",
+  "keep": [
+   "Koala"
+  ]
+ },
+ "blog.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "blog.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "blog.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "blog.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "blog.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "blog.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "blog.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "blog.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "blog.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "blog.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "blog.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "blog.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "blog.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "blog.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "blog.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "blog.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "blog.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "seo.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "seo.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "seo.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "seo.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "seo.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "seo.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "seo.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "seo.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "seo.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "seo.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "seo.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "seo.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "seo.b4": {
+  "ctx": "výhoda č. 5: krátky nadpis"
+ },
+ "seo.d4": {
+  "ctx": "výhoda č. 5: vysvetlenie"
+ },
+ "seo.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "seo.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "seo.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "seo.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "seo.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "seo.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "seo.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "seo.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "seo.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "seo.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "seo.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "seo.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "seo.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "seo.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "seo.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "seo.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "seo.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "seo.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "seo.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "seo.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "seo.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "geo.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "geo.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "geo.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "geo.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "geo.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "geo.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "geo.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "geo.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "geo.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "geo.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "geo.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "geo.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "geo.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "geo.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "geo.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "geo.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "geo.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "geo.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "geo.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "geo.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "geo.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "geo.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "geo.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "geo.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "geo.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "geo.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "geo.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "geo.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "geo.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "geo.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "geo.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "geo.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "geo.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "geo.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "geo.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "newsletter.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "newsletter.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "newsletter.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "newsletter.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "newsletter.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "newsletter.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "newsletter.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "newsletter.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "newsletter.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "newsletter.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "newsletter.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "newsletter.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "newsletter.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "newsletter.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "newsletter.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "newsletter.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "newsletter.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "newsletter.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "newsletter.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "newsletter.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "newsletter.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "newsletter.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "newsletter.q6": {
+  "ctx": "často kladená otázka"
+ },
+ "newsletter.a6": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "google-profile.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "google-profile.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "google-profile.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "google-profile.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "google-profile.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "google-profile.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "google-profile.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "google-profile.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "google-profile.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "google-profile.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "google-profile.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "google-profile.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "google-profile.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "google-profile.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "google-profile.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "google-profile.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "google-profile.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "google-profile.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "google-profile.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "google-profile.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "google-profile.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "google-profile.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "google-profile.q6": {
+  "ctx": "často kladená otázka"
+ },
+ "google-profile.a6": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "invoicing.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "invoicing.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "invoicing.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "invoicing.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "invoicing.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "invoicing.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "invoicing.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "invoicing.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "invoicing.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "invoicing.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "invoicing.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "invoicing.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "invoicing.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "invoicing.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "invoicing.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "invoicing.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "invoicing.v0.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "invoicing.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "invoicing.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "invoicing.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "invoicing.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "invoicing.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "invoicing.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "invoicing.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "invoicing.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "invoicing.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "invoicing.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "invoicing.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "invoicing.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "invoicing.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "invoicing.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "invoicing.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "invoicing.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "invoicing.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "invoicing.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "invoicing.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reminders.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "reminders.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "reminders.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "reminders.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "reminders.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "reminders.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "reminders.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "reminders.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "reminders.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "reminders.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "reminders.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "reminders.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "reminders.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "reminders.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "reminders.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "reminders.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "reminders.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "reminders.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "reminders.cmp": {
+  "ctx": "porovnanie s cenou konkurenčného nástroja",
+  "keep": [
+   "Paidnice"
+  ]
+ },
+ "reminders.cmpl": {
+  "ctx": "odkaz na cenník cudzieho nástroja; názov nástroja nepreložiť",
+  "keep": [
+   "Paidnice"
+  ]
+ },
+ "reminders.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "reminders.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "reminders.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "reminders.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "reminders.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "reminders.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "reminders.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reminders.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "reminders.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reminders.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "reminders.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reminders.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "reminders.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reminders.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "reminders.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reminders.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "reminders.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "web-chat.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "web-chat.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "web-chat.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "web-chat.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "web-chat.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "web-chat.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "web-chat.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "web-chat.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "web-chat.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "web-chat.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "web-chat.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "web-chat.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "web-chat.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "web-chat.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "web-chat.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "web-chat.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "web-chat.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "web-chat.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "web-chat.cmp": {
+  "ctx": "porovnanie s cenou konkurenčného nástroja",
+  "keep": [
+   "Chatbase"
+  ]
+ },
+ "web-chat.cmpl": {
+  "ctx": "odkaz na cenník cudzieho nástroja; názov nástroja nepreložiť",
+  "keep": [
+   "Chatbase"
+  ]
+ },
+ "web-chat.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "web-chat.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "web-chat.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "web-chat.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "web-chat.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "web-chat.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "web-chat.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "web-chat.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "web-chat.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "web-chat.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "web-chat.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "web-chat.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "web-chat.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "web-chat.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "web-chat.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "web-chat.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "web-chat.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "email-replies.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "email-replies.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "email-replies.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "email-replies.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "email-replies.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "email-replies.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "email-replies.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "email-replies.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "email-replies.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "email-replies.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "email-replies.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "email-replies.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "email-replies.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "email-replies.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "email-replies.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "email-replies.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "email-replies.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "email-replies.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "email-replies.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "email-replies.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "email-replies.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "email-replies.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "email-replies.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "email-replies.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "email-replies.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "owner-report.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "owner-report.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "owner-report.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "owner-report.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "owner-report.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "owner-report.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "owner-report.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "owner-report.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "owner-report.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "owner-report.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "owner-report.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "owner-report.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "owner-report.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "owner-report.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "owner-report.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "owner-report.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "owner-report.v1.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "owner-report.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "owner-report.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "owner-report.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "owner-report.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "owner-report.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "owner-report.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "owner-report.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "owner-report.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "owner-report.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "owner-report.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "owner-report.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "owner-report.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "owner-report.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "owner-report.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "owner-report.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "owner-report.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "quotes.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "quotes.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "quotes.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "quotes.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "quotes.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "quotes.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "quotes.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "quotes.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "quotes.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "quotes.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "quotes.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "quotes.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "quotes.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "quotes.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "quotes.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "quotes.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "quotes.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "quotes.cmp": {
+  "ctx": "porovnanie s cenou konkurenčného nástroja",
+  "keep": [
+   "Better Proposals"
+  ]
+ },
+ "quotes.cmpl": {
+  "ctx": "odkaz na cenník cudzieho nástroja; názov nástroja nepreložiť",
+  "keep": [
+   "Better Proposals"
+  ]
+ },
+ "quotes.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "quotes.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "quotes.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "quotes.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "quotes.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "quotes.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "quotes.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "quotes.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "quotes.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "quotes.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "quotes.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "quotes.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "quotes.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "quotes.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "quotes.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "quotes.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "quotes.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reviews.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "reviews.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "reviews.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "reviews.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "reviews.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "reviews.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "reviews.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "reviews.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "reviews.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "reviews.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "reviews.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "reviews.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "reviews.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "reviews.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "reviews.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "reviews.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "reviews.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "reviews.cmp": {
+  "ctx": "porovnanie s cenou konkurenčného nástroja",
+  "keep": [
+   "Whitespark Reputation Builder"
+  ]
+ },
+ "reviews.cmpl": {
+  "ctx": "odkaz na cenník cudzieho nástroja; názov nástroja nepreložiť",
+  "keep": [
+   "Whitespark Reputation Builder"
+  ]
+ },
+ "reviews.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "reviews.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "reviews.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "reviews.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "reviews.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "reviews.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "reviews.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reviews.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "reviews.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reviews.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "reviews.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reviews.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "reviews.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reviews.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "reviews.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "reviews.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "reviews.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "onboarding.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "onboarding.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "onboarding.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "onboarding.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "onboarding.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "onboarding.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "onboarding.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "onboarding.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "onboarding.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "onboarding.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "onboarding.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "onboarding.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "onboarding.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "onboarding.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "onboarding.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "onboarding.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "onboarding.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "onboarding.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "onboarding.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "onboarding.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "onboarding.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "onboarding.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "onboarding.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "onboarding.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "onboarding.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "onboarding.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "onboarding.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "onboarding.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "onboarding.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "onboarding.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "onboarding.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "onboarding.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "onboarding.q5": {
+  "ctx": "často kladená otázka"
+ },
+ "onboarding.a5": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "daily-brief.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "daily-brief.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "daily-brief.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "daily-brief.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "daily-brief.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "daily-brief.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "daily-brief.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "daily-brief.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "daily-brief.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "daily-brief.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "daily-brief.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "daily-brief.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "daily-brief.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "daily-brief.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "daily-brief.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "daily-brief.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "daily-brief.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "daily-brief.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "daily-brief.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "daily-brief.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "daily-brief.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "daily-brief.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "daily-brief.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "daily-brief.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "daily-brief.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "daily-brief.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "daily-brief.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "daily-brief.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "daily-brief.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "daily-brief.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "daily-brief.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "daily-brief.a4": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "m:Služby": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:o produkte →": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Prehľad návštevnosti a dopytov": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:14 dní zadarmo": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Vyskúšať": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Príspevky na sociálne siete": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Články na blog": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Technické SEO a rýchlosť": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Viditeľnosť v AI vyhľadávačoch": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:E-mail marketing zákazníkom": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Novinky na Google profile": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Výzvy na úhradu": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Pripomienky a upomienky": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Chat na webe 24/7": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:E-maily so zákazníkmi": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Týždenný prehľad majiteľa": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Cenové ponuky": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Žiadosti o recenzie na Googli": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Uvítanie nového klienta": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Denný prehľad: komu sa ozvať": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Úvod": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Cenník": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Prihlásiť sa": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ }
+}
