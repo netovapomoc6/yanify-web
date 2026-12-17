@@ -19,6 +19,7 @@ t=d?d[q[1]]:null;if(t==null)t=o.a[a];if(e.getAttribute(a)!==t)e.setAttribute(a,t
 D.querySelectorAll('header nav .dd,#mm .ms').forEach(function(r){w=D.createTreeWalker(r,4);while(n=w.nextNode()){x=O.get(n);if(x===undefined){x=n.data;O.set(n,x)}
 o=x.trim();t=d?d['m:'+o]:null;t=t==null?x:x.replace(o,function(){return t});if(n.data!==t)n.data=t}});
 H.lang=c;if(c==='ar')H.dir='rtl';else H.removeAttribute('dir');cur=c;DD=d;
+D.querySelectorAll('a[href^="/legal/"]').forEach(function(l){l.setAttribute('href',l.getAttribute('href').replace(/-(sk|en)$/,c==='sk'||c==='cs'?'-sk':'-en'))});
 D.dispatchEvent(new CustomEvent('yanify-lang-applied',{detail:c}));show()}
 function go(c){D.dispatchEvent(new Event('yanify-lang-pre'));want=c;if(c==='sk'){if(cur!=='sk')ap('sk',null);return}
 load(c).then(function(d){if(want===c)ap(c,d)},function(){delete C[c];show()})}
