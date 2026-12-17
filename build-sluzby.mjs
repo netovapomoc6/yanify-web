@@ -1,14 +1,37 @@
 // Stránky služieb: node build-sluzby.mjs
 // Texty sú v sluzby.json. Balíky, ceny, limity a stav „Pripravujeme“ sa čítajú z index.html (tam je pravda),
 // štýl (písma, farby, tlačidlá) tiež. Po zmene tabuľky na úvode stačí skript spustiť znova.
+// Preklady: stránky majú značky data-i18n (rovnaký mechanizmus ako úvod), zdrojové texty zapíše do lang/sluzby/sk.json (+ _meta.json),
+// ostatné jazyky vznikajú príkazom: node translate-i18n.mjs --set sluzby. Poradie po zmene služieb: build-sluzby -> build-i18n -> translate-i18n (oba výrazy).
+//   node build-sluzby.mjs          zapíše stránky, úvod, sitemap a lang/sluzby/sk.json
+//   node build-sluzby.mjs --check  nič nezapíše; overí, že súbory na disku sedia s generátorom a že žiadny text stránok nie je mimo prekladu
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
+const CHECK = process.argv.includes('--check');
+const pending = new Map(); // súbor -> obsah (zapíše sa až na konci, v --check sa len porovná)
+const put = (f, c) => pending.set(f, c);
+
 // index.html je označený pre preklady (data-i18n, pozri build-i18n.mjs): čítame ho bez týchto atribútov, zapisujeme pôvodný text s nimi
-const raw = readFileSync('index.html', 'utf8');
+const raw = readFileSync('index.html', 'utf8').replace(/\r\n/g, '\n');
 const index = raw.replace(/ data-i18n(-attr)?="[^"]*"/g, '');
 const data = JSON.parse(readFileSync('sluzby.json', 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const START = '/welcome';
+
+// ---------- preklady: register kľúčov ----------
+const SK = {}, META = {};
+const BRANDS = ['AI Marketing+', 'AI Business+', 'AI Web+', 'Yanify', 'Appka', 'Start', 'Pro', 'Max'];
+const brandRe = new RegExp(BRANDS.map((b) => b.replace(/[+.*?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+const hasWords = (t) => /\p{L}/u.test(t.replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(brandRe, ' '));
+function reg(k, val, ctx, keep) {
+  if (SK[k] !== undefined && SK[k] !== val) throw new Error(`kľúč ${k} má dva rôzne texty: „${SK[k]}“ a „${val}“`);
+  SK[k] = val; META[k] = { ctx, ...(keep ? { keep } : {}) };
+  return k;
+}
+/** atribút data-i18n pre prvok s textom (html = true: text už je HTML); bez slov (len značky, čísla) nič */
+const di = (k, text, ctx, keep, html) => (hasWords(text) ? ` data-i18n="${reg(k, html ? text : esc(text), ctx, keep)}"` : '');
+/** atribút data-i18n-attr pre alt / content / aria-label */
+const da = (a, k, text, ctx) => (hasWords(text) ? ` data-i18n-attr="${a}:${reg(k, text, ctx)}"` : '');
 
 const fonts = index.match(/<style>(@font-face[\s\S]*?)<\/style>/)[1].replace(/url\(fonts\//g, 'url(/fonts/');
 const plans = [...index.matchAll(/<div class="pc[^"]*">(?:<em>[^<]*<\/em>)?<b>([^<]+)<\/b><i>([^<]+)<\/i>/g)].map((m) => ({ name: m[1], price: m[2] }));
@@ -208,7 +231,21 @@ const groups=new Map();els.forEach(e=>{const p=e.parentElement;e.dataset.r='';if
 if(rm||!('IntersectionObserver'in window)){els.forEach(e=>e.classList.add('in'));return}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});els.forEach(e=>io.observe(e));
 const h=d.querySelector('header');let t=0;addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;h.style.setProperty('--p',Math.min(1,scrollY/Math.max(1,r.scrollHeight-innerHeight)))})},{passive:true})})()</script>`;
-const footer = index.match(/<p class="op">[\s\S]*?<\/p>/)[0];
+const footerRaw = index.match(/<p class="op">[\s\S]*?<\/p>/)[0];
+const footer = footerRaw.replace('<p class="op">', `<p class="op"${di('c.op', footerRaw.replace(/^<p class="op">|<\/p>$/g, ''), 'odsek o prevádzkovateľovi vo vzdialenej päte: názov spoločnosti, adresu, čísla zachovať', null, true)}>`);
+
+// prepínač jazyka a preklad za behu: jediný zdroj je index.html (skript, štýl, tlačidlá), tu sa len preberá; texty stránok idú zo súboru lang/sluzby/<kód>.json
+const grab = (re, what) => { const m = raw.match(re); if (!m) throw new Error('index.html: nenašiel sa ' + what); return m[0]; };
+const langRuntime = grab(/<script>\(function\(\)\{var K='aiwebplus\.lang'[\s\S]*?<\/script>/, 'skript prekladu').replace("fetch('lang/'+c+'.json')", "fetch('/lang/sluzby/'+c+'.json')");
+if (!langRuntime.includes('/lang/sluzby/')) throw new Error('skript prekladu: zmenila sa adresa súboru');
+const langBtn = grab(/<details class="lp" id="lp">[\s\S]*?<\/details>/, 'prepínač jazyka').replace(/ data-i18n-attr="aria-label:[^"]*"/, da('aria-label', 'c.lang', 'Jazyk', 'aria-label prepínača jazyka'));
+const langCss = grab(/\.lp\{position:relative[\s\S]*?\.lpm\{width:min\(260px,calc\(100vw - 24px\)\)\}\}/, 'štýl prepínača') + 'header .lp{margin:0}';
+const langJs = grab(/<script>\(\(\)=>\{const lp=document\.getElementById\('lp'\)[\s\S]*?<\/script>/, 'skript prepínača');
+// písma pre jazyky mimo latinky a písanie sprava doľava (len keď je zvolený iný jazyk než slovenčina)
+const langExtraCss = `html[lang=ar] *{letter-spacing:0!important}html[lang=ar] .d,html[lang=ja] .d,html[lang=zh] .d{font-family:var(--b);font-weight:800;text-transform:none;line-height:1.25}
+html:not([lang=sk]) h1,html:not([lang=sk]) h2{overflow-wrap:anywhere;hyphens:auto}
+html[dir=rtl] .fs li{padding:30px 0 0 28px}html[dir=rtl] .fs li::before,html[dir=rtl] .fs li::after{left:auto;right:0}html[dir=rtl] .pk li{border-right:0;border-left:1px solid rgba(238,243,239,.22)}html[dir=rtl] .pk li:last-child{border-left:0}html[dir=rtl] .ddp div>a::after{transform:scaleX(-1) translateX(-6px);margin-left:0;margin-right:auto}html[dir=rtl] .ddp div>a:hover::after,html[dir=rtl] .ddp div>a:focus-visible::after{transform:scaleX(-1)}html[dir=rtl] .mock{transform:rotate(-1.2deg)}
+@media(max-width:820px){html[dir=rtl] .fs li{border-left:0;border-right:2px solid rgba(3,11,12,.16);padding:0 26px 30px 0}html[dir=rtl] .fs li::before{left:auto;right:-8px}html[dir=rtl] .pk li{border-left:0}}`;
 const ids = Object.keys(data.services);
 // služby z tej istej skupiny; keď je služba v skupine sama, ponúkneme ostatné
 const related = (id) => {
@@ -246,79 +283,79 @@ for (const id of ids) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(s.name)} – Yanify</title><meta name="description" content="${esc(s.short)}">
+<title${di(`${id}.title`, `${s.name} – Yanify`, 'titulok stránky: názov služby – Yanify')}>${esc(s.name)} – Yanify</title><meta name="description" content="${esc(s.short)}"${da('content', `${id}.short`, s.short, 'meta popis stránky služby (vyhľadávače)')}>
 <link rel="canonical" href="https://yanify.com/sluzby/${id}/">
 <link rel="icon" href="/mark.webp">
+${langRuntime}
 <style>${fonts}</style>
-<style>${css}${menuCss}${ANIM.has(id) ? animCss : ''}</style>
+<style>${css}${menuCss}${langCss}${langExtraCss}${ANIM.has(id) ? animCss : ''}</style>
 </head>
 <body${ANIM.has(id) ? ' class="an"' : ''}>
-<header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><nav>${menu()}<a href="/#cennik">Cenník</a><a href="/signin" data-login>Prihlásiť sa</a></nav><a class="btn" href="${START}">Vyskúšať</a></header>
+<header><a class="lg" href="/"><img src="/mark.webp" alt="" width="42" height="42">Yanify</a><nav>${menu()}<a href="/#cennik"${di('c.price', 'Cenník', 'odkaz v hlavičke')}>Cenník</a><a href="/signin" data-login${di('c.signin', 'Prihlásiť sa', 'odkaz v hlavičke (prihlásenie do appky)')}>Prihlásiť sa</a></nav>${langBtn}<a class="btn" href="${START}"${di('c.try', 'Vyskúšať', 'krátke tlačidlo (hlavička a koniec stránky)')}>Vyskúšať</a></header>
 <main>
 <section class="hero">
   <div class="ht">
-    <div class="back"><a href="/#sluzby">← Všetky služby</a><span>${esc(s.group)}</span></div>
-    <h1 class="d">${esc(s.name)}</h1>
-    <p class="lead">${esc(s.lead)}</p>
-    <div class="acts"><a class="btn" href="${START}">Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik">Cenník</a></div>
+    <div class="back"><a href="/#sluzby"${di('c.all', '← Všetky služby', 'odkaz späť na zoznam služieb')}>← Všetky služby</a><span>${esc(s.group)}</span></div>
+    <h1 class="d"${di(`${id}.name`, s.name, 'názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)')}>${esc(s.name)}</h1>
+    <p class="lead"${di(`${id}.lead`, s.lead, 'úvodný odsek pod nadpisom')}>${esc(s.lead)}</p>
+    <div class="acts"><a class="btn" href="${START}"${di('c.try14', 'Vyskúšať 14 dní zadarmo', 'tlačidlo')}>Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik"${di('c.price', 'Cenník', 'odkaz v hlavičke')}>Cenník</a></div>
   </div>
-  <div class="hv"><img src="/sluzby/img/${vis}-1400.webp" srcset="/sluzby/img/${vis}-760.webp 760w, /sluzby/img/${vis}-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="${esc(alt)}" fetchpriority="high" style="object-position:${pos} 50%"></div>
+  <div class="hv"><img src="/sluzby/img/${vis}-1400.webp" srcset="/sluzby/img/${vis}-760.webp 760w, /sluzby/img/${vis}-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="${esc(alt)}"${da('alt', `${id}.alt`, alt, 'alt obrázka (popis ilustrácie s robotom Yanify)')} fetchpriority="high" style="object-position:${pos} 50%"></div>
 </section>
 <section>
-  <h2 class="d">Čo vám to prinesie</h2>
+  <h2 class="d"${di('c.h.ben', 'Čo vám to prinesie', 'nadpis sekcie')}>Čo vám to prinesie</h2>
   ${rich
-    ? `<ul class="ben bx">${s.benefits.map(([b, sub, lab, url], n) => `<li><div class="bi">${media(id, n)}<em>0${n + 1}</em></div><b>${esc(b)}</b><span>${esc(sub)}</span></li>`).join('')}</ul>`
+    ? `<ul class="ben bx">${s.benefits.map(([b, sub, lab, url], n) => `<li><div class="bi">${media(id, n)}<em>0${n + 1}</em></div><b${di(`${id}.b${n}`, b, 'výhoda č. ' + (n + 1) + ': krátky nadpis')}>${esc(b)}</b><span${di(`${id}.d${n}`, sub, 'výhoda č. ' + (n + 1) + ': vysvetlenie')}>${esc(sub)}</span></li>`).join('')}</ul>`
     : `<ul class="ben">${s.benefits.map(([b, sub, lab, url]) => `<li><b>${esc(b)}</b><span>${esc(sub)}</span>${src(lab, url)}</li>`).join('')}</ul>`}
-  <p class="bn">Výsledok závisí od odboru, konkurencie a toho, ako službu využijete. Konkrétne čísla vopred nesľubujeme.</p>
+  <p class="bn"${di('c.bn', 'Výsledok závisí od odboru, konkurencie a toho, ako službu využijete. Konkrétne čísla vopred nesľubujeme.', 'poznámka pod výhodami')}>Výsledok závisí od odboru, konkurencie a toho, ako službu využijete. Konkrétne čísla vopred nesľubujeme.</p>
 </section>
 <section class="light">
-  <h2 class="d">Ako to funguje</h2>
+  <h2 class="d"${di('c.h.how', 'Ako to funguje', 'nadpis sekcie')}>Ako to funguje</h2>
   ${rich
-    ? `<ol class="fs">${s.ai.map((t, n) => `<li><i>0${n + 1}</i>${esc(t)}</li>`).join('')}</ol>
-  <div class="you2"><img src="/mark.webp" alt="" width="56" height="56"><div><b>Čo urobíte vy</b><p>${esc(s.you)}</p></div></div>`
+    ? `<ol class="fs">${s.ai.map((t, n) => `<li><i>0${n + 1}</i><span${di(`${id}.ai${n}`, t, 'krok č. ' + (n + 1) + ' toho, čo urobí AI')}>${esc(t)}</span></li>`).join('')}</ol>
+  <div class="you2"><img src="/mark.webp" alt="" width="56" height="56"><div><b${di('c.you', 'Čo urobíte vy', 'malý nadpis nad textom o úlohe majiteľa')}>Čo urobíte vy</b><p${di(`${id}.you`, s.you, 'čo robí majiteľ firmy')}>${esc(s.you)}</p></div></div>`
     : `<div class="how">
     <div><h3><img src="/mark.webp" alt="" width="26" height="26">Čo urobí AI</h3><ol>${s.ai.map((t) => `<li>${esc(t)}</li>`).join('')}</ol></div>
     <div class="you"><h3>Čo urobíte vy</h3><p>${esc(s.you)}</p></div>
   </div>`}
 </section>
 <section>
-  <h2 class="d">V ktorom balíku</h2>
-  <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : String(value(cells[i])).split(', ').map((x) => `<span>${esc(x)}</span>`).join('<s>, </s>')}</strong></li>`).join('')}</ul>
-  <p class="note">Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. ${soon ? 'Pomlčka znamená, že služba v balíku nie je.' : 'Pomlčka znamená, že služba v balíku nie je.'}</p>
-  ${s.cmp && !soon ? `<div class="cmp">${esc(s.cmp.text)}<a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank">Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
+  <h2 class="d"${di('c.h.plan', 'V ktorom balíku', 'nadpis sekcie (balík = cenový balík Start, Pro, Max)')}>V ktorom balíku</h2>
+  <ul class="pk">${plans.map((p, i) => `<li${cells[i] === false ? ' class="no"' : ''}><b>${esc(p.name)}</b><i${di(`plan${i}.price`, p.price, 'cena balíka pod jeho názvom')}>${esc(p.price)}</i><strong>${cells[i] === false ? '–' : String(value(cells[i])).split(', ').map((x, j) => `<span${di(`${id}.v${i}.${j}`, x, 'hodnota balíka (limit alebo „v balíku“)')}>${esc(x)}</span>`).join('<s>, </s>')}</strong></li>`).join('')}</ul>
+  <p class="note"${di('c.note', 'Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. Pomlčka znamená, že služba v balíku nie je.', 'poznámka pod tabuľkou balíkov (Start = názov balíka)')}>Ceny sú mesačne bez DPH pri ročnej platbe, pri balíku Start platí cena prvý rok. Pomlčka znamená, že služba v balíku nie je.</p>
+  ${s.cmp && !soon ? `<div class="cmp"><span${di(`${id}.cmp`, s.cmp.text, 'porovnanie s cenou konkurenčného nástroja', [s.cmp.tool])}>${esc(s.cmp.text)}</span><a href="${esc(s.cmp.url)}" rel="noopener nofollow" target="_blank"${di(`${id}.cmpl`, `Cenník ${s.cmp.tool}, overené 16. decembra 2026`, 'odkaz na cenník cudzieho nástroja; názov nástroja nepreložiť', [s.cmp.tool])}>Cenník ${esc(s.cmp.tool)}, overené 16. decembra 2026</a></div>` : ''}
 </section>
 <section class="light${rich ? ' gl' : ''}">
   <div class="two">
-    <div><h2 class="d">${esc(s.demo.heading)}</h2><p>${esc(s.demo.sub)}</p></div>
-    <div>${rich ? `<div class="mock"><div class="mb" aria-hidden="true"><i></i><i></i><i></i><span>Yanify</span></div><div class="msg"><img src="/mark.webp" alt="" width="34" height="34" loading="lazy"><p>${esc(SAY[id] || (s.demo.approve ? 'Návrh je pripravený. Pozriete sa naň?' : 'Tu je váš prehľad.'))}</p></div>` : ''}<div class="card"><b>${esc(s.demo.title)}</b><p>${esc(s.demo.body)}</p>${s.demo.approve ? '<div class="acts" aria-hidden="true"><span>Schváliť</span><span>Upraviť</span></div>' : ''}</div>${rich ? '</div>' : ''}
-    <p class="smp">Ilustračná ukážka – nie je to skutočný zákazník ani výsledok.</p></div>
+    <div><h2 class="d"${di(`${id}.dh`, s.demo.heading, 'nadpis ukážky')}>${esc(s.demo.heading)}</h2><p${di(`${id}.ds`, s.demo.sub, 'podnadpis ukážky')}>${esc(s.demo.sub)}</p></div>
+    <div>${rich ? `<div class="mock"><div class="mb" aria-hidden="true"><i></i><i></i><i></i><span>Yanify</span></div><div class="msg"><img src="/mark.webp" alt="" width="34" height="34" loading="lazy"><p${di(`${id}.say`, SAY[id] || (s.demo.approve ? 'Návrh je pripravený. Pozriete sa naň?' : 'Tu je váš prehľad.'), 'bublina robota nad ukážkou')}>${esc(SAY[id] || (s.demo.approve ? 'Návrh je pripravený. Pozriete sa naň?' : 'Tu je váš prehľad.'))}</p></div>` : ''}<div class="card"><b${di(`${id}.dt`, s.demo.title, 'nadpis ukážkovej karty')}>${esc(s.demo.title)}</b><p${di(`${id}.db`, s.demo.body, 'obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)')}>${esc(s.demo.body)}</p>${s.demo.approve ? `<div class="acts" aria-hidden="true"><span${di('c.approve', 'Schváliť', 'tlačidlo v ukážke')}>Schváliť</span><span${di('c.edit', 'Upraviť', 'tlačidlo v ukážke')}>Upraviť</span></div>` : ''}</div>${rich ? '</div>' : ''}
+    <p class="smp"${di('c.smp', 'Ilustračná ukážka – nie je to skutočný zákazník ani výsledok.', 'drobná poznámka pod ukážkou')}>Ilustračná ukážka – nie je to skutočný zákazník ani výsledok.</p></div>
   </div>
 </section>
 <section>
-  <h2 class="d">Časté otázky</h2>
-  <div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+  <h2 class="d"${di('c.h.faq', 'Časté otázky', 'nadpis sekcie')}>Časté otázky</h2>
+  <div class="faq">${faq.map(([q, a], n) => `<details><summary${di(`${id}.q${n}`, q, 'často kladená otázka')}>${esc(q)}</summary><p${di(`${id}.a${n}`, a, 'odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)')}>${esc(a)}</p></details>`).join('')}</div>
 </section>
 <section>
-  <h2 class="d">Ďalšie služby</h2>
-  <div class="more">${related(id).map((x) => `<a class="btn ghost" href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}</div>
+  <h2 class="d"${di('c.h.more', 'Ďalšie služby', 'nadpis sekcie')}>Ďalšie služby</h2>
+  <div class="more">${related(id).map((x) => `<a class="btn ghost" href="/sluzby/${x}/"${di(`${x}.name`, data.services[x].name, 'názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)')}>${esc(data.services[x].name)}</a>`).join('')}</div>
 </section>
 <section class="end">
-  <img src="/sluzby/img/end-1400.webp" srcset="/sluzby/img/end-760.webp 760w, /sluzby/img/end-1400.webp 1400w" sizes="100vw" width="1400" height="784" alt="AI robot Yanify sedí na streche a pozerá na východ slnka" loading="lazy">
-  <h2 class="d">14 dní zadarmo</h2>
-  <p>Zrušíte online kedykoľvek.</p>
-  <a class="btn" href="${START}">Vyskúšať</a>
+  <img src="/sluzby/img/end-1400.webp" srcset="/sluzby/img/end-760.webp 760w, /sluzby/img/end-1400.webp 1400w" sizes="100vw" width="1400" height="784" alt="AI robot Yanify sedí na streche a pozerá na východ slnka"${da('alt', 'c.endalt', 'AI robot Yanify sedí na streche a pozerá na východ slnka', 'alt záverečného obrázka')} loading="lazy">
+  <h2 class="d"${di('c.end.h', '14 dní zadarmo', 'záverečný nadpis')}>14 dní zadarmo</h2>
+  <p${di('c.end.p', 'Zrušíte online kedykoľvek.', 'záverečná veta')}>Zrušíte online kedykoľvek.</p>
+  <a class="btn" href="${START}"${di('c.try', 'Vyskúšať', 'krátke tlačidlo (hlavička a koniec stránky)')}>Vyskúšať</a>
 </section>
 </main>
 <footer>
-  <nav><a href="/">Úvod</a><a href="/legal/terms-sk">Obchodné podmienky</a><a href="/legal/privacy-sk">Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk">Kontakt</a></nav>
+  <nav><a href="/"${di('c.f.home', 'Úvod', 'odkaz v päte')}>Úvod</a><a href="/legal/terms-sk"${di('c.f.terms', 'Obchodné podmienky', 'odkaz v päte')}>Obchodné podmienky</a><a href="/legal/privacy-sk"${di('c.f.priv', 'Ochrana údajov', 'odkaz v päte')}>Ochrana údajov</a><a href="mailto:nikol@netovapomoc.sk"${di('c.f.contact', 'Kontakt', 'odkaz v päte (e-mail)')}>Kontakt</a></nav>
   ${footer}
 </footer>
-${menuJs}${loginJs}${vidJs}${ANIM.has(id) ? animJs : ''}
+${menuJs}${loginJs}${langJs}${vidJs}${ANIM.has(id) ? animJs : ''}
 </body>
 </html>
 `;
-  mkdirSync(`sluzby/${id}`, { recursive: true });
-  writeFileSync(`sluzby/${id}/index.html`, out);
+  put(`sluzby/${id}/index.html`, out);
 }
 
 // odkazy z tabuľky na úvodnej stránke + mapa stránok
@@ -340,6 +377,62 @@ header nav{align-items:center}header.rl .dd summary{color:var(--k)}
 #mm .ms b{display:block;margin:16px 0 4px;font:700 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--m)}#mm .ms a{display:block;font:600 18px/1.3 var(--b);text-transform:none;padding:7px 0}
 header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{transition:transform .3s,color .3s}@media(max-width:820px){header.hh{transform:translateY(-100%)}header.hh:focus-within{transform:none}}@media(prefers-reduced-motion:reduce){header{transition:none}}@media(max-width:1060px){header nav>a[href="#appka"],header nav>a[href="#web"],header nav>a[href="#marketing"],header nav>a[href="#business"]{display:none}}/*/sl*/</style>`);
 if (!next.includes('.pn a{')) next = next.replace(/<\/style>(?=\s*<\/head>)/, '.pn a{text-underline-offset:3px;text-decoration-color:rgba(94,234,212,.5)}.pn a:hover{color:var(--m)}\n</style>');
-if (next !== raw) writeFileSync('index.html', next);
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...ids.map((i) => `sluzby/${i}/`)].map((p) => `  <url><loc>https://yanify.com/${p}</loc></url>`).join('\n')}\n</urlset>\n`);
-console.log(`${ids.length} stránok`);
+if (next !== raw) put('index.html', next);
+put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...ids.map((i) => `sluzby/${i}/`)].map((p) => `  <url><loc>https://yanify.com/${p}</loc></url>`).join('\n')}\n</urlset>\n`);
+
+// ---------- preklady: zdrojový súbor a pomocné údaje pre prekladača ----------
+// menu „Služby“ v hlavičke podstránok: texty uzlov sa prekladajú podľa kľúča „m:“ + slovenský text (rovnako ako na úvode)
+const menuVals = {};
+for (const m of menu().matchAll(/>([^<>]+)</g)) { const t = m[1].trim(); if (t && hasWords(t)) menuVals['m:' + t] = t; }
+for (const k of Object.keys(menuVals)) META[k] = { ctx: 'položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)' };
+put('lang/sluzby/sk.json', JSON.stringify({ ...SK, ...menuVals }, null, 1) + '\n');
+put('lang/sluzby/_meta.json', JSON.stringify(META, null, 1) + '\n');
+
+// ---------- kontrola: čo na stránkach nie je v preklade ----------
+// text alebo atribút (alt, aria-label, title, placeholder, content) so slovami, ktorý nemá data-i18n a nie je v menu; skripty a štýly sa preskakujú
+function untranslated(html, file) {
+  const out = [];
+  const body = html.slice(html.indexOf('<body'));
+  const head = html.slice(0, html.indexOf('<body'));
+  const VOID = new Set(['img', 'br', 'meta', 'link', 'input', 'source', 'hr']);
+  const stack = [];
+  const re = /<!--[\s\S]*?-->|<(\/?)([a-z0-9]+)((?:\s+[^\s"'=<>\/]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?)*)\s*(\/?)>|([^<]+)/gi;
+  const attrOf = (a, n) => (a.match(new RegExp('\\s' + n + '="([^"]*)"')) || [])[1];
+  let m;
+  while ((m = re.exec(body))) {
+    if (m[5] !== undefined) {
+      const t = m[5].replace(/\s+/g, ' ').trim();
+      if (t && hasWords(t) && !stack.some((e) => e.skip || e.i18n || e.menu)) out.push(`${file}: text bez prekladu: „${t.slice(0, 60)}“`);
+    } else if (m[2]) {
+      const tag = m[2].toLowerCase();
+      if (m[1]) { while (stack.length && stack.pop().tag !== tag); continue; }
+      const a = m[3] || '';
+      const el = { tag, skip: ['script', 'style', 'svg', 'video'].includes(tag), i18n: / data-i18n="/.test(a), menu: /class="(dd|ms|lp)"/.test(a) };
+      const ia = attrOf(a, 'data-i18n-attr') || '';
+      for (const n of ['alt', 'title', 'aria-label', 'placeholder']) {
+        const v = attrOf(a, n);
+        if (v && hasWords(v) && !stack.some((e) => e.menu) && !el.menu && !new RegExp('(^|,)' + n + ':').test(ia)) out.push(`${file}: atribút ${n} bez prekladu: „${v.slice(0, 60)}“`);
+      }
+      if (!VOID.has(tag) && !m[4]) stack.push(el);
+    }
+  }
+  if (!/<title data-i18n="/.test(head)) out.push(`${file}: titulok bez prekladu`);
+  if (!/<meta name="description"[^>]* data-i18n-attr="content:/.test(head)) out.push(`${file}: meta popis bez prekladu`);
+  return out;
+}
+const problems = [];
+for (const [f, c] of pending) if (/^sluzby\/.+\/index\.html$/.test(f)) problems.push(...untranslated(c, f));
+for (const k of Object.keys(SK)) if (!SK[k].trim()) problems.push('prázdny zdrojový text: ' + k);
+
+if (CHECK) {
+  for (const [f, c] of pending) {
+    if (!existsSync(f)) problems.push(`${f}: chýba, spusti node build-sluzby.mjs`);
+    else if (readFileSync(f, 'utf8').replace(/\r\n/g, '\n') !== c) problems.push(`${f}: nesedí s generátorom, spusti node build-sluzby.mjs`);
+  }
+  if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+  console.log(`OK: ${ids.length} stránok, ${Object.keys(SK).length} kľúčov + ${Object.keys(menuVals).length} textov menu`);
+} else {
+  if (problems.length) console.warn('POZOR:\n' + problems.join('\n'));
+  for (const [f, c] of pending) { if (f.includes('/')) mkdirSync(f.replace(/\/[^/]+$/, ''), { recursive: true }); writeFileSync(f, c); }
+  console.log(`${ids.length} stránok, ${Object.keys(SK).length} kľúčov + ${Object.keys(menuVals).length} textov menu`);
+}
