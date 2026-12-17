@@ -120,8 +120,8 @@ form.ask input::placeholder{color:#5b706b}
 .shd{padding:0 var(--gut);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,64px)}
 .shd h2{font-size:clamp(48px,8vw,140px)}
 .shd p{max-width:440px;color:var(--g);font-size:19px}
-.rail{display:flex;gap:clamp(16px,2vw,32px);padding:0 var(--gut);width:max-content;transform:translateX(calc(10vw - var(--p)*52vw + var(--dx,0px)));will-change:transform}
-.demo{width:clamp(280px,34vw,560px);flex:none}
+.rail{display:flex;gap:clamp(16px,2vw,32px);padding:0 var(--gut);width:max-content;transform:translateX(var(--dx,0px));will-change:transform}
+.demo{width:clamp(280px,29vw,560px);flex:none}
 @media(min-width:821px){.rail{cursor:grab;user-select:none;touch-action:pan-y}.rail.drag{cursor:grabbing}}
 .rnav{display:flex;justify-content:flex-end;gap:8px;padding:18px var(--gut) 0}
 .rnav button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(238,243,239,.22);background:none;color:var(--g);font:18px/1 var(--b);cursor:pointer;transition:color .2s,border-color .2s,opacity .2s}
@@ -570,11 +570,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
     <div class="demo"><a class="win img" href="ukazky/geodezia/" target="_blank" rel="noopener" aria-label="Ukážka: Geodézia"><img src="ukazky/geodezia/nahlad.webp" width="1200" height="900" loading="lazy" alt="Ukážka webu geodetickej firmy"></a><div class="cap">Geodézia <span>Ukážka</span></div></div>
     <div class="demo"><a class="win img" href="ukazky/makler/" target="_blank" rel="noopener" aria-label="Ukážka: Realitný maklér"><img src="ukazky/makler/nahlad.webp" width="1200" height="900" loading="lazy" alt="Ukážka webu realitného makléra"></a><div class="cap">Realitný maklér <span>Ukážka</span></div></div>
     <div class="demo"><a class="win img" href="ukazky/ubytovanie/" target="_blank" rel="noopener" aria-label="Ukážka: Ubytovanie"><img src="ukazky/ubytovanie/nahlad.webp" width="1200" height="900" loading="lazy" alt="Ukážka webu ubytovania"></a><div class="cap">Ubytovanie <span>Ukážka</span></div></div>
-    <div class="demo"><div class="win" style="--c1:#f3e7da;--c2:#2a1711;--c3:#d9764f"><div class="nv"><span>Salón Lea</span><i>Služby Cenník Rezervácia</i></div><b>Strih, ktorý drží.</b><span class="cta">Rezervovať termín</span></div><div class="cap">Kaderníctvo <span>Ukážka</span></div></div>
-    <div class="demo"><div class="win" style="--c1:#f6d21f;--c2:#101010;--c3:#fff3a6"><div class="nv"><span>Elektro Hronec</span><i>Práce Referencie Kontakt</i></div><b>Zapojíme. Opravíme.</b><span class="cta">Poslať dopyt</span></div><div class="cap">Elektrikár <span>Ukážka</span></div></div>
-    <div class="demo"><div class="win" style="--c1:#12372a;--c2:#f4ecd8;--c3:#c9a25d"><div class="nv"><span>Kaviareň Pod vežou</span><i>Menu Otvorené Kde sme</i></div><b>Káva pražená tu.</b><span class="cta">Pozrieť menu</span></div><div class="cap">Kaviareň <span>Ukážka</span></div></div>
-    <div class="demo"><div class="win" style="--c1:#dfe9f5;--c2:#0f2747;--c3:#7fa6d9"><div class="nv"><span>Fyzio Brod</span><i>Terapie Tím Objednanie</i></div><b>Chrbát bez bolesti.</b><span class="cta">Objednať sa</span></div><div class="cap">Fyzioterapia <span>Ukážka</span></div></div>
-  </div>
+    </div>
   <div class="rnav"><button type="button" data-d="1" aria-label="Posunúť ukážky doľava">‹</button><button type="button" data-d="-1" aria-label="Posunúť ukážky doprava">›</button></div>
 </section>
 
@@ -802,7 +798,7 @@ document.getElementById('ask').addEventListener('submit',e=>{
   var s=document.getElementById('ukazky'),r=s&&s.querySelector('.rail');if(!r)return;
   var btn=s.querySelectorAll('.rnav button'),dx=0,x0=null,d0=0;
   function wide(){return innerWidth>820}
-  function base(){var p=parseFloat(getComputedStyle(r).getPropertyValue('--p'))||0;return innerWidth*(.1-.52*p)}
+  function base(){var p=parseFloat(getComputedStyle(r).getPropertyValue('--p'))||0;return 0}
   function set(v){
     var W=document.documentElement.clientWidth,b=base(),min=Math.min(0,W-r.offsetWidth),
         lo=Math.min(min-b,0),hi=Math.max(-b,0);
