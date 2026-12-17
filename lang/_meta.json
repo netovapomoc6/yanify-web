@@ -168,7 +168,7 @@
   "ctx": "img [alt]"
  },
  "business.2": {
-  "ctx": "h3.d"
+  "ctx": "h3"
  },
  "business.3": {
   "ctx": "p"
@@ -195,7 +195,7 @@
   "ctx": "span"
  },
  "business.11": {
-  "ctx": "a.btn"
+  "ctx": "a"
  },
  "appka.1": {
   "ctx": "h2"
@@ -320,10 +320,10 @@
   "note": "bežiaci pás veľkým písmom, krátky slogan, pomlčky „—“ ostanú"
  },
  "flow.1": {
-  "ctx": "h2"
+  "ctx": "h2.d"
  },
  "flow.2": {
-  "ctx": "p"
+  "ctx": "p.sub"
  },
  "flow.3": {
   "ctx": "p"
@@ -338,42 +338,6 @@
   "ctx": "b"
  },
  "flow.7": {
-  "ctx": "p"
- },
- "flow.8": {
-  "ctx": "b"
- },
- "flow.9": {
-  "ctx": "p"
- },
- "flow.10": {
-  "ctx": "h3"
- },
- "flow.11": {
-  "ctx": "b"
- },
- "flow.12": {
-  "ctx": "p"
- },
- "flow.13": {
-  "ctx": "span"
- },
- "flow.14": {
-  "ctx": "span"
- },
- "flow.15": {
-  "ctx": "span"
- },
- "flow.16": {
-  "ctx": "b"
- },
- "flow.17": {
-  "ctx": "p"
- },
- "flow.18": {
-  "ctx": "b"
- },
- "flow.19": {
   "ctx": "p"
  },
  "porovnanie.1": {

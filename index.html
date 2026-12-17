@@ -116,7 +116,7 @@ form.ask input::placeholder{color:#5b706b}
 #flow .sub{max-width:520px;margin:22px 0 clamp(40px,6vw,88px);font-size:19px;color:#2c3f3b}
 .line{height:3px;background:rgba(3,11,12,.14);position:relative}
 .line i{position:absolute;inset:0;background:var(--k);transform-origin:0 50%;transform:scaleX(clamp(0,calc((var(--p) - .25)*2.6),1))}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:26px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:26px}
 .steps b{display:block;font:400 clamp(30px,3.2vw,52px)/1 var(--d);text-transform:uppercase;margin-bottom:12px}
 .steps p{color:#2c3f3b;font-size:16px}
 
@@ -340,7 +340,7 @@ header nav,header>.btn{display:none}#mn{display:flex}header.rl #mn{color:var(--k
 .panel{top:auto;left:0!important;right:0!important;width:auto;max-height:78svh;padding:26px 20px 22px;overflow:auto}
 .pl .panel,.pr .panel{transform:translateY(calc((1 - var(--b2))*102%))}
 .panel ul{margin-top:18px}.panel li{padding:10px 0;font-size:15px}.panel li span{display:none}
-.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:minmax(0,1fr)}
 .plans{grid-template-columns:minmax(0,1fr)}.plan{border-right:0;border-bottom:1px solid rgba(238,243,239,.22)}
 #end .media img{object-position:74% 50%}
 .rail{transform:none;width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.demo{width:78vw;scroll-snap-align:center}
@@ -601,22 +601,13 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
 </section>
 
 <section id="flow" data-view data-light>
-  <h2 class="d" data-i18n="flow.1">Dnes neplatíte nič.</h2>
-  <p class="sub" data-i18n="flow.2">Skúška trvá 14 dní a začína zadaním karty. Ak ju nezrušíte, na 15. deň sa automaticky strhne prvá platba za zvolený balík. Presnú sumu a dátum vidíte ešte pred zadaním karty.</p>
+  <h2 class="d" data-i18n="flow.1">14 dní zadarmo.</h2>
+  <p class="sub" data-i18n="flow.2">Vyskúšajte si to a zrušíte kedykoľvek, jedným kliknutím. Po skúške pokračuje zvolený balík, presnú sumu vidíte pred štartom.</p>
   <div class="line"><i></i></div>
   <div class="steps">
-    <div><b data-i18n="appka.4">Dnes</b><p data-i18n="flow.3">Zadáte kartu a začneme stavať váš web. Nič sa nestrhne.</p></div>
-    <div><b data-i18n="flow.4">Za pár minút</b><p data-i18n="flow.5">Súkromný náhľad je hotový. Vidíte ho len vy a pýtate si úpravy.</p></div>
-    <div><b data-i18n="flow.6">Pred koncom</b><p data-i18n="flow.7">Pripomenieme sa e-mailom 3 dni a ešte raz deň pred prvou platbou. V oboch je odkaz na zrušenie.</p></div>
-    <div><b data-i18n="flow.8">15. deň</b><p data-i18n="flow.9">Váš web ide naživo na vašej doméne.</p></div>
-  </div>
-  <div class="cancel">
-    <h3 class="d" data-i18n="flow.10">Zrušíte na dve kliknutia.</h3>
-    <div class="c3">
-      <div><b data-i18n="flow.11">Ako zrušiť</b><p data-i18n="flow.12">Online v appke, bez telefonovania a bez čakania. Potvrdenie vám príde e-mailom.</p><div class="path"><span data-i18n="flow.13">Účet</span><span data-i18n="flow.14">Zrušiť predplatné</span><span data-i18n="flow.15">Potvrdiť</span></div></div>
-      <div><b data-i18n="flow.16">Čo bude s webom</b><p data-i18n="flow.17">Počas skúšky neplatíte nič. Po zrušení plateného balíka web beží do konca zaplateného obdobia. Doména je na vaše meno a obsah patrí vám.</p></div>
-      <div><b data-i18n="flow.18">Peniaze späť</b><p data-i18n="flow.19">Ak si to rozmyslíte do 14 dní od prvej platby, vrátime vám ju.</p></div>
-    </div>
+    <div><b data-i18n="appka.4">Dnes</b><p data-i18n="flow.3">Postavíme vám web. Za pár minút ho máte pred sebou a pýtate si úpravy jednou vetou.</p></div>
+    <div><b data-i18n="flow.4">Kedykoľvek</b><p data-i18n="flow.5">Keď ste spokojní, jedným klikom ho dáte online na vašej doméne.</p></div>
+    <div><b data-i18n="flow.6">Kedykoľvek zrušíte</b><p data-i18n="flow.7">Online v appke, bez telefonovania. Doména je na vaše meno a obsah patrí vám.</p></div>
   </div>
 </section>
 
