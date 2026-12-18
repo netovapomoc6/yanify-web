@@ -162,11 +162,11 @@
       $('#c-area', calc).textContent = a + ' m²';
       $('#c-sum', calc).textContent = fmt(base) + ' – ' + fmt(base * 1.12);
       $('#c-m2', calc).textContent = Math.round(rate[t] * std[s]).toLocaleString('sk-SK') + ' €';
-      $('#c-time', calc).textContent = weeks[t][0] + ' – ' + weeks[t][1] + ' týždňov';
+      $('#c-time', calc).textContent = weeks[t][0] + ' – ' + weeks[t][1] + ' ' + (window.yT ? yT('j1', 'týždňov') : 'týždňov');
       $('#c-proj', calc).textContent = fmt(base * .07);
       rng.style.setProperty('--f', ((a - rng.min) / (rng.max - rng.min) * 100) + '%');
     };
-    calc.addEventListener('input', run); run();
+    calc.addEventListener('input', run); run(); window.yanifyRe = run;
   }
 
   /* formulár (ukážka – nič sa neodosiela) */

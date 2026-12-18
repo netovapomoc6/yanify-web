@@ -239,5 +239,9 @@
  "t238": "nome@example.it",
  "t239": "Ad esempio orario di arrivo o richiesta speciale.",
  "meta.title": "Vila Borievka — alloggio in montagna per 6 ospiti | Sito demo di Yanify",
- "meta.desc": "Template demo di sito web per alloggio: villa di montagna con tre camere da letto, camino e giardino. Azienda di fantasia, sito creato da Yanify."
+ "meta.desc": "Template demo di sito web per alloggio: villa di montagna con tre camere da letto, camino e giardino. Azienda di fantasia, sito creato da Yanify.",
+ "j1": "Inserisca, per favore, data, nome, e-mail e consenso.",
+ "j2": "Chiudi menu",
+ "j3": "Apri menu",
+ "j4": "Ingrandisci foto"
 }

@@ -342,7 +342,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
 main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:auto 800px}.cvoff main>section{content-visibility:visible!important}
 </style>
 </head>
-<body>
+<body><script>window.yT=function(k,f){var d=window.yanifyD;return d&&d[k]!=null?d[k]:f}</script>
 <a class="skip" href="#obsah" data-i18n="t01">Preskočiť na obsah</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -736,7 +736,7 @@ main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:au
 
   /* mobilné menu */
   var burger=$('#burger'),mnav=$('#mnav');
-  function menu(o){d.documentElement.classList.toggle('mo',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Zavrieť menu':'Otvoriť menu');mnav.setAttribute('aria-hidden',!o);d.body.style.overflow=o?'hidden':''}
+  function menu(o){d.documentElement.classList.toggle('mo',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?yT('j2','Zavrieť menu'):yT('j3','Otvoriť menu'));mnav.setAttribute('aria-hidden',!o);d.body.style.overflow=o?'hidden':''}
   burger.addEventListener('click',function(){menu(!d.documentElement.classList.contains('mo'))});
   $$('a',mnav).forEach(function(a){a.addEventListener('click',function(){menu(false)})});
   addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
@@ -770,10 +770,10 @@ main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:au
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var bad=$$('[required]',form).filter(function(i){return !i.checkValidity()})[0];
-    if(bad){msg.textContent='Doplňte, prosím, termín, meno, e-mail a súhlas.';msg.style.color='#a3401c';bad.focus();return}
+    if(bad){msg.textContent=yT('j1','Doplňte, prosím, termín, meno, e-mail a súhlas.');msg.style.color='#a3401c';bad.focus();return}
     form.classList.add('done');$('.thanks',form).scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
   });
-  $('#again').addEventListener('click',function(){form.classList.remove('done');msg.textContent=msg0;msg.style.color=''});
+  $('#again').addEventListener('click',function(){form.classList.remove('done');msg.textContent=yT(msg.getAttribute('data-i18n'),msg0);msg.style.color=''});
 
   /* recenzie */
   var qs=$$('.q'),qi=0,qt=null,cnt=$('#q-count'),prog=$('#q-prog'),box=$('#quotes');
@@ -802,7 +802,7 @@ main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:au
   /* galéria – zväčšenie */
   var lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),gb=$$('#gal button'),gi=0;
   function lshow(n){gi=(n+gb.length)%gb.length;var im=$('img',gb[gi]);li.src=im.getAttribute('src');li.alt=im.alt;lc.textContent=im.alt+' · '+(gi+1)+' / '+gb.length}
-  gb.forEach(function(b,i){b.setAttribute('aria-label','Zväčšiť fotku: '+$('img',b).alt);b.addEventListener('click',function(){lshow(i);if(lb.showModal)lb.showModal();else lb.setAttribute('open','')})});
+  var gl=function(){gb.forEach(function(b){b.setAttribute('aria-label',yT('j4','Zväčšiť fotku')+': '+$('img',b).alt)})};window.yanifyRe=gl;gb.forEach(function(b,i){b.setAttribute('aria-label',yT('j4','Zväčšiť fotku')+': '+$('img',b).alt);b.addEventListener('click',function(){lshow(i);if(lb.showModal)lb.showModal();else lb.setAttribute('open','')})});
   $('#lb-x').addEventListener('click',function(){lb.close()});
   $('#lb-p').addEventListener('click',function(){lshow(gi-1)});$('#lb-n').addEventListener('click',function(){lshow(gi+1)});
   lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
@@ -811,9 +811,9 @@ main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:au
 </script>
 <script>(function(){var K='aiwebplus.lang',D=document,H=D.documentElement,L='cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' '),c='sk';try{var v=localStorage.getItem(K);c=/^[a-z]{2}$/.test(v)?v:(navigator.language||'sk').slice(0,2).toLowerCase()}catch(e){}if(c==='nb'||c==='nn')c='no';if(c==='sk'||L.indexOf(c)<0)return;
 var hs=D.createElement('style');hs.textContent='body{opacity:0}';D.head.appendChild(hs);var show=function(){hs.remove()};setTimeout(show,2500);
-fetch('/lang/ukazky-ubytovanie/'+c+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var run=function(){D.querySelectorAll('[data-i18n]').forEach(function(e){var t=d[e.getAttribute('data-i18n')];if(t!=null)e.innerHTML=t});
+fetch('/lang/ukazky-ubytovanie/'+c+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){window.yanifyD=d;var run=function(){D.querySelectorAll('[data-i18n]').forEach(function(e){var t=d[e.getAttribute('data-i18n')];if(t!=null)e.innerHTML=t});
 D.querySelectorAll('[data-i18n-tn]').forEach(function(e){var ks=e.getAttribute('data-i18n-tn').split(','),i=0,ns=[].filter.call(e.childNodes,function(n){return n.nodeType===3&&/\p{L}{3,}/u.test(n.data)&&!/^[\d\s.,+€%\/:–-]+$/.test(n.data.trim())});ns.forEach(function(n){var t=d[ks[i++]];if(t==null)return;var x=D.createElement('i');x.innerHTML=t;n.data=n.data.match(/^\s*/)[0]+x.textContent+n.data.match(/\s*$/)[0]})});
 D.querySelectorAll('[data-i18n-attr]').forEach(function(e){e.getAttribute('data-i18n-attr').split(',').forEach(function(p){var q=p.split(':'),t=d[q[1]];if(t!=null)e.setAttribute(q[0],t)})});
-if(d['meta.title'])D.title=d['meta.title'];var m=D.querySelector('meta[name=description]');if(m&&d['meta.desc'])m.setAttribute('content',d['meta.desc']);H.lang=c;if(c==='ar')H.dir='rtl';if(window.yanifySay)window.yanifySay();show()};
+if(d['meta.title'])D.title=d['meta.title'];var m=D.querySelector('meta[name=description]');if(m&&d['meta.desc'])m.setAttribute('content',d['meta.desc']);H.lang=c;if(c==='ar')H.dir='rtl';if(window.yanifySay)window.yanifySay();if(window.yanifyRe)window.yanifyRe();show()};
 D.readyState==='loading'?D.addEventListener('DOMContentLoaded',run):run()}).catch(show)})()</script></body>
 </html>

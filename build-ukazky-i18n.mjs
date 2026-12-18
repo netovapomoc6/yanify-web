@@ -86,10 +86,10 @@ sk['meta.desc'] = desc; meta['meta.desc'] = { ctx: 'popis stránky pre vyhľadá
 // 4) načítač (malý, načíta jazyk len keď nie je slovenčina)
 const LOADER = `<script>(function(){var K='aiwebplus.lang',D=document,H=D.documentElement,L='cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' '),c='sk';try{var v=localStorage.getItem(K);c=/^[a-z]{2}$/.test(v)?v:(navigator.language||'sk').slice(0,2).toLowerCase()}catch(e){}if(c==='nb'||c==='nn')c='no';if(c==='sk'||L.indexOf(c)<0)return;
 var hs=D.createElement('style');hs.textContent='body{opacity:0}';D.head.appendChild(hs);var show=function(){hs.remove()};setTimeout(show,2500);
-fetch('/lang/ukazky-${set}/'+c+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var run=function(){D.querySelectorAll('[data-i18n]').forEach(function(e){var t=d[e.getAttribute('data-i18n')];if(t!=null)e.innerHTML=t});
+fetch('/lang/ukazky-${set}/'+c+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){window.yanifyD=d;var run=function(){D.querySelectorAll('[data-i18n]').forEach(function(e){var t=d[e.getAttribute('data-i18n')];if(t!=null)e.innerHTML=t});
 D.querySelectorAll('[data-i18n-tn]').forEach(function(e){var ks=e.getAttribute('data-i18n-tn').split(','),i=0,ns=[].filter.call(e.childNodes,function(n){return n.nodeType===3&&/\\p{L}{3,}/u.test(n.data)&&!/^[\\d\\s.,+€%\\/:–-]+$/.test(n.data.trim())});ns.forEach(function(n){var t=d[ks[i++]];if(t==null)return;var x=D.createElement('i');x.innerHTML=t;n.data=n.data.match(/^\\s*/)[0]+x.textContent+n.data.match(/\\s*$/)[0]})});
 D.querySelectorAll('[data-i18n-attr]').forEach(function(e){e.getAttribute('data-i18n-attr').split(',').forEach(function(p){var q=p.split(':'),t=d[q[1]];if(t!=null)e.setAttribute(q[0],t)})});
-if(d['meta.title'])D.title=d['meta.title'];var m=D.querySelector('meta[name=description]');if(m&&d['meta.desc'])m.setAttribute('content',d['meta.desc']);H.lang=c;if(c==='ar')H.dir='rtl';if(window.yanifySay)window.yanifySay();show()};
+if(d['meta.title'])D.title=d['meta.title'];var m=D.querySelector('meta[name=description]');if(m&&d['meta.desc'])m.setAttribute('content',d['meta.desc']);H.lang=c;if(c==='ar')H.dir='rtl';if(window.yanifySay)window.yanifySay();if(window.yanifyRe)window.yanifyRe();show()};
 D.readyState==='loading'?D.addEventListener('DOMContentLoaded',run):run()}).catch(show)})()</script>`;
 body = body.replace('</body>', LOADER + '</body>');
 
