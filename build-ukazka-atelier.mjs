@@ -59,7 +59,7 @@ function shell({ file, title, desc, body }) {
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Fraunces_400Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonts/InstrumentSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head><body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
 <header class="hdr" id="hdr"><div class="wrap in">
@@ -85,7 +85,7 @@ ${body}
 <div class="bot"><span>© <span id="yr">2026</span> Lipa Atelier</span><span class="demo">Ukážka webu od <a href="https://yanify.com/" style="text-decoration:underline">Yanify</a> — nie je to skutočná firma. Názov, ceny, recenzie a kontakty sú vymyslené.</span></div>
 </div></footer>
 <div class="mbar"><div>Nezáväzná konzultácia<b>${TEL}</b></div>${btn('kontakt.html', 'Mám záujem')}</div>
-<script src="app.js" defer></script>
+<script src="app.js?v=2" defer></script>
 </body></html>
 `;
 }
