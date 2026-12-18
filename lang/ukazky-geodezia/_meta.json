@@ -1,0 +1,129 @@
+{
+ "t01": {
+  "ctx": "odkaz v menu"
+ },
+ "t02": {
+  "ctx": "odkaz v menu"
+ },
+ "t03": {
+  "ctx": "odkaz v menu"
+ },
+ "t04": {
+  "ctx": "tlačidlo"
+ },
+ "t05": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t06": {
+  "ctx": "text sekcie"
+ },
+ "t07": {
+  "ctx": "text sekcie"
+ },
+ "t08": {
+  "ctx": "tlačidlo"
+ },
+ "t09": {
+  "ctx": "tlačidlo"
+ },
+ "t10": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t11": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t12": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t13": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t14": {
+  "ctx": "text sekcie"
+ },
+ "t15": {
+  "ctx": "text sekcie"
+ },
+ "t16": {
+  "ctx": "text sekcie"
+ },
+ "t17": {
+  "ctx": "text sekcie"
+ },
+ "t18": {
+  "ctx": "text sekcie"
+ },
+ "t19": {
+  "ctx": "text sekcie"
+ },
+ "t20": {
+  "ctx": "text sekcie"
+ },
+ "t21": {
+  "ctx": "text sekcie"
+ },
+ "t22": {
+  "ctx": "text sekcie"
+ },
+ "t23": {
+  "ctx": "text sekcie"
+ },
+ "t24": {
+  "ctx": "text sekcie"
+ },
+ "t25": {
+  "ctx": "text sekcie"
+ },
+ "t26": {
+  "ctx": "text sekcie"
+ },
+ "t27": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t28": {
+  "ctx": "text sekcie"
+ },
+ "t29": {
+  "ctx": "text sekcie"
+ },
+ "t30": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t31": {
+  "ctx": "text sekcie"
+ },
+ "t32": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t33": {
+  "ctx": "text sekcie"
+ },
+ "t34": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t35": {
+  "ctx": "text sekcie"
+ },
+ "t36": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t37": {
+  "ctx": "text sekcie"
+ },
+ "t38": {
+  "ctx": "tlačidlo"
+ },
+ "t39": {
+  "ctx": "päta stránky"
+ },
+ "t40": {
+  "ctx": "alt text fotografie"
+ },
+ "meta.title": {
+  "ctx": "titulok stránky v prehliadači",
+  "keep": []
+ },
+ "meta.desc": {
+  "ctx": "popis stránky pre vyhľadávače"
+ }
+}

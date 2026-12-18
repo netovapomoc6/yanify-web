@@ -19,7 +19,7 @@ const LANGS = {
 };
 const SI = process.argv.indexOf('--set');
 const SET = SI > 0 ? process.argv[SI + 1] : '';
-if (SET && SET !== 'sluzby') throw new Error('neznáma sada: ' + SET);
+if (SET && SET !== 'sluzby' && !existsSync(`lang/${SET}/sk.json`)) throw new Error('neznáma sada: ' + SET);
 const DIR = SET ? `lang/${SET}` : 'lang';
 const sk = JSON.parse(readFileSync(`${DIR}/sk.json`, 'utf8'));
 const meta = existsSync(`${DIR}/_meta.json`) ? JSON.parse(readFileSync(`${DIR}/_meta.json`, 'utf8')) : {};
@@ -75,7 +75,9 @@ if (process.argv.includes('--check')) {
 // ---------- preklad ----------
 const SET_RULES = SET === 'sluzby' ? `
 Context of this batch: sub-pages of the site, each describes ONE AI service of Yanify (benefits, how it works, which plan includes it, FAQ, a sample output card) plus the shared header menu, buttons and footer. Texts with the same Slovak wording must get the same translation. Names of third-party products and companies (Google, Google Analytics, Search Console, Google Business Profile, Facebook, Instagram, etc.) stay in Latin letters as in the source. A "keep" hint in "n" names a word that must appear unchanged. Plan cell values like "4 mesačne" or "v balíku" are very short labels (e.g. "4 per month", "included"): keep them short.` : '';
-const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.${SET_RULES}
+const UK_RULES = SET.startsWith('ukazky-') ? `
+Context of this batch: ONE sample website of an invented small business (name, logo and contacts are fictional), shown as a demo of what Yanify builds. Translate it as a natural, polished website of a local business for the target market. Keep the invented firm name unchanged. Keep section labels short.` : '';
+const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.${SET_RULES}${UK_RULES}
 The site: Yanify, a service that builds a small business a website in minutes, after which AI prepares marketing posts, articles, e-mails, payment requests and reminders, a website chat and price quotes; the owner only approves. Customers are small firms and sole traders.
 Input is a JSON array of objects {"k": key, "t": Slovak text, "c": context hint, "n": optional special note}. Output ONLY one JSON object mapping every k to its translation (no markdown, no comments).
 Rules:
