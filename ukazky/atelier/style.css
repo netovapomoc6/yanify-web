@@ -600,7 +600,7 @@ dialog.lb .x{top:20px;right:20px}dialog.lb .p{left:20px;top:50%;margin-top:-26px
 .feat .big .ph{aspect-ratio:3/2}
 .feat .side .ph{aspect-ratio:16/10}
 @media(min-width:620px) and (max-width:999px){.feat .side{grid-template-columns:1fr 1fr}}
-@media(min-width:1000px){.feat{grid-template-columns:1.6fr 1fr;align-items:start}.feat .side{padding-top:clamp(48px,7vw,120px)}}
+@media(min-width:1000px){.feat{grid-template-columns:1.6fr 1fr;align-items:stretch}.feat .big{display:grid}.feat .big .case{grid-template-rows:1fr auto auto;align-content:stretch;height:100%}.feat .big .ph{aspect-ratio:auto;min-height:0;height:100%}}
 /* drobnosti nového vzhľadu */
 .case .yr,.gal .yr{color:var(--cop)}.dark .case .yr{color:var(--lime)}
 .team .ph{aspect-ratio:1}
