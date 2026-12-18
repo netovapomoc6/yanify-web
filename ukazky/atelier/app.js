@@ -11,7 +11,7 @@
     hdr.classList.toggle('sc', y > 40);
     if (mbar) mbar.classList.toggle('on', y > 520);
   }
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  addEventListener('scroll', onScroll, { passive: true }); requestAnimationFrame(onScroll);
   var burger = $('.burger');
   if (burger) {
     burger.addEventListener('click', function () {
@@ -39,7 +39,7 @@
       var n = Math.round(p * words.length);
       words.forEach(function (w, i) { w.classList.toggle('on', calm || i < n) });
     };
-    addEventListener('scroll', paint, { passive: true }); paint();
+    addEventListener('scroll', paint, { passive: true }); requestAnimationFrame(paint);
   }
 
   /* čísla */
