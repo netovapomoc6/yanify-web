@@ -239,5 +239,9 @@
  "t238": "ornek@example.com",
  "t239": "Örneğin varış saati veya özel istek.",
  "meta.title": "Vila Borievka — 6 misafir için dağ konaklaması | Yanify'den web örneği",
- "meta.desc": "Konaklama için örnek web şablonu: üç yatak odalı, şömineli ve bahçeli bir dağ villası. Kurgusal bir işletme, web sitesini Yanify oluşturdu."
+ "meta.desc": "Konaklama için örnek web şablonu: üç yatak odalı, şömineli ve bahçeli bir dağ villası. Kurgusal bir işletme, web sitesini Yanify oluşturdu.",
+ "j1": "Lütfen tarih, ad, e-posta ve onayı doldurun.",
+ "j2": "Menüyü kapat",
+ "j3": "Menüyü aç",
+ "j4": "Fotoğrafı büyüt"
 }

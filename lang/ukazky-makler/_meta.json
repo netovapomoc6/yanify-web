@@ -554,5 +554,11 @@
   "keep": [
    "Alvern"
   ]
+ },
+ "j1": {
+  "ctx": "chybová hláška vo formulári"
+ },
+ "j2": {
+  "ctx": "hláška po odoslaní formulára (ukážka)"
  }
 }

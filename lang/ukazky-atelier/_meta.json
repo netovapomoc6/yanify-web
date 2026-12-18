@@ -622,5 +622,17 @@
   "keep": [
    "Lipa"
   ]
+ },
+ "jl1": {
+  "ctx": "štítok stĺpca v mobilnej tabuľke porovnania (kto stavia): sám/svojpomocne"
+ },
+ "jl2": {
+  "ctx": "štítok stĺpca v mobilnej tabuľke porovnania"
+ },
+ "jl3": {
+  "ctx": "štítok stĺpca v mobilnej tabuľke porovnania, názov firmy ostáva Lipa Atelier",
+  "keep": [
+   "Lipa"
+  ]
  }
 }

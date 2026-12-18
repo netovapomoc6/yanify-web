@@ -487,5 +487,8 @@
  },
  "meta.desc": {
   "ctx": "popis stránky pre vyhľadávače"
+ },
+ "j1": {
+  "ctx": "jednotka času za číslami „34 – 48“ v kalkulačke (týždne); číslice pridá kód"
  }
 }

@@ -739,5 +739,17 @@
  },
  "meta.desc": {
   "ctx": "popis stránky pre vyhľadávače"
+ },
+ "j1": {
+  "ctx": "chybová hláška vo formulári"
+ },
+ "j2": {
+  "ctx": "aria-label tlačidla mobilného menu"
+ },
+ "j3": {
+  "ctx": "aria-label tlačidla mobilného menu"
+ },
+ "j4": {
+  "ctx": "začiatok aria-label tlačidla fotky; za ním kód pridá dvojbodku a popis fotky"
  }
 }
