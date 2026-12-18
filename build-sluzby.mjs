@@ -376,7 +376,7 @@ ${langRuntime}
 <section class="end">
   <img src="/sluzby/img/end-1400.webp" srcset="/sluzby/img/end-760.webp 760w, /sluzby/img/end-1400.webp 1400w" sizes="100vw" width="1400" height="784" alt="AI robot Yanify sedí na streche a pozerá na východ slnka"${da('alt', 'c.endalt', 'AI robot Yanify sedí na streche a pozerá na východ slnka', 'alt záverečného obrázka')} loading="lazy">
   <h2 class="d"${di('c.end.h', '14 dní zadarmo', 'záverečný nadpis')}>14 dní zadarmo</h2>
-  <p${di('c.end.p', 'Zrušíte online kedykoľvek.', 'záverečná veta')}>Zrušíte online kedykoľvek.</p>
+  <p${di('c.end.p', 'Skúška zahŕňa web, služby balíka sa spustia po prvej platbe. Zrušíte online kedykoľvek.', 'záverečná veta')}>Skúška zahŕňa web, služby balíka sa spustia po prvej platbe. Zrušíte online kedykoľvek.</p>
   <a class="btn" href="${START}"${di('c.try', 'Vyskúšať', 'krátke tlačidlo (hlavička a koniec stránky)')}>Vyskúšať</a>
 </section>
 </main>
