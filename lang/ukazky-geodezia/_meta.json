@@ -121,9 +121,14 @@
  },
  "meta.title": {
   "ctx": "titulok stránky v prehliadači",
-  "keep": []
+  "keep": [
+   "Meridian"
+  ]
  },
  "meta.desc": {
-  "ctx": "popis stránky pre vyhľadávače"
+  "ctx": "popis stránky pre vyhľadávače",
+  "keep": [
+   "Meridian"
+  ]
  }
 }

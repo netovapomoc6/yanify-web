@@ -1,0 +1,558 @@
+{
+ "t01": {
+  "ctx": "odkaz v menu"
+ },
+ "t02": {
+  "ctx": "text sekcie"
+ },
+ "t03": {
+  "ctx": "text sekcie"
+ },
+ "t04": {
+  "ctx": "odkaz v menu"
+ },
+ "t05": {
+  "ctx": "odkaz v menu"
+ },
+ "t06": {
+  "ctx": "odkaz v menu"
+ },
+ "t07": {
+  "ctx": "odkaz v menu"
+ },
+ "t08": {
+  "ctx": "odkaz v menu"
+ },
+ "t09": {
+  "ctx": "text sekcie"
+ },
+ "t10": {
+  "ctx": "text sekcie"
+ },
+ "t11": {
+  "ctx": "text sekcie"
+ },
+ "t12": {
+  "ctx": "tlačidlo"
+ },
+ "t13": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t14": {
+  "ctx": "text sekcie"
+ },
+ "t15": {
+  "ctx": "text sekcie"
+ },
+ "t16": {
+  "ctx": "text sekcie"
+ },
+ "t17": {
+  "ctx": "text sekcie"
+ },
+ "t18": {
+  "ctx": "text sekcie"
+ },
+ "t19": {
+  "ctx": "text sekcie"
+ },
+ "t20": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t21": {
+  "ctx": "text sekcie"
+ },
+ "t22": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t23": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t24": {
+  "ctx": "text sekcie"
+ },
+ "t25": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t26": {
+  "ctx": "text sekcie"
+ },
+ "t27": {
+  "ctx": "text sekcie"
+ },
+ "t28": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t29": {
+  "ctx": "text sekcie"
+ },
+ "t30": {
+  "ctx": "text sekcie"
+ },
+ "t31": {
+  "ctx": "text sekcie"
+ },
+ "t32": {
+  "ctx": "text sekcie"
+ },
+ "t33": {
+  "ctx": "text sekcie"
+ },
+ "t34": {
+  "ctx": "text sekcie"
+ },
+ "t35": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t36": {
+  "ctx": "text sekcie"
+ },
+ "t37": {
+  "ctx": "text sekcie"
+ },
+ "t38": {
+  "ctx": "text sekcie"
+ },
+ "t39": {
+  "ctx": "text sekcie"
+ },
+ "t40": {
+  "ctx": "text sekcie"
+ },
+ "t41": {
+  "ctx": "text sekcie"
+ },
+ "t42": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t43": {
+  "ctx": "text sekcie"
+ },
+ "t44": {
+  "ctx": "text sekcie"
+ },
+ "t45": {
+  "ctx": "text sekcie"
+ },
+ "t46": {
+  "ctx": "text sekcie"
+ },
+ "t47": {
+  "ctx": "text sekcie"
+ },
+ "t48": {
+  "ctx": "text sekcie"
+ },
+ "t49": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t50": {
+  "ctx": "text sekcie"
+ },
+ "t51": {
+  "ctx": "text sekcie"
+ },
+ "t52": {
+  "ctx": "text sekcie"
+ },
+ "t53": {
+  "ctx": "text sekcie"
+ },
+ "t54": {
+  "ctx": "text sekcie"
+ },
+ "t55": {
+  "ctx": "text sekcie"
+ },
+ "t56": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t57": {
+  "ctx": "text sekcie"
+ },
+ "t58": {
+  "ctx": "text sekcie"
+ },
+ "t59": {
+  "ctx": "text sekcie"
+ },
+ "t60": {
+  "ctx": "text sekcie"
+ },
+ "t61": {
+  "ctx": "text sekcie"
+ },
+ "t62": {
+  "ctx": "text sekcie"
+ },
+ "t63": {
+  "ctx": "text sekcie"
+ },
+ "t64": {
+  "ctx": "tlačidlo"
+ },
+ "t65": {
+  "ctx": "päta stránky"
+ },
+ "t66": {
+  "ctx": "text sekcie"
+ },
+ "t67": {
+  "ctx": "text sekcie",
+  "keep": [
+   "Alvern"
+  ]
+ },
+ "t68": {
+  "ctx": "text sekcie"
+ },
+ "t69": {
+  "ctx": "text sekcie"
+ },
+ "t70": {
+  "ctx": "text sekcie"
+ },
+ "t71": {
+  "ctx": "text sekcie"
+ },
+ "t72": {
+  "ctx": "text sekcie"
+ },
+ "t73": {
+  "ctx": "text sekcie"
+ },
+ "t74": {
+  "ctx": "text sekcie"
+ },
+ "t75": {
+  "ctx": "text sekcie"
+ },
+ "t76": {
+  "ctx": "text sekcie"
+ },
+ "t77": {
+  "ctx": "text sekcie"
+ },
+ "t78": {
+  "ctx": "text sekcie"
+ },
+ "t79": {
+  "ctx": "text sekcie"
+ },
+ "t80": {
+  "ctx": "text sekcie"
+ },
+ "t81": {
+  "ctx": "text sekcie"
+ },
+ "t82": {
+  "ctx": "text sekcie"
+ },
+ "t83": {
+  "ctx": "text sekcie"
+ },
+ "t84": {
+  "ctx": "text sekcie"
+ },
+ "t85": {
+  "ctx": "text sekcie"
+ },
+ "t86": {
+  "ctx": "text sekcie"
+ },
+ "t87": {
+  "ctx": "text sekcie"
+ },
+ "t88": {
+  "ctx": "text sekcie"
+ },
+ "t89": {
+  "ctx": "text sekcie"
+ },
+ "t90": {
+  "ctx": "text sekcie"
+ },
+ "t91": {
+  "ctx": "text sekcie"
+ },
+ "t92": {
+  "ctx": "text sekcie"
+ },
+ "t93": {
+  "ctx": "text sekcie"
+ },
+ "t94": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t95": {
+  "ctx": "text sekcie"
+ },
+ "t96": {
+  "ctx": "text sekcie"
+ },
+ "t97": {
+  "ctx": "text sekcie"
+ },
+ "t98": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t99": {
+  "ctx": "text sekcie"
+ },
+ "t100": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t101": {
+  "ctx": "text sekcie"
+ },
+ "t102": {
+  "ctx": "text sekcie"
+ },
+ "t103": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t104": {
+  "ctx": "text sekcie"
+ },
+ "t105": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t106": {
+  "ctx": "text sekcie"
+ },
+ "t107": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t108": {
+  "ctx": "text sekcie"
+ },
+ "t109": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t110": {
+  "ctx": "text sekcie"
+ },
+ "t111": {
+  "ctx": "text sekcie"
+ },
+ "t112": {
+  "ctx": "text sekcie"
+ },
+ "t113": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t114": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t115": {
+  "ctx": "odkaz v menu"
+ },
+ "t116": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t117": {
+  "ctx": "text sekcie"
+ },
+ "t118": {
+  "ctx": "text sekcie"
+ },
+ "t119": {
+  "ctx": "text sekcie"
+ },
+ "t120": {
+  "ctx": "text sekcie"
+ },
+ "t121": {
+  "ctx": "text sekcie"
+ },
+ "t122": {
+  "ctx": "text sekcie"
+ },
+ "t123": {
+  "ctx": "text sekcie"
+ },
+ "t124": {
+  "ctx": "text sekcie"
+ },
+ "t125": {
+  "ctx": "text sekcie"
+ },
+ "t126": {
+  "ctx": "text sekcie"
+ },
+ "t127": {
+  "ctx": "text sekcie",
+  "note": "Label of the message text field in a contact form (the message the visitor writes), NOT management/administration. Translate as \"Message\"."
+ },
+ "t128": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t129": {
+  "ctx": "text sekcie"
+ },
+ "t130": {
+  "ctx": "text sekcie"
+ },
+ "t131": {
+  "ctx": "text sekcie"
+ },
+ "t132": {
+  "ctx": "text sekcie"
+ },
+ "t133": {
+  "ctx": "odkaz v menu"
+ },
+ "t134": {
+  "ctx": "odkaz v menu"
+ },
+ "t135": {
+  "ctx": "odkaz v menu"
+ },
+ "t136": {
+  "ctx": "odkaz v menu"
+ },
+ "t137": {
+  "ctx": "text sekcie"
+ },
+ "t138": {
+  "ctx": "odkaz v menu"
+ },
+ "t139": {
+  "ctx": "text sekcie"
+ },
+ "t140": {
+  "ctx": "text sekcie"
+ },
+ "t141": {
+  "ctx": "text sekcie"
+ },
+ "t142": {
+  "ctx": "text sekcie"
+ },
+ "t143": {
+  "ctx": "text sekcie"
+ },
+ "t144": {
+  "ctx": "päta stránky",
+  "keep": [
+   "Alvern"
+  ]
+ },
+ "t145": {
+  "ctx": "popisok alebo štítok",
+  "keep": [
+   "Alvern"
+  ]
+ },
+ "t146": {
+  "ctx": "odkaz v menu"
+ },
+ "t147": {
+  "ctx": "alt text fotografie"
+ },
+ "t148": {
+  "ctx": "alt text fotografie"
+ },
+ "t149": {
+  "ctx": "alt text fotografie"
+ },
+ "t150": {
+  "ctx": "alt text fotografie"
+ },
+ "t151": {
+  "ctx": "alt text fotografie"
+ },
+ "t152": {
+  "ctx": "alt text fotografie"
+ },
+ "t153": {
+  "ctx": "alt text fotografie"
+ },
+ "t154": {
+  "ctx": "alt text fotografie"
+ },
+ "t155": {
+  "ctx": "alt text fotografie"
+ },
+ "t156": {
+  "ctx": "alt text fotografie"
+ },
+ "t157": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t158": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t159": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t160": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t161": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t162": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t163": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t164": {
+  "ctx": "aria-label",
+  "keep": [
+   "Alvern"
+  ]
+ },
+ "t165": {
+  "ctx": "aria-label"
+ },
+ "t166": {
+  "ctx": "aria-label"
+ },
+ "t167": {
+  "ctx": "aria-label"
+ },
+ "t168": {
+  "ctx": "aria-label"
+ },
+ "t169": {
+  "ctx": "aria-label"
+ },
+ "t170": {
+  "ctx": "aria-label"
+ },
+ "t171": {
+  "ctx": "aria-label"
+ },
+ "t172": {
+  "ctx": "aria-label"
+ },
+ "t173": {
+  "ctx": "aria-label"
+ },
+ "t174": {
+  "ctx": "aria-label",
+  "keep": [
+   "Alvern"
+  ]
+ },
+ "t175": {
+  "ctx": "aria-label"
+ },
+ "t176": {
+  "ctx": "placeholder"
+ },
+ "meta.title": {
+  "ctx": "titulok stránky v prehliadači",
+  "keep": [
+   "Alvern"
+  ]
+ },
+ "meta.desc": {
+  "ctx": "popis stránky pre vyhľadávače",
+  "keep": [
+   "Alvern"
+  ]
+ }
+}

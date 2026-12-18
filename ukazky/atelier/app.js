@@ -30,9 +30,9 @@
   /* veľký výrok – slová sa rozsvecujú pri posune */
   var say = $('.say p');
   if (say) {
-    var html = say.innerHTML.replace(/(<em>.*?<\/em>|[^\s<]+)/g, '<span>$1</span>');
-    say.innerHTML = html;
-    var words = $$('span', say);
+    var words = [];
+    var wrap = function () { say.innerHTML = say.innerHTML.replace(/(<em>.*?<\/em>|[^\s<]+)/g, '<span>$1</span>'); words = $$('span', say); };
+    wrap();
     var paint = function () {
       var r = say.getBoundingClientRect(), vh = innerHeight;
       var p = Math.min(1, Math.max(0, (vh * .86 - r.top) / (r.height + vh * .34)));
@@ -40,6 +40,7 @@
       words.forEach(function (w, i) { w.classList.toggle('on', calm || i < n) });
     };
     addEventListener('scroll', paint, { passive: true }); requestAnimationFrame(paint);
+    window.yanifySay = function () { wrap(); paint(); };
   }
 
   /* čísla */

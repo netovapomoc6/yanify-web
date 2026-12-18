@@ -45,7 +45,7 @@ function problem(key, src, tr) {
     // navyše pridané číslice sú len varovanie (napr. „dve“ -> 2), pozri warn()
   }
   if (count(/€/g, src) !== count(/€/g, tr)) return 'počet znakov € sa líši';
-  if (count(BR, tr) < count(BR, src)) return 'chýba názov značky alebo balíka';
+  if (!SET.startsWith('ukazky-') && count(BR, tr) < count(BR, src)) return 'chýba názov značky alebo balíka';
   if (/^(hero\.|mq$)/.test(key) === false && tr.length > Math.max(40, src.length * 2.6)) return 'príliš dlhý preklad';
   return null;
 }
