@@ -90,10 +90,7 @@
   "ctx": "text sekcie"
  },
  "t31": {
-  "ctx": "text sekcie",
-  "keep": [
-   "Borievka"
-  ]
+  "ctx": "text sekcie"
  },
  "t32": {
   "ctx": "text sekcie"
@@ -459,10 +456,7 @@
   "ctx": "tlačidlo"
  },
  "t153": {
-  "ctx": "alt text fotografie",
-  "keep": [
-   "Borievka"
-  ]
+  "ctx": "alt text fotografie"
  },
  "t154": {
   "ctx": "alt text fotografie"
@@ -528,10 +522,7 @@
   "ctx": "alt text fotografie"
  },
  "t175": {
-  "ctx": "text vedľa ikony alebo poľa",
-  "keep": [
-   "Borievka"
-  ]
+  "ctx": "text vedľa ikony alebo poľa"
  },
  "t176": {
   "ctx": "text vedľa ikony alebo poľa"
@@ -666,16 +657,10 @@
   "ctx": "text vedľa ikony alebo poľa"
  },
  "t220": {
-  "ctx": "text vedľa ikony alebo poľa",
-  "keep": [
-   "Borievka"
-  ]
+  "ctx": "text vedľa ikony alebo poľa"
  },
  "t221": {
-  "ctx": "aria-label",
-  "keep": [
-   "Borievka"
-  ]
+  "ctx": "aria-label"
  },
  "t222": {
   "ctx": "aria-label"
@@ -733,9 +718,6 @@
  },
  "meta.title": {
   "ctx": "titulok stránky v prehliadači",
-  "keep": [
-   "Borievka"
-  ],
   "note": "Browser tab title: TRANSLATE the descriptive words (page name, business type) into the target language; only the invented firm name stays unchanged. The result must differ from the Slovak source."
  },
  "meta.desc": {

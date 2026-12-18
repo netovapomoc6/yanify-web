@@ -25,6 +25,7 @@ const sk = JSON.parse(readFileSync(`${DIR}/sk.json`, 'utf8'));
 const meta = existsSync(`${DIR}/_meta.json`) ? JSON.parse(readFileSync(`${DIR}/_meta.json`, 'utf8')) : {};
 const statusFile = `${DIR}/_status.json`;
 const status = existsSync(statusFile) ? JSON.parse(readFileSync(statusFile, 'utf8')) : {};
+const CURR = { cs: 'Czech koruna (Kč, e.g. "od 6 900 Kč")', en: 'British pound (£)', pl: 'Polish złoty (zł)', hu: 'Hungarian forint (Ft)', uk: 'Ukrainian hryvnia (грн)', ro: 'Romanian leu (lei)', sv: 'Swedish krona (kr)', da: 'Danish krone (kr.)', no: 'Norwegian krone (kr)', tr: 'Turkish lira (₺)', ar: 'US dollar ($), the usual price currency in Lebanon', ja: 'Japanese yen (円 / ¥)', zh: 'Chinese yuan (¥ / 元)' };
 const hash = (t) => createHash('sha1').update(t).digest('hex').slice(0, 10);
 
 // ---------- kontrola jedného prekladu ----------
@@ -33,18 +34,18 @@ const tagSeq = (s) => [...s.matchAll(/<\/?([a-z0-9]+)((?:\s+[a-z-]+(?:="[^"]*")?
 const digits = (s) => (s.replace(/&[a-z#0-9]+;/gi, ' ').replace(/<[^>]*>/g, ' ').match(/\d+/g) || []).sort().join(',');
 const BR = /(?<![A-Za-z])(Yanify|AI Web\+|AI Marketing\+|AI Business\+|Appka|Start|Pro|Max)(?![A-Za-z])/g;
 const count = (re, s) => (s.match(re) || []).length;
-function problem(key, src, tr) {
+function problem(key, src, tr, CODE) {
   for (const w of meta[key]?.keep || []) if (typeof tr === 'string' && !tr.includes(w)) return 'chýba nepreložený názov „' + w + '“';
   if (typeof tr !== 'string' || !tr.trim()) return 'prázdny preklad';
   if (tagSeq(src) !== tagSeq(tr)) return 'iné HTML značky';
   const ds = digits(src), dt = digits(tr);
-  if (ds !== dt) {
+  if (ds !== dt && !(SET.startsWith('ukazky-') && CURR[CODE] && src.includes('€'))) {
     const need = ds ? ds.split(',') : [], have = dt ? dt.split(',') : [];
     const rest = [...have];
     for (const d of need) { const i = rest.indexOf(d); if (i < 0) return 'čísla sa nezhodujú (' + ds + ' vs ' + dt + ')'; rest.splice(i, 1); }
     // navyše pridané číslice sú len varovanie (napr. „dve“ -> 2), pozri warn()
   }
-  if (count(/€/g, src) !== count(/€/g, tr)) return 'počet znakov € sa líši';
+  if (!(SET.startsWith('ukazky-') && CURR[CODE]) && count(/€/g, src) !== count(/€/g, tr)) return 'počet znakov € sa líši';
   if (!SET.startsWith('ukazky-') && count(BR, tr) < count(BR, src)) return 'chýba názov značky alebo balíka';
   if (/^(hero\.|mq$)/.test(key) === false && tr.length > Math.max(40, src.length * 2.6)) return 'príliš dlhý preklad';
   return null;
@@ -107,8 +108,15 @@ async function doLang(code) {
   const f = `${DIR}/${code}.json`;
   const have = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {};
   const st = (status[code] ||= {});
+  // domestikácia ukážok: slovník miestnych mien, miest a adries (lang/ukazky-glossary/<kód>.json)
+  const gf = `lang/ukazky-glossary/${code}.json`;
+  const gl = SET.startsWith('ukazky-') && existsSync(gf) ? JSON.parse(readFileSync(gf, 'utf8')) : null;
+  const GH = gl ? hash('v3' + JSON.stringify(gl) + (CURR[code] || '')) : '';
+  const GL = gl ? `
+8. TRANSCREATION, NOT TRANSLATION (overrides rules 2, 3 and 5 where they conflict): the visitor comes from the country of the target language and must feel the sample is a native local business. Do not translate Slovak content literally: write each text as a native copywriter of that country would, keeping the same structure, meaning, HTML tags and the length of the source. Everything Slovak-specific is only a placeholder and must be replaced by something local: personal names, places, streets, regions, mountains, local habits, institutions, regulations, professional titles, review platforms, units of local practice. Use the local equivalents below EXACTLY and consistently (decline naturally where the language needs it, in Slavic languages, Finnish, Greek, Turkish etc.); any other Slovak-looking name or place that is not listed must also be replaced by a real local one. Never leave a Slovak or Czech name in the output. Business names Lipa Atelier, Alvern Reality and Meridian and the surname Lipa stay unchanged. Use "example.com" in every e-mail address. Keep placeholders 000 000 000 and 000 00 unchanged; opening hours, years, counts of rooms/people and square metres stay as in the source. ${CURR[code] ? 'PRICES: show every price in the local currency, ' + CURR[code] + ', with realistic rounded local values at the same price level (convert the euro amount at a normal exchange rate and round to a natural local figure); do not leave € anywhere.' : 'Prices stay in euro as in the source.'}
+Slovak -> local: ${JSON.stringify(gl)}` : '';
   const out = {};
-  for (const k of Object.keys(sk)) if (have[k] !== undefined && st[k] === hash(sk[k])) out[k] = have[k];
+  for (const k of Object.keys(sk)) if (have[k] !== undefined && st[k] === hash(sk[k] + GH)) out[k] = have[k];
   let todo = Object.keys(sk).filter((k) => out[k] === undefined);
   // rovnaký slovenský text (aj s rovnakou poznámkou) sa prekladá raz a použije sa na všetkých miestach
   const same = (k) => sk[k] + '\u0000' + (meta[k]?.note || '') + (meta[k]?.keep || []).join(',');
@@ -123,17 +131,17 @@ async function doLang(code) {
     const failed = [];
     for (const ch of chunks) {
       let res;
-      try { res = await ask(lang, ch.map(pack), round > 1 ? '\nThe previous answer for these keys broke the rules (tags, numbers, brand names or length); follow rules 1-3 strictly.' : ''); }
+      try { res = await ask(lang, ch.map(pack), GL + (round > 1 ? '\nThe previous answer for these keys broke the rules (tags, numbers, brand names or length); follow rules 1-3 strictly.' : '')); }
       catch (e) { console.log(`${code}: chyba volania (${e.message.slice(0, 80)}), kolo ${round}`); failed.push(...ch); continue; }
       for (const k of ch) {
-        const tr = res[k], pr = problem(k, sk[k], tr);
+        const tr = res[k], pr = problem(k, sk[k], tr, code);
         if (pr) { failed.push(k); if (round === 4) console.log(`${code}: ${k}: ${pr}`); }
-        else { out[k] = tr.trim(); st[k] = hash(sk[k]); if (warn(sk[k], tr)) warns++; }
+        else { out[k] = tr.trim(); st[k] = hash(sk[k] + GH); if (warn(sk[k], tr)) warns++; }
       }
     }
     todo = failed;
   }
-  for (const [k, l] of follow) if (out[l] !== undefined) { out[k] = out[l]; st[k] = hash(sk[k]); }
+  for (const [k, l] of follow) if (out[l] !== undefined) { out[k] = out[l]; st[k] = hash(sk[k] + GH); }
   const ordered = {};
   for (const k of Object.keys(sk)) if (out[k] !== undefined) ordered[k] = out[k];
   writeFileSync(f, JSON.stringify(ordered, null, 1) + '\n');
