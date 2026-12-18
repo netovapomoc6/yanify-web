@@ -16,7 +16,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-m.webp 900w, img/hero.webp 1920w" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="../../fonts/InstrumentSans_500Medium.woff2" crossorigin>
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(r,d){r.classList.add('js');if(location.hash)r.classList.add('cvoff');d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a)r.classList.add('cvoff')},true)})(document.documentElement,document)</script>
 <style>
 @font-face{font-family:IS;src:url(../../fonts/InstrumentSans_400Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:IS;src:url(../../fonts/InstrumentSans_500Medium.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -319,7 +319,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
 @media(max-width:819px){.ftr{padding-bottom:104px}}
 
 /* mobilná lišta */
-.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:80;display:none;align-items:center;justify-content:space-between;gap:12px;background:rgba(22,33,28,.94);color:#fff;border-radius:20px;padding:10px 10px 10px 18px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .5s var(--ease)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:80;display:none;align-items:center;justify-content:space-between;gap:12px;background:rgba(22,33,28,.94);color:#fff;border-radius:20px;padding:10px 10px 10px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .5s var(--ease)}
 .mbar.on{transform:none}
 .mbar div{line-height:1.2;font-size:13px;color:rgba(255,255,255,.7)}.mbar b{display:block;color:#fff;font-size:17px;font-weight:600}
 @media(max-width:819px){.mbar{display:flex}}
@@ -339,6 +339,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
   .js .ph[data-r] img{transform:none;opacity:1}
   .js .bars:not(.in) i::after{transform:scaleX(var(--v))}
 }
+main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:auto 800px}.cvoff main>section{content-visibility:visible!important}
 </style>
 </head>
 <body>

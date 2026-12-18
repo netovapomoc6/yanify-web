@@ -619,20 +619,22 @@ footer{background:var(--coal);color:var(--cream);padding:clamp(60px,7vw,110px) v
 
   // scroll: priebeh sekcií
   var views=[].slice.call(document.querySelectorAll('[data-view]')).map(function(el){return{el:el,p:.5}});
-  var hp=0,say=views[0];
+  var hp=0,say=views[0],running=false,idle=0;
+  function kick(){idle=0;if(!running){running=true;requestAnimationFrame(frame)}}
   function frame(){
+    var moving=false;
     var vh=innerHeight,doc=document.documentElement;
     bar.style.transform='scaleX('+clamp(scrollY/(doc.scrollHeight-vh),0,1)+')';
     if(wide()&&!reduce){
       var r=hero.getBoundingClientRect(),t=clamp(-r.top/(r.height-vh),0,1)/.72;t=clamp(t,0,1);
-      hp+=(t-hp)*.12;if(Math.abs(t-hp)<.0005)hp=t;
+      hp+=(t-hp)*.12;if(Math.abs(t-hp)<.0005)hp=t;else moving=true;
       hero.style.setProperty('--p',hp.toFixed(4));
     }else hero.style.removeProperty('--p');
     for(var i=0;i<views.length;i++){
       var o=views[i],q=o.el.getBoundingClientRect();
       if(q.bottom<-200||q.top>vh+200)continue;
       var tt=clamp((vh-q.top)/(vh+q.height),0,1);
-      o.p+=(tt-o.p)*(reduce?1:.14);
+      o.p+=(tt-o.p)*(reduce?1:.14);if(Math.abs(tt-o.p)<.0005)o.p=tt;else moving=true;
       o.el.style.setProperty('--p',o.p.toFixed(4));
     }
     if(spans.length){
@@ -641,9 +643,11 @@ footer{background:var(--coal);color:var(--cream);padding:clamp(60px,7vw,110px) v
     }
     var dk=document.elementsFromPoint(innerWidth/2,34).some(function(e){return e!==hd&&!hd.contains(e)&&e.closest('[data-dark]')});
     hd.classList.toggle('dk',dk);hd.classList.toggle('sc',scrollY>30&&!(wide()&&!reduce&&scrollY<hero.offsetHeight-vh));
-    requestAnimationFrame(frame);
+    if(moving)idle=0;else idle++;
+    if(idle<8)requestAnimationFrame(frame);else running=false;
   }
-  requestAnimationFrame(frame);
+  addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);
+  kick();
 
   // posun ponuky
   var rail=document.getElementById('rail'),btn=[].slice.call(document.querySelectorAll('.rnav button'));
