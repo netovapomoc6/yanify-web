@@ -44,7 +44,7 @@ const link = (href, label) => `<a class="link" href="${href}">${label}${sv('arro
 const hasSmall = (src, n) => existsSync(new URL(`img/${src}-${n}.webp`, OUT));
 const img = (src, alt, w = 1168, h = 880, extra = 'loading="lazy"') => {
   const n = src === 'hero' ? 640 : 800;
-  const set = w > 720 && hasSmall(src, n) ? ` srcset="img/${src}-${n}.webp ${n}w, img/${src}.webp ${w}w" sizes="${src === 'hero' ? '(min-width:1000px) 500px, min(78vw,380px)' : '(min-width:1000px) 52vw, 100vw'}"` : '';
+  const set = w > 720 && hasSmall(src, n) ? ` srcset="${src === 'hero' ? 'img/hero-480.webp 480w, ' : ''}img/${src}-${n}.webp ${n}w, img/${src}.webp ${w}w" sizes="${src === 'hero' ? '(min-width:1000px) 500px, min(78vw,380px)' : '(min-width:1000px) 52vw, 100vw'}"` : '';
   return `<img src="img/${src}.webp"${set} width="${w}" height="${h}" alt="${alt}" ${extra}>`;
 };
 const ph = (src, alt, extra = '') => `<figure class="ph" data-r ${extra}>${img(src, alt)}</figure>`;
@@ -97,6 +97,7 @@ ${seoHead({ file, title, desc, body })}
 <link rel="preload" href="fonts/Fraunces_300Light_Italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonts/InstrumentSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
+<script>(function(r,d){r.classList.add('js');if(location.hash)r.classList.add('cvoff');d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a)r.classList.add('cvoff')},true)})(document.documentElement,document)</script>
 </head><body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
 <header class="hdr" id="hdr"><div class="wrap in">
