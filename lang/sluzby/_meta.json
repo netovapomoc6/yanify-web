@@ -179,6 +179,9 @@
  "google-profile.name": {
   "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
  },
+ "push.name": {
+  "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
+ },
  "invoicing.name": {
   "ctx": "názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)"
  },
@@ -891,6 +894,102 @@
   "ctx": "často kladená otázka"
  },
  "google-profile.a6": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "push.title": {
+  "ctx": "titulok stránky: názov služby – Yanify"
+ },
+ "push.short": {
+  "ctx": "meta popis stránky služby (vyhľadávače)"
+ },
+ "push.lead": {
+  "ctx": "úvodný odsek pod nadpisom"
+ },
+ "push.alt": {
+  "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
+ },
+ "push.b0": {
+  "ctx": "výhoda č. 1: krátky nadpis"
+ },
+ "push.d0": {
+  "ctx": "výhoda č. 1: vysvetlenie"
+ },
+ "push.b1": {
+  "ctx": "výhoda č. 2: krátky nadpis"
+ },
+ "push.d1": {
+  "ctx": "výhoda č. 2: vysvetlenie"
+ },
+ "push.b2": {
+  "ctx": "výhoda č. 3: krátky nadpis"
+ },
+ "push.d2": {
+  "ctx": "výhoda č. 3: vysvetlenie"
+ },
+ "push.b3": {
+  "ctx": "výhoda č. 4: krátky nadpis"
+ },
+ "push.d3": {
+  "ctx": "výhoda č. 4: vysvetlenie"
+ },
+ "push.ai0": {
+  "ctx": "krok č. 1 toho, čo urobí AI"
+ },
+ "push.ai1": {
+  "ctx": "krok č. 2 toho, čo urobí AI"
+ },
+ "push.ai2": {
+  "ctx": "krok č. 3 toho, čo urobí AI"
+ },
+ "push.you": {
+  "ctx": "čo robí majiteľ firmy"
+ },
+ "push.v2.0": {
+  "ctx": "hodnota balíka (limit alebo „v balíku“)"
+ },
+ "push.dh": {
+  "ctx": "nadpis ukážky"
+ },
+ "push.ds": {
+  "ctx": "podnadpis ukážky"
+ },
+ "push.say": {
+  "ctx": "bublina robota nad ukážkou"
+ },
+ "push.dt": {
+  "ctx": "nadpis ukážkovej karty"
+ },
+ "push.db": {
+  "ctx": "obsah ukážkovej karty, riadky oddelené znakom nového riadku (zachovať)"
+ },
+ "push.q0": {
+  "ctx": "často kladená otázka"
+ },
+ "push.a0": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "push.q1": {
+  "ctx": "často kladená otázka"
+ },
+ "push.a1": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "push.q2": {
+  "ctx": "často kladená otázka"
+ },
+ "push.a2": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "push.q3": {
+  "ctx": "často kladená otázka"
+ },
+ "push.a3": {
+  "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
+ },
+ "push.q4": {
+  "ctx": "často kladená otázka"
+ },
+ "push.a4": {
   "ctx": "odpoveď na otázku (limity: Start, Pro, Max sú názvy balíkov)"
  },
  "invoicing.title": {
@@ -1890,6 +1989,9 @@
   "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
  },
  "m:Novinky na Google profile": {
+  "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
+ },
+ "m:Upozornenia z webu": {
   "ctx": "položka menu „Služby“ v hlavičke (názov služby, krátky odkaz alebo tlačidlo)"
  },
  "m:Výzvy na úhradu": {
