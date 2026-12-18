@@ -1,17 +1,29 @@
-/* MintyRobot – chat na webe. Vloženie: <script src="https://yanify.com/chat.js" data-key="…" data-lang="sk" async></script> */
+/* MintyRobot – chat na webe. Vloženie: <script src="https://yanify.com/chat.js" data-key="…" data-lang="sk" async></script>
+   Pri balíku Max sa v okne chatu ukáže aj tlačidlo „Rezervovať“ (žiadosť o termín, n8n mr-rezervacia). Zisťuje sa to dotazom na server, na webe sa nič nemení. */
 (function () {
   var s = document.currentScript;
   if (!s || window.__mrChat) return;
   window.__mrChat = true;
   var key = s.getAttribute('data-key') || '';
   var url = s.getAttribute('data-api') || 'https://netovapomoc.app.n8n.cloud/webhook/mr-chat';
+  var rezUrl = s.getAttribute('data-rez-api') || url.replace(/mr-chat$/, 'mr-rezervacia');
   var T = {
-    sk: { open: 'Napíšte nám', title: 'Chat', hello: 'Dobrý deň, s čím vám môžeme pomôcť?', note: 'Odpovedá AI. Neposielajte citlivé údaje.', ph: 'Vaša otázka…', send: 'Odoslať', close: 'Zavrieť', err: 'Chat teraz neodpovedá. Skúste to neskôr alebo nás kontaktujte priamo.' },
-    cs: { open: 'Napište nám', title: 'Chat', hello: 'Dobrý den, s čím vám můžeme pomoci?', note: 'Odpovídá AI. Neposílejte citlivé údaje.', ph: 'Vaše otázka…', send: 'Odeslat', close: 'Zavřít', err: 'Chat teď neodpovídá. Zkuste to později nebo nás kontaktujte přímo.' },
-    de: { open: 'Schreiben Sie uns', title: 'Chat', hello: 'Guten Tag, wie können wir helfen?', note: 'Es antwortet eine KI. Bitte keine sensiblen Daten senden.', ph: 'Ihre Frage…', send: 'Senden', close: 'Schließen', err: 'Der Chat antwortet gerade nicht. Bitte versuchen Sie es später oder kontaktieren Sie uns direkt.' },
-    en: { open: 'Chat with us', title: 'Chat', hello: 'Hello, how can we help?', note: 'Answered by AI. Please do not send sensitive data.', ph: 'Your question…', send: 'Send', close: 'Close', err: 'The chat is not responding. Please try later or contact us directly.' }
+    sk: { open: 'Napíšte nám', title: 'Chat', hello: 'Dobrý deň, s čím vám môžeme pomôcť?', note: 'Odpovedá AI. Neposielajte citlivé údaje.', ph: 'Vaša otázka…', send: 'Odoslať', close: 'Zavrieť', err: 'Chat teraz neodpovedá. Skúste to neskôr alebo nás kontaktujte priamo.',
+      book: 'Rezervovať termín', bTitle: 'Žiadosť o rezerváciu', fName: 'Meno', fMail: 'E-mail', fPhone: 'Telefón (nepovinné)', fDate: 'Dátum', fTime: 'Čas', fNote: 'Poznámka (nepovinné)', bSend: 'Odoslať žiadosť', back: 'Späť na chat',
+      bHint: 'Termín platí, až keď ho firma potvrdí. Údaje použijeme len na vybavenie žiadosti.', bOk: 'Ďakujeme, žiadosť sme odoslali. Na váš e-mail by mala prísť správa, že sme ju prijali (nie je to zaručené). Termín platí, až keď ho firma potvrdí.', bErr: 'Žiadosť sa nepodarilo odoslať. Skontrolujte údaje a skúste to znova alebo nás kontaktujte priamo.' },
+    cs: { open: 'Napište nám', title: 'Chat', hello: 'Dobrý den, s čím vám můžeme pomoci?', note: 'Odpovídá AI. Neposílejte citlivé údaje.', ph: 'Vaše otázka…', send: 'Odeslat', close: 'Zavřít', err: 'Chat teď neodpovídá. Zkuste to později nebo nás kontaktujte přímo.',
+      book: 'Rezervovat termín', bTitle: 'Žádost o rezervaci', fName: 'Jméno', fMail: 'E-mail', fPhone: 'Telefon (nepovinné)', fDate: 'Datum', fTime: 'Čas', fNote: 'Poznámka (nepovinné)', bSend: 'Odeslat žádost', back: 'Zpět na chat',
+      bHint: 'Termín platí, až když ho firma potvrdí. Údaje použijeme jen k vyřízení žádosti.', bOk: 'Děkujeme, žádost jsme odeslali. Na váš e-mail by měla přijít zpráva, že jsme ji přijali (není to zaručeno). Termín platí, až když ho firma potvrdí.', bErr: 'Žádost se nepodařilo odeslat. Zkontrolujte údaje a zkuste to znovu nebo nás kontaktujte přímo.' },
+    de: { open: 'Schreiben Sie uns', title: 'Chat', hello: 'Guten Tag, wie können wir helfen?', note: 'Es antwortet eine KI. Bitte keine sensiblen Daten senden.', ph: 'Ihre Frage…', send: 'Senden', close: 'Schließen', err: 'Der Chat antwortet gerade nicht. Bitte versuchen Sie es später oder kontaktieren Sie uns direkt.',
+      book: 'Termin anfragen', bTitle: 'Reservierungsanfrage', fName: 'Name', fMail: 'E-Mail', fPhone: 'Telefon (optional)', fDate: 'Datum', fTime: 'Uhrzeit', fNote: 'Anmerkung (optional)', bSend: 'Anfrage senden', back: 'Zurück zum Chat',
+      bHint: 'Der Termin gilt erst, wenn das Unternehmen ihn bestätigt. Ihre Daten verwenden wir nur zur Bearbeitung der Anfrage.', bOk: 'Danke, wir haben Ihre Anfrage gesendet. Sie sollten eine E-Mail erhalten, dass sie bei uns eingegangen ist (garantiert ist das nicht). Der Termin gilt erst, wenn das Unternehmen ihn bestätigt.', bErr: 'Die Anfrage konnte nicht gesendet werden. Bitte prüfen Sie die Angaben und versuchen Sie es erneut oder kontaktieren Sie uns direkt.' },
+    en: { open: 'Chat with us', title: 'Chat', hello: 'Hello, how can we help?', note: 'Answered by AI. Please do not send sensitive data.', ph: 'Your question…', send: 'Send', close: 'Close', err: 'The chat is not responding. Please try later or contact us directly.',
+      book: 'Request a booking', bTitle: 'Booking request', fName: 'Name', fMail: 'E-mail', fPhone: 'Phone (optional)', fDate: 'Date', fTime: 'Time', fNote: 'Note (optional)', bSend: 'Send request', back: 'Back to chat',
+      bHint: 'The date only counts once the business confirms it. We use your details only to handle the request.', bOk: 'Thank you, your request has been sent. You should get an e-mail saying we received it (this is not guaranteed). The date only counts once the business confirms it.', bErr: 'The request could not be sent. Please check the details and try again or contact us directly.' }
   };
-  var t = T[(s.getAttribute('data-lang') || document.documentElement.lang || 'en').slice(0, 2)] || T.en;
+  var lang = (s.getAttribute('data-lang') || document.documentElement.lang || 'en').slice(0, 2);
+  if (!T[lang]) lang = 'en';
+  var t = T[lang];
   var conv;
   try { conv = sessionStorage.getItem('mr-chat'); } catch (e) {}
   if (!conv) {
@@ -33,7 +45,16 @@
     '.log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}' +
     '.m{max-width:85%;padding:9px 12px;border-radius:14px;background:#F1F4F2;white-space:pre-wrap;overflow-wrap:anywhere}.u{align-self:flex-end;background:#DDF3C4}' +
     '.note{font-size:12px;color:#5b6b66;padding:0 12px 6px}' +
-    'form{display:flex;gap:8px;padding:10px;border-top:1px solid #e5ebe8}input{flex:1;min-width:0;border:1px solid #cfd8d4;border-radius:999px;padding:10px 14px;font-size:16px;color:#102A25;background:#fff}' +
+    '.cf{display:flex;gap:8px;padding:10px;border-top:1px solid #e5ebe8}.cf input{flex:1;min-width:0;border:1px solid #cfd8d4;border-radius:999px;padding:10px 14px;font-size:16px;color:#102A25;background:#fff}' +
+    '.bk{display:none;margin:0 12px 8px;background:#DDF3C4;color:#102A25;padding:9px 14px}.bk.on{display:block}' +
+    '.rf{display:none;flex:1;flex-direction:column;gap:8px;padding:12px;overflow-y:auto}' +
+    '.box.rez .log,.box.rez .note,.box.rez .cf,.box.rez .bk{display:none}.box.rez .rf{display:flex}' +
+    '.rf label{display:flex;flex-direction:column;gap:3px;font-size:13px;color:#33433e}' +
+    '.rf input,.rf textarea{border:1px solid #cfd8d4;border-radius:10px;padding:8px 10px;font-size:16px;color:#102A25;background:#fff;width:100%}' +
+    '.rf textarea{resize:vertical;min-height:54px}.rf .row{display:flex;gap:8px}.rf .row label{flex:1;min-width:0}' +
+    '.rf .hint{font-size:12px;color:#5b6b66}.rf .msg{padding:9px 12px;border-radius:12px;background:#F1F4F2}.rf .bad{background:#fde8e8}' +
+    '.rf .alt{background:transparent;color:#102A25;text-decoration:underline;padding:6px}' +
+    '.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}' +
     '</style>';
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -50,7 +71,7 @@
   head.appendChild(close);
   var log = el('div', 'log');
   log.setAttribute('aria-live', 'polite');
-  var form = el('form');
+  var form = el('form', 'cf');
   var input = el('input');
   input.maxLength = 600;
   input.placeholder = t.ph;
@@ -59,7 +80,44 @@
   send.type = 'submit';
   form.appendChild(input);
   form.appendChild(send);
-  [head, log, el('div', 'note', t.note), form].forEach(function (n) { box.appendChild(n); });
+  var bk = el('button', 'bk', t.book);
+  bk.type = 'button';
+
+  // Rezervácia: žiadosť o termín (meno, e-mail, telefón nepovinný, dátum, čas, poznámka). Ukáže sa len pri balíku Max.
+  var rf = el('form', 'rf');
+  rf.setAttribute('novalidate', '');
+  function field(label, type, name, extra) {
+    var l = el('label', '', label);
+    var i = el(type === 'textarea' ? 'textarea' : 'input');
+    if (type !== 'textarea') i.type = type;
+    i.name = name;
+    i.setAttribute('aria-label', label);
+    if (extra) Object.keys(extra).forEach(function (k) { i[k] = extra[k]; });
+    l.appendChild(i);
+    return { l: l, i: i };
+  }
+  function ymd(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  var fN = field(t.fName, 'text', 'meno', { maxLength: 80, autocomplete: 'name' });
+  var fE = field(t.fMail, 'email', 'email', { maxLength: 120, autocomplete: 'email' });
+  var fP = field(t.fPhone, 'tel', 'telefon', { maxLength: 25, autocomplete: 'tel' });
+  var fD = field(t.fDate, 'date', 'datum', { min: ymd(new Date()) });
+  var fT = field(t.fTime, 'time', 'cas');
+  var fO = field(t.fNote, 'textarea', 'poznamka', { maxLength: 500 });
+  var fH = field('web', 'text', 'web', { tabIndex: -1, autocomplete: 'off' });
+  fH.l.className = 'hp';
+  fH.l.setAttribute('aria-hidden', 'true');
+  var row = el('div', 'row');
+  row.appendChild(fD.l);
+  row.appendChild(fT.l);
+  var rMsg = el('div', 'msg');
+  rMsg.style.display = 'none';
+  var rSend = el('button', '', t.bSend);
+  rSend.type = 'submit';
+  var rBack = el('button', 'alt', t.back);
+  rBack.type = 'button';
+  [el('b', '', t.bTitle), fN.l, fE.l, fP.l, row, fO.l, fH.l, el('div', 'hint', t.bHint), rMsg, rSend, rBack].forEach(function (n) { rf.appendChild(n); });
+
+  [head, log, bk, el('div', 'note', t.note), form, rf].forEach(function (n) { box.appendChild(n); });
   root.appendChild(fab);
   root.appendChild(box);
 
@@ -69,15 +127,61 @@
     log.scrollTop = log.scrollHeight;
     return m;
   }
+  // Zistí na serveri, či web má rezervácie (balík Max); výsledok si na hodinu zapamätá, aby sa server nezaťažoval.
+  function checkRez() {
+    var c = null;
+    try { c = JSON.parse(sessionStorage.getItem('mr-rez') || 'null'); } catch (e) {}
+    if (c && Date.now() - c.t < 3600000) { if (c.v === 1) bk.classList.add('on'); return; }
+    fetch(rezUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ akcia: 'stav', key: key }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var v = d && d.ok && d.rezervacie === true ? 1 : 0;
+        try { sessionStorage.setItem('mr-rez', JSON.stringify({ t: Date.now(), v: v })); } catch (e) {}
+        if (v) bk.classList.add('on');
+      })
+      .catch(function () {});
+  }
+  var checked = false;
   fab.onclick = function () {
     box.classList.add('on');
     fab.style.display = 'none';
     if (!log.firstChild) say(t.hello);
+    if (!checked) { checked = true; checkRez(); }
     input.focus();
   };
   close.onclick = function () {
     box.classList.remove('on');
     fab.style.display = '';
+  };
+  bk.onclick = function () {
+    rMsg.style.display = 'none';
+    rSend.style.display = '';
+    box.classList.add('rez');
+    fN.i.focus();
+  };
+  rBack.onclick = function () { box.classList.remove('rez'); input.focus(); };
+  function note(text, bad) {
+    rMsg.textContent = text;
+    rMsg.className = bad ? 'msg bad' : 'msg';
+    rMsg.style.display = '';
+  }
+  rf.onsubmit = function (ev) {
+    ev.preventDefault();
+    if (rSend.disabled) return;
+    var body = { akcia: 'rezervovat', key: key, jazyk: lang, meno: fN.i.value.trim(), email: fE.i.value.trim(), telefon: fP.i.value.trim(), datum: fD.i.value, cas: fT.i.value, poznamka: fO.i.value.trim(), web: fH.i.value };
+    if (body.meno.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email) || !body.datum || !body.cas) { note(t.bErr, true); return; }
+    rSend.disabled = true;
+    fetch(rezUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok) {
+          note(t.bOk, false);
+          rSend.style.display = 'none';
+          rf.reset();
+        } else { note(t.bErr, true); }
+      })
+      .catch(function () { note(t.bErr, true); })
+      .then(function () { rSend.disabled = false; });
   };
   form.onsubmit = function (ev) {
     ev.preventDefault();
