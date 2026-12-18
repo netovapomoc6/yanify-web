@@ -3,10 +3,11 @@
 <title>Kontakt | Lipa Atelier – ukážka webu od Yanify</title>
 <meta name="description" content="Napíšte nám alebo zavolajte. Prvá konzultácia aj obhliadka sú zadarmo.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b1411">
+<meta name="theme-color" content="#0d1a13">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Fraunces_400Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonts/InstrumentSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head><body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
 <header class="hdr" id="hdr"><div class="wrap in">
@@ -24,12 +25,12 @@
 <span class="eyebrow a" style="--i:1">Kontakt</span>
 <h1 class="d a" style="--i:2">Povedzte nám, čo <em>plánujete</em></h1>
 <p class="lead a" style="--i:3">Odpovieme do jedného pracovného dňa. Prvé stretnutie aj obhliadka sú zadarmo.</p>
-<div class="meta a" style="--i:4"><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Odpoveď do 24 hodín</span><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Obhliadka zadarmo</span></div></div>
-
+<div class="meta a" style="--i:4"><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Odpoveď do 1 pracovného dňa</span><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Obhliadka zadarmo</span></div></div>
+<svg class="bp a" style="--i:3" viewBox="0 0 520 410" fill="none" aria-hidden="true"><g class="ln"><path d="M18 330H502"/><path d="M120 330V190L260 88l140 102v140"/><path d="M98 207L260 74l162 133"/><path d="M236 330v-82h48v82"/><path d="M150 222h60v58h-60zM180 222v58M150 251h60"/><path d="M310 222h60v58h-60zM340 222v58M310 251h60"/><circle cx="260" cy="150" r="17"/><path d="M243 150h34M260 133v34"/><path d="M330 139v-36h22v52"/><circle cx="458" cy="226" r="44"/><path d="M458 270v60M458 292l-14-16M458 284l12-13"/></g><g class="dm"><path d="M260 56v290" stroke-dasharray="7 6"/><path d="M120 366h280M120 358v16M400 358v16"/><path d="M70 330V88M62 330h16M62 88h16"/><text x="260" y="392" text-anchor="middle">9,20 m</text><text x="52" y="213" text-anchor="middle" transform="rotate(-90 52 213)">6,40 m</text><text x="458" y="208" text-anchor="middle">lipa</text></g></svg>
 </div></section>
 <section class="sec"><div class="wrap res">
 <div><span class="eyebrow" data-r>Napíšte alebo zavolajte</span><h2 class="d h2" data-r style="--dl:.08s;margin-top:18px;font-size:clamp(38px,5vw,80px)">Sme tu <em>pre vás</em></h2>
-<div class="host" data-r style="--dl:.12s"><img src="img/navrh.webp" width="1168" height="880" alt="" loading="lazy"><div><b>Daniel Lipa</b><span>Na prvé stretnutie príde osobne.</span></div></div>
+<div class="host" data-r style="--dl:.12s"><img src="img/daniel.webp" width="720" height="720" alt="" loading="lazy"><div><b>Daniel Lipa</b><span>Na prvé stretnutie príde osobne.</span></div></div>
 <div class="cinfo" data-r style="--dl:.16s">
 <a href="tel:000000000"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>000 000 000<small>Po – Pi 8:00 – 17:00</small></span></a>
 <a href="mailto:atelier@example.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>atelier@example.com<small>Odpovieme do jedného pracovného dňa</small></span></a>
@@ -39,12 +40,12 @@
 <div class="f">Čo plánujete<div class="opts"><label class="opt"><input type="radio" name="typ" value="novostavba" checked><span>Novostavba</span></label><label class="opt"><input type="radio" name="typ" value="rekonstrukcia"><span>Rekonštrukcia</span></label><label class="opt"><input type="radio" name="typ" value="interier"><span>Interiér</span></label><label class="opt"><input type="radio" name="typ" value="zahrada"><span>Záhrada a terasa</span></label></div></div>
 <div class="row"><label class="f">Meno a priezvisko<input name="meno" autocomplete="name" required></label><label class="f">Telefón<input name="tel" type="tel" autocomplete="tel"></label></div>
 <div class="row"><label class="f">E-mail<input name="email" type="email" autocomplete="email" required></label><label class="f">Obec alebo mesto<input name="lokalita"></label></div>
-<label class="f">Kedy chcete začať<select name="termin"><option>Čo najskôr</option><option>Do pol roka</option><option>O rok a neskôr</option></select></label>
+<label class="f">Kedy chcete začať<select name="termin"><option>Čo najskôr</option><option>Do pol roka</option><option>O rok alebo neskôr</option></select></label>
 <label class="f">Správa<textarea name="sprava" placeholder="Napríklad: máme pozemok 800 m² a chceme prízemný dom so 4 izbami."></textarea></label>
 <label class="agree"><input type="checkbox" required><span>Súhlasím so spracovaním údajov na účel odpovede na dopyt.</span></label>
 <button class="btn btn-acc" type="submit">Odoslať dopyt<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 <small>Toto je ukážka. Formulár nič neodosiela.</small>
-<div class="thanks"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3 class="h3">Ďakujeme, ozveme sa.</h3><p style="color:var(--mut)">V ostrom webe by dopyt prišiel na váš e-mail aj do appky.</p></div>
+<div class="thanks"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3 class="h3">Ďakujeme, ozveme sa.</h3><p style="color:var(--mut)">Na ostrom webe by dopyt prišiel na váš e-mail aj do aplikácie.</p></div>
 </form>
 </div></section>
 
@@ -57,7 +58,7 @@
 </ul></div></section>
 <section class="sec" id="otazky"><div class="wrap faq">
 <div><span class="eyebrow" data-r>Časté otázky</span><h2 class="d h2" data-r style="--dl:.08s;margin-top:18px;font-size:clamp(38px,5vw,80px)">Skôr než <em>napíšete</em></h2><p class="lead" data-r style="--dl:.14s;margin-top:22px">Nenašli ste odpoveď? Napíšte nám, odpovieme do jedného pracovného dňa.</p><p data-r style="--dl:.2s;margin-top:26px"><a class="link" href="kontakt.html">Položiť otázku<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
-<div data-r style="--dl:.1s"><details open><summary>Koľko stojí prvé stretnutie?<span class="pm"></span></summary><p>Nič. Prvá konzultácia aj obhliadka pozemku či domu sú bezplatné a k ničomu vás nezaväzujú.</p></details><details><summary>Viete postaviť dom podľa cudzieho projektu?<span class="pm"></span></summary><p>Áno. Projekt si najprv prejdeme a upozorníme vás na miesta, kde sa dá ušetriť alebo kde hrozia viacpráce.</p></details><details><summary>Ako sa platí?<span class="pm"></span></summary><p>Po etapách podľa zmluvy. Každú etapu platíte až po jej prevzatí, takže vždy viete, za čo.</p></details><details><summary>Zmení sa cena počas stavby?<span class="pm"></span></summary><p>Cena v zmluve je pevná. Mení sa iba vtedy, keď si sami objednáte niečo navyše, a vždy s písomným dodatkom.</p></details></div>
+<div data-r style="--dl:.1s"><details open><summary>Koľko stojí prvé stretnutie?<span class="pm"></span></summary><p>Nič. Prvá konzultácia aj obhliadka pozemku či domu sú bezplatné a k ničomu vás nezaväzujú.</p></details><details><summary>Viete postaviť dom podľa cudzieho projektu?<span class="pm"></span></summary><p>Áno. Projekt si najprv prejdeme a upozorníme vás na miesta, kde sa dá ušetriť alebo kde hrozia viacpráce.</p></details><details><summary>Ako sa platí?<span class="pm"></span></summary><p>Po etapách podľa zmluvy. Pri podpise platíte 10 %, každú ďalšiu etapu až po jej prevzatí, takže vždy viete, za čo.</p></details><details><summary>Zmení sa cena počas stavby?<span class="pm"></span></summary><p>Cena v zmluve je pevná. Mení sa iba vtedy, keď si sami objednáte niečo navyše, a vždy s písomným dodatkom.</p></details></div>
 </div></section>
 </main>
 <footer class="ftr"><div class="wrap">
@@ -71,5 +72,5 @@
 <div class="bot"><span>© <span id="yr">2026</span> Lipa Atelier</span><span class="demo">Ukážka webu od <a href="https://yanify.com/" style="text-decoration:underline">Yanify</a> — nie je to skutočná firma. Názov, ceny, recenzie a kontakty sú vymyslené.</span></div>
 </div></footer>
 <div class="mbar"><div>Nezáväzná konzultácia<b>000 000 000</b></div><a class="btn btn-acc" href="kontakt.html">Mám záujem<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<script src="app.js" defer></script>
+<script src="app.js?v=2" defer></script>
 </body></html>

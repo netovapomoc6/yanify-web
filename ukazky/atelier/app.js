@@ -72,6 +72,13 @@
     pick(0);
   }
 
+  /* služby – rozťahovacie panely */
+  var doors = $$('.door');
+  doors.forEach(function (dr) {
+    var on = function () { doors.forEach(function (x) { x.classList.toggle('on', x === dr) }) };
+    dr.addEventListener('mouseenter', on); dr.addEventListener('focus', on);
+  });
+
   /* koľajnica */
   $$('[data-rail]').forEach(function (nav) {
     var rail = $('#' + nav.dataset.rail);
@@ -152,7 +159,7 @@
       var t = $('input[name=typ]:checked', calc).value, s = $('input[name=std]:checked', calc).value, a = +rng.value;
       var base = rate[t] * std[s] * a;
       $('#c-area', calc).textContent = a + ' m²';
-      $('#c-sum', calc).textContent = fmt(base * .93) + ' – ' + fmt(base * 1.08);
+      $('#c-sum', calc).textContent = fmt(base) + ' – ' + fmt(base * 1.12);
       $('#c-m2', calc).textContent = Math.round(rate[t] * std[s]).toLocaleString('sk-SK') + ' €';
       $('#c-time', calc).textContent = weeks[t][0] + ' – ' + weeks[t][1] + ' týždňov';
       $('#c-proj', calc).textContent = fmt(base * .07);
