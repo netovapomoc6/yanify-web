@@ -1,0 +1,21 @@
+# Yanify
+
+> Yanify vytvorí firemný web za pár minút a potom sa o neho stará AI: píše príspevky a blog, odpovedá na e-maily, stráža SEO a rýchlosť. Služba pre malé a stredné firmy.
+
+## Ukážky webov
+Ukážkové weby s vymyslenými firmami, ktoré ukazujú, ako môže vyzerať web vytvorený v Yanify.
+
+- [Lipa Atelier – stavby, interiéry a záhrady (viacstránkový web)](https://yanify.com/ukazky/atelier/): úvod, služby, rekonštrukcie, cenník s kalkulačkou, realizácie, o nás, kontakt
+- [Alvern Reality – realitný maklér](https://yanify.com/ukazky/makler/): predaj a kúpa nehnuteľností
+- [Vila Borievka – ubytovanie v horách](https://yanify.com/ukazky/ubytovanie/): izby, galéria, rezervácia
+- [Meridian Geodézia – geodetické služby](https://yanify.com/ukazky/geodezia/): zememeračské práce a katastrálne konanie
+
+## Služby
+- [Prehľad služieb Yanify](https://yanify.com/)
+- [SEO](https://yanify.com/sluzby/seo/)
+- [GEO – viditeľnosť v odpovediach AI](https://yanify.com/sluzby/geo/)
+- [Blog](https://yanify.com/sluzby/blog/)
+- [Newsletter](https://yanify.com/sluzby/newsletter/)
+
+## Poznámka
+Firmy, mená a kontakty v ukážkach sú vymyslené a slúžia len ako vzor vzhľadu.

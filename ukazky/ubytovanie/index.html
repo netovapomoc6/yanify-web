@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vila Borievka — ubytovanie v horách pre 6 hostí | Ukážka webu od Yanify</title>
 <meta name="description" content="Ukážková šablóna webu pre ubytovanie: horská vila s tromi spálňami, krbom a záhradou. Vymyslený podnik, web vytvorila Yanify.">
-<meta name="robots" content="noindex">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://yanify.com/ukazky/ubytovanie/">
+<meta property="og:type" content="website"><meta property="og:locale" content="sk_SK"><meta property="og:site_name" content="Yanify – ukážky webov">
+<meta property="og:title" content="Vila Borievka — ubytovanie v horách pre 6 hostí | Ukážka webu od Yanify"><meta property="og:description" content="Ukážková šablóna webu pre ubytovanie: horská vila s tromi spálňami, krbom a záhradou. Vymyslený podnik, web vytvorila Yanify."><meta property="og:url" content="https://yanify.com/ukazky/ubytovanie/">
+<meta property="og:image" content="https://yanify.com/ukazky/ubytovanie/nahlad.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://yanify.com/ukazky/ubytovanie/#page", "url": "https://yanify.com/ukazky/ubytovanie/", "name": "Vila Borievka — ubytovanie v horách pre 6 hostí | Ukážka webu od Yanify", "description": "Ukážková šablóna webu pre ubytovanie: horská vila s tromi spálňami, krbom a záhradou. Vymyslený podnik, web vytvorila Yanify.", "inLanguage": "sk", "isPartOf": {"@type": "WebSite", "name": "Yanify – ukážkové weby", "url": "https://yanify.com/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://yanify.com/ukazky/ubytovanie/nahlad.webp", "width": 1200, "height": 900}, "about": "Ukážková šablóna webu s vymyslenou firmou, ktorú vytvorila Yanify."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pre koľko ľudí je vila?", "acceptedAnswer": {"@type": "Answer", "text": "Vila je pre 6 hostí v troch spálňach. V obývacej izbe sú 2 prístelky na rozkladacej pohovke."}}, {"@type": "Question", "name": "Môžeme prísť so psom?", "acceptedAnswer": {"@type": "Answer", "text": "Áno. Psy sú u nás vítané bez príplatku. Stačí to označiť v rezervácii."}}, {"@type": "Question", "name": "Kde zaparkujeme?", "acceptedAnswer": {"@type": "Answer", "text": "Priamo na pozemku sú dve vyhradené miesta. Parkovanie je zadarmo."}}, {"@type": "Question", "name": "Kedy je príchod a odchod?", "acceptedAnswer": {"@type": "Answer", "text": "Príchod je od 15:00, odchod do 10:00. Ubytujete sa sami podľa pokynov, ktoré vám pošleme deň vopred."}}, {"@type": "Question", "name": "Dá sa použiť rekreačný poukaz?", "acceptedAnswer": {"@type": "Answer", "text": "Áno. Faktúru pre zamestnávateľa vám vystavíme po pobyte."}}]}]}</script>
 <meta name="theme-color" content="#1e3a2f">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-m.webp 900w, img/hero.webp 1920w" imagesizes="100vw" fetchpriority="high">
@@ -52,7 +58,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stro
 .btn svg{width:18px;height:18px;transition:transform .3s var(--ease)}
 .btn:hover svg{transform:translateX(3px)}
 .btn:active{transform:scale(.98)}
-.btn-acc{background:var(--acc);color:#fff}.btn-acc:hover{background:var(--acc2)}
+.btn-acc{background:var(--acc2);color:#fff}.btn-acc:hover{background:#8f4a22}
 .btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:var(--forest)}
 .btn-line{border-color:var(--line)}.btn-line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn-sm{height:42px;padding:0 20px;font-size:14px}
@@ -62,6 +68,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stro
 /* hlavička */
 .hdr{position:fixed;inset:0 0 auto 0;z-index:100;color:#fff;transition:background .35s,color .35s,box-shadow .35s,transform .4s var(--ease)}
 .hdr .in{display:flex;align-items:center;gap:28px;height:84px;transition:height .35s var(--ease)}
+.hdr:not(.sc){background:linear-gradient(rgba(14,26,21,.62),rgba(14,26,21,0))}
 .hdr.sc{background:rgba(245,241,232,.86);color:var(--ink);-webkit-backdrop-filter:saturate(1.4) blur(18px);backdrop-filter:saturate(1.4) blur(18px);box-shadow:0 1px 0 var(--line)}
 .hdr.sc .in{height:68px}
 .logo{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-right:auto}
@@ -304,7 +311,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
 .ftr{background:var(--forest2);color:rgba(243,239,228,.74);padding:clamp(48px,6vw,84px) 0 28px;font-size:15px}
 .ftr .top{display:grid;gap:36px;padding-bottom:44px}
 .ftr .logo{color:#f3efe4}
-.ftr h4{margin:0 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#f3efe4;opacity:.6}
+.ftr .fh{margin:0 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#f3efe4;opacity:.6}
 .ftr li{padding:4px 0}.ftr a:hover{color:#fff}
 .ftr .bot{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;border-top:1px solid var(--linew);padding-top:22px;font-size:13.5px}
 .ftr .demo{color:#f3efe4}
@@ -448,8 +455,8 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
       <p data-r style="--d:.22s;margin-top:30px"><a class="link" href="#izby">Nahliadnuť do izieb <svg aria-hidden="true"><use href="#arr"/></svg></a></p>
     </div>
     <div class="duo">
-      <figure class="ph" data-r><img src="img/jedalen.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Jedáleň s dlhým dreveným stolom a krbom"></figure>
-      <figure class="ph" data-r style="--d:.15s"><img src="img/terasa.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Terasa s posedením a kvetmi pred vilou"></figure>
+      <figure class="ph" data-r><img src="img/jedalen.webp" srcset="img/jedalen-800.webp 800w, img/jedalen.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Jedáleň s dlhým dreveným stolom a krbom"></figure>
+      <figure class="ph" data-r style="--d:.15s"><img src="img/terasa.webp" srcset="img/terasa-800.webp 800w, img/terasa.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Terasa s posedením a kvetmi pred vilou"></figure>
     </div>
   </div>
 </section>
@@ -463,19 +470,19 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
     </div>
     <div class="rooms">
       <article class="room">
-        <figure class="ph" data-r><img src="img/izba-1.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Spálňa Lúka s dvoma lôžkami a oknom do záhrady"><span class="chip"><svg class="i" aria-hidden="true"><use href="#bed"/></svg>2 lôžka</span></figure>
+        <figure class="ph" data-r><img src="img/izba-1.webp" srcset="img/izba-1-800.webp 800w, img/izba-1.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Spálňa Lúka s dvoma lôžkami a oknom do záhrady"><span class="chip"><svg class="i" aria-hidden="true"><use href="#bed"/></svg>2 lôžka</span></figure>
         <h3 class="h3" data-r>Spálňa Lúka</h3>
         <p data-r>Okno do záhrady, vstavaný šatník a ranné slnko.</p>
         <ul class="tags" data-r><li>14 m²</li><li>Šatník</li><li>Klimatizácia</li></ul>
       </article>
       <article class="room">
-        <figure class="ph" data-r style="--d:.1s"><img src="img/izba-2.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Spálňa Hrebeň s dvoma lôžkami a veľkým oknom"><span class="chip"><svg class="i" aria-hidden="true"><use href="#bed"/></svg>2 lôžka</span></figure>
+        <figure class="ph" data-r style="--d:.1s"><img src="img/izba-2.webp" srcset="img/izba-2-800.webp 800w, img/izba-2.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Spálňa Hrebeň s dvoma lôžkami a veľkým oknom"><span class="chip"><svg class="i" aria-hidden="true"><use href="#bed"/></svg>2 lôžka</span></figure>
         <h3 class="h3" data-r>Spálňa Hrebeň</h3>
         <p data-r>Najväčšia spálňa s balkónom a výhľadom na hory.</p>
         <ul class="tags" data-r><li>18 m²</li><li>Balkón</li><li>Detská postieľka</li></ul>
       </article>
       <article class="room">
-        <figure class="ph" data-r style="--d:.2s"><img src="img/apartman.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Obývacia izba s pohovkou, televízorom a jedálenským kútom"><span class="chip"><svg class="i" aria-hidden="true"><use href="#users"/></svg>+ 2 prístelky</span></figure>
+        <figure class="ph" data-r style="--d:.2s"><img src="img/apartman.webp" srcset="img/apartman-800.webp 800w, img/apartman.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Obývacia izba s pohovkou, televízorom a jedálenským kútom"><span class="chip"><svg class="i" aria-hidden="true"><use href="#users"/></svg>+ 2 prístelky</span></figure>
         <h3 class="h3" data-r>Obývacia izba</h3>
         <p data-r>Rozkladacia pohovka, veľký televízor a miesto na spoločné večery.</p>
         <ul class="tags" data-r><li>32 m²</li><li>Krb</li><li>Smart TV</li></ul>
@@ -491,7 +498,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
       <span class="eyebrow" data-r>Vybavenie</span>
       <h2 class="h2" data-r style="--d:.08s;margin-top:18px">Všetko je pripravené.</h2>
       <p class="lead" data-r style="--d:.16s;margin-top:22px">Stačí prísť. Od kávovaru po detskú stoličku nájdete vo vile všetko, čo doma beriete ako samozrejmosť.</p>
-      <figure class="ph" data-r style="--d:.2s"><img src="img/ranajky.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Raňajky na terase s kávou, džúsom a croissantmi"></figure>
+      <figure class="ph" data-r style="--d:.2s"><img src="img/ranajky.webp" srcset="img/ranajky-800.webp 800w, img/ranajky.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Raňajky na terase s kávou, džúsom a croissantmi"></figure>
     </div>
     <ul class="am-grid" data-r style="--d:.1s">
       <li><svg class="i" aria-hidden="true"><use href="#pot"/></svg><b>Plná kuchyňa</b><span>Umývačka riadu, rúra, varná doska, chladnička s mrazničkou.</span></li>
@@ -514,15 +521,15 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
       <p class="lead" data-r style="--d:.16s">Fotky si kliknutím zväčšíte. Vila vyzerá naživo rovnako ako na obrázkoch.</p>
     </div>
     <div class="gal" id="gal">
-      <button class="w2 h2" data-r type="button"><img src="img/g-krb.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Terasa s vonkajším krbom pri západe slnka"><span>Terasa s krbom</span></button>
-      <button data-r style="--d:.06s" type="button"><img src="img/g-ranajky.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Raňajky na balkóne s výhľadom do údolia"><span>Raňajky s výhľadom</span></button>
-      <button class="h2" data-r style="--d:.12s" type="button"><img src="img/g-vecer.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Rodina pri večeri v altánku pri západe slnka"><span>Večer v altánku</span></button>
-      <button data-r style="--d:.06s" type="button"><img src="img/g-kupelna.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Kúpeľňa so sprchovacím kútom"><span>Kúpeľňa</span></button>
-      <button data-r type="button"><img src="img/g-detail.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Ustlaná posteľ s bielymi uterákmi"><span>Detail spálne</span></button>
-      <button class="w2" data-r style="--d:.06s" type="button"><img src="img/g-altanok.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Záhrada s dreveným altánkom"><span>Záhrada</span></button>
-      <button data-r style="--d:.12s" type="button"><img src="img/g-kuchyna.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Svetlá kuchyňa s chladničkou a mikrovlnkou"><span>Kuchyňa</span></button>
-      <button class="w2" data-r type="button"><img src="img/g-vchod.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Vchod do vily obrastený ružami"><span>Vchod</span></button>
-      <button class="w2" data-r style="--d:.06s" type="button"><img src="img/g-parkovanie.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Parkovanie pred vilou"><span>Parkovanie na pozemku</span></button>
+      <button class="w2 h2" data-r type="button"><img src="img/g-krb.webp" srcset="img/g-krb-800.webp 800w, img/g-krb.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Terasa s vonkajším krbom pri západe slnka"><span>Terasa s krbom</span></button>
+      <button data-r style="--d:.06s" type="button"><img src="img/g-ranajky.webp" srcset="img/g-ranajky-800.webp 800w, img/g-ranajky.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Raňajky na balkóne s výhľadom do údolia"><span>Raňajky s výhľadom</span></button>
+      <button class="h2" data-r style="--d:.12s" type="button"><img src="img/g-vecer.webp" srcset="img/g-vecer-800.webp 800w, img/g-vecer.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Rodina pri večeri v altánku pri západe slnka"><span>Večer v altánku</span></button>
+      <button data-r style="--d:.06s" type="button"><img src="img/g-kupelna.webp" srcset="img/g-kupelna-800.webp 800w, img/g-kupelna.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Kúpeľňa so sprchovacím kútom"><span>Kúpeľňa</span></button>
+      <button data-r type="button"><img src="img/g-detail.webp" srcset="img/g-detail-800.webp 800w, img/g-detail.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Ustlaná posteľ s bielymi uterákmi"><span>Detail spálne</span></button>
+      <button class="w2" data-r style="--d:.06s" type="button"><img src="img/g-altanok.webp" srcset="img/g-altanok-800.webp 800w, img/g-altanok.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Záhrada s dreveným altánkom"><span>Záhrada</span></button>
+      <button data-r style="--d:.12s" type="button"><img src="img/g-kuchyna.webp" srcset="img/g-kuchyna-800.webp 800w, img/g-kuchyna.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Svetlá kuchyňa s chladničkou a mikrovlnkou"><span>Kuchyňa</span></button>
+      <button class="w2" data-r type="button"><img src="img/g-vchod.webp" srcset="img/g-vchod-800.webp 800w, img/g-vchod.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Vchod do vily obrastený ružami"><span>Vchod</span></button>
+      <button class="w2" data-r style="--d:.06s" type="button"><img src="img/g-parkovanie.webp" srcset="img/g-parkovanie-800.webp 800w, img/g-parkovanie.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Parkovanie pred vilou"><span>Parkovanie na pozemku</span></button>
     </div>
   </div>
 </section>
@@ -536,16 +543,16 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
     </div>
     <div class="near">
       <div class="near-stage" id="stage" data-r>
-        <img class="on" src="img/o-dedina.webp" width="1168" height="880" loading="lazy" decoding="async" alt="">
-        <img src="img/o-kupele.webp" width="1168" height="880" loading="lazy" decoding="async" alt="">
-        <img src="img/o-cyklo.webp" width="1168" height="880" loading="lazy" decoding="async" alt="">
-        <img src="img/o-mapa.webp" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img class="on" src="img/o-dedina.webp" srcset="img/o-dedina-800.webp 800w, img/o-dedina.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img src="img/o-kupele.webp" srcset="img/o-kupele-800.webp 800w, img/o-kupele.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img src="img/o-cyklo.webp" srcset="img/o-cyklo-800.webp 800w, img/o-cyklo.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img src="img/o-mapa.webp" srcset="img/o-mapa-800.webp 800w, img/o-mapa.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
       </div>
       <ol class="near-list" id="near">
-        <li class="on" data-r><a href="#rezervacia"><span class="no">01</span><b>Drevená dedina</b><span class="dist">12 min pešo</span><p>Maľované drevenice, malé múzeum a kaviareň s domácimi koláčmi.</p><figure class="ph"><img src="img/o-dedina.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Maľované drevenice pod horami"></figure></a></li>
-        <li data-r><a href="#rezervacia"><span class="no">02</span><b>Termálne kúpele</b><span class="dist">15 min autom</span><p>Vonkajšie bazény s teplou vodou, otvorené celý rok.</p><figure class="ph"><img src="img/o-kupele.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Rodina v termálnom bazéne s výhľadom na hory"></figure></a></li>
-        <li data-r><a href="#rezervacia"><span class="no">03</span><b>Cyklotrasa pri rieke</b><span class="dist">5 min autom</span><p>Rovinatá trasa vhodná aj pre deti. Bicykle vám požičiame.</p><figure class="ph"><img src="img/o-cyklo.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Dvojica na bicykloch na nábreží"></figure></a></li>
-        <li data-r><a href="#rezervacia"><span class="no">04</span><b>Túry a vyhliadky</b><span class="dist">od brány</span><p>Značené chodníky sa začínajú 300 m od vily. Mapu dostanete pri príchode.</p><figure class="ph"><img src="img/o-mapa.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Turistická mapa, fotoaparát a káva na stole"></figure></a></li>
+        <li class="on" data-r><a href="#rezervacia"><span class="no">01</span><b>Drevená dedina</b><span class="dist">12 min pešo</span><p>Maľované drevenice, malé múzeum a kaviareň s domácimi koláčmi.</p><figure class="ph"><img src="img/o-dedina.webp" srcset="img/o-dedina-800.webp 800w, img/o-dedina.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Maľované drevenice pod horami"></figure></a></li>
+        <li data-r><a href="#rezervacia"><span class="no">02</span><b>Termálne kúpele</b><span class="dist">15 min autom</span><p>Vonkajšie bazény s teplou vodou, otvorené celý rok.</p><figure class="ph"><img src="img/o-kupele.webp" srcset="img/o-kupele-800.webp 800w, img/o-kupele.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Rodina v termálnom bazéne s výhľadom na hory"></figure></a></li>
+        <li data-r><a href="#rezervacia"><span class="no">03</span><b>Cyklotrasa pri rieke</b><span class="dist">5 min autom</span><p>Rovinatá trasa vhodná aj pre deti. Bicykle vám požičiame.</p><figure class="ph"><img src="img/o-cyklo.webp" srcset="img/o-cyklo-800.webp 800w, img/o-cyklo.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Dvojica na bicykloch na nábreží"></figure></a></li>
+        <li data-r><a href="#rezervacia"><span class="no">04</span><b>Túry a vyhliadky</b><span class="dist">od brány</span><p>Značené chodníky sa začínajú 300 m od vily. Mapu dostanete pri príchode.</p><figure class="ph"><img src="img/o-mapa.webp" srcset="img/o-mapa-800.webp 800w, img/o-mapa.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Turistická mapa, fotoaparát a káva na stole"></figure></a></li>
       </ol>
     </div>
   </div>
@@ -602,7 +609,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
 
 <!-- PÁS -->
 <section class="band" aria-label="Rezervujte si termín">
-  <img id="bandimg" src="img/cta.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Posedenie pri vonkajšom krbe s výhľadom na údolie pri západe slnka">
+  <img id="bandimg" src="img/cta.webp" srcset="img/cta-800.webp 800w, img/cta.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Posedenie pri vonkajšom krbe s výhľadom na údolie pri západe slnka">
   <div class="wrap">
     <h2 class="h2" data-r>Večer pri krbe. Ráno s&nbsp;výhľadom.</h2>
     <a class="btn btn-acc" href="#rezervacia" data-r style="--d:.1s">Vybrať termín <svg aria-hidden="true"><use href="#arr"/></svg></a>
@@ -639,7 +646,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
         <div><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Podhorie 12, 000 00 Podhorie</div>
       </div>
       <div class="host" data-r style="--d:.24s">
-        <img src="img/domaca.webp" width="1168" height="880" loading="lazy" decoding="async" alt="Domáca pani víta hostí pri dverách vily">
+        <img src="img/domaca.webp" srcset="img/domaca-800.webp 800w, img/domaca.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="Domáca pani víta hostí pri dverách vily">
         <div><b>Privíta vás Jana</b><span>O vilu sa stará osobne a odpovedá väčšinou do hodiny.</span></div>
       </div>
     </div>
@@ -686,9 +693,9 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
         <a class="logo" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg><span>Vila Borievka<small>Podhorie</small></span></a>
         <p style="margin-top:18px;max-width:34ch">Horská vila pre 6 hostí s krbom, záhradou a výhľadom. Celý dom len pre vás.</p>
       </div>
-      <div><h4>Vila</h4><ul><li><a href="#vila">O vile</a></li><li><a href="#izby">Izby</a></li><li><a href="#vybavenie">Vybavenie</a></li><li><a href="#galeria">Galéria</a></li></ul></div>
-      <div><h4>Pobyt</h4><ul><li><a href="#okolie">Okolie</a></li><li><a href="#recenzie">Recenzie</a></li><li><a href="#otazky">Časté otázky</a></li><li><a href="#rezervacia">Rezervácia</a></li></ul></div>
-      <div><h4>Kontakt</h4><ul><li><a href="tel:000000000">000 000 000</a></li><li><a href="mailto:info@example.sk">info@example.sk</a></li><li>Podhorie 12, 000 00 Podhorie</li></ul></div>
+      <div><p class="fh">Vila</p><ul><li><a href="#vila">O vile</a></li><li><a href="#izby">Izby</a></li><li><a href="#vybavenie">Vybavenie</a></li><li><a href="#galeria">Galéria</a></li></ul></div>
+      <div><p class="fh">Pobyt</p><ul><li><a href="#okolie">Okolie</a></li><li><a href="#recenzie">Recenzie</a></li><li><a href="#otazky">Časté otázky</a></li><li><a href="#rezervacia">Rezervácia</a></li></ul></div>
+      <div><p class="fh">Kontakt</p><ul><li><a href="tel:000000000">000 000 000</a></li><li><a href="mailto:info@example.sk">info@example.sk</a></li><li>Podhorie 12, 000 00 Podhorie</li></ul></div>
     </div>
     <div class="bot">
       <span class="demo">Ukážka webu od Yanify — nie je to skutočný podnik.</span>
@@ -724,7 +731,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
     mbar.classList.toggle('on',y>hero.offsetHeight-120&&r.top>innerHeight*.6);
     if(!reduce&&band){var b=band.parentNode.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight){band.style.transform='translate3d(0,'+((b.top+b.height/2-innerHeight/2)*-.06).toFixed(1)+'px,0)'}}
   }
-  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(onScroll)}},{passive:true});requestAnimationFrame(onScroll);
 
   /* mobilné menu */
   var burger=$('#burger'),mnav=$('#mnav');
