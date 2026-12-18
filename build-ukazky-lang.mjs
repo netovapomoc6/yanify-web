@@ -1,0 +1,125 @@
+// Predpripravené jazykové verzie ukážok: ukazky/<jazyk>/<ukážka>/… (23 jazykov × 10 stránok).
+// Zdroj: označené slovenské stránky ukazky/** + preklady lang/ukazky-<sada>/<jazyk>.json (translate-i18n.mjs).
+// Použitie:  JSDOM_DIR=<priečinok s nainštalovaným jsdom> node build-ukazky-lang.mjs
+//   (jsdom: npm i jsdom v ľubovoľnom priečinku; do repozitára sa nedáva.)
+// Spúšťaj po KAŽDEJ zmene ukážok alebo ich prekladov (aj po build-ukazka-atelier.mjs + build-ukazky-i18n.mjs).
+// Skript zároveň do slovenských stránok vloží (idempotentne) presmerovanie podľa vybraného jazyka a odkazy hreflang.
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { dirname } from 'node:path';
+
+const require = createRequire((process.env.JSDOM_DIR || '.') + '/');
+const { JSDOM } = require('jsdom');
+
+const LANGS = 'cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' ');
+const ORIGIN = 'https://yanify.com';
+const PAGES = [
+  { set: 'ukazky-geodezia', dir: 'geodezia', file: 'index.html' },
+  { set: 'ukazky-makler', dir: 'makler', file: 'index.html' },
+  { set: 'ukazky-ubytovanie', dir: 'ubytovanie', file: 'index.html' },
+  { set: 'ukazky-atelier', dir: 'atelier', file: 'index.html' },
+  ...['sluzby', 'cennik', 'kontakt', 'o-nas', 'realizacie', 'rekonstrukcie'].map((p) => ({ set: 'ukazky-atelier-' + p, dir: 'atelier', file: p + '.html' })),
+];
+const urlOf = (c, p) => `${ORIGIN}/ukazky/${c ? c + '/' : ''}${p.dir}/${p.file === 'index.html' ? '' : p.file}`;
+
+// ---- slovenské stránky: presmerovanie + hreflang ----
+const REDIR = `<script>/*yl*/(function(){try{var v=localStorage.getItem('aiwebplus.lang');if(!/^[a-z]{2}$/.test(v)||v==='sk'||'${LANGS.join(' ')}'.split(' ').indexOf(v)<0)return;location.replace('/ukazky/'+v+'/'+location.pathname.replace(/^\\/ukazky\\//,'')+location.search+location.hash)}catch(e){}})()</script>`;
+const LOADER_RE = /<script>\(function\(\)\{var K='aiwebplus\.lang',D=document,H=D\.documentElement,L=[\s\S]*?<\/script>(?=<\/body>)/;
+
+function hreflang(p) {
+  const l = [`<link rel="alternate" hreflang="sk" href="${urlOf('', p)}">`, `<link rel="alternate" hreflang="x-default" href="${urlOf('', p)}">`];
+  for (const c of LANGS) l.push(`<link rel="alternate" hreflang="${c}" href="${urlOf(c, p)}">`);
+  return '<!--hl-->' + l.join('') + '<!--/hl-->';
+}
+
+function patchSk(p) {
+  const f = `ukazky/${p.dir}/${p.file}`;
+  let s = readFileSync(f, 'utf8');
+  s = s.replace(LOADER_RE, '');
+  s = s.replace(/<script>\/\*yl\*\/[\s\S]*?<\/script>/, '');
+  s = s.replace(/<!--hl-->[\s\S]*?<!--\/hl-->/, '');
+  const m = s.match(/<meta charset[^>]*>/i);
+  if (!m) throw new Error('chýba meta charset ' + f);
+  s = s.replace(m[0], m[0] + REDIR);
+  s = s.replace('</head>', hreflang(p) + '</head>');
+  writeFileSync(f, s);
+}
+
+// ---- jazykové verzie ----
+function rewriteUrl(val, base, isAnchor) {
+  if (!val || /^(#|mailto:|tel:|data:|https?:|\/\/|\/)/i.test(val)) return val;
+  if (isAnchor && (/^(\.\/)?[a-z0-9-]*\.html([#?].*)?$/i.test(val) || val === './' || val === '')) return val; // odkaz na inú stránku ukážky
+  const u = new URL(val, base);
+  return u.pathname + u.search + u.hash;
+}
+const rewriteCss = (css, base) => css.replace(/url\(\s*(['"]?)([^)'"]+)\1\s*\)/g, (m, q, v) => `url(${q}${rewriteUrl(v.trim(), base, false)}${q})`);
+
+async function build(p, c) {
+  const d = JSON.parse(readFileSync(`lang/${p.set}/${c}.json`, 'utf8'));
+  const html = readFileSync(`ukazky/${p.dir}/${p.file}`, 'utf8');
+  const dom = new JSDOM(html);
+  const D = dom.window.document;
+  const base = `${ORIGIN}/ukazky/${p.dir}/`;
+
+  D.querySelectorAll('[data-i18n]').forEach((e) => { const t = d[e.getAttribute('data-i18n')]; if (t != null) e.innerHTML = t; });
+  D.querySelectorAll('[data-i18n-tn]').forEach((e) => {
+    const ks = e.getAttribute('data-i18n-tn').split(',');
+    let i = 0;
+    [...e.childNodes].filter((n) => n.nodeType === 3 && /\p{L}{3,}/u.test(n.data) && !/^[\d\s.,+€%\/:–-]+$/.test(n.data.trim())).forEach((n) => {
+      const t = d[ks[i++]]; if (t == null) return;
+      const x = D.createElement('i'); x.innerHTML = t;
+      n.data = n.data.match(/^\s*/)[0] + x.textContent + n.data.match(/\s*$/)[0];
+    });
+  });
+  D.querySelectorAll('[data-i18n-attr]').forEach((e) => e.getAttribute('data-i18n-attr').split(',').forEach((q) => { const [a, k] = q.split(':'); if (d[k] != null) e.setAttribute(a, d[k]); }));
+
+  const title = d['meta.title'], desc = d['meta.desc'];
+  if (title) D.title = title;
+  const setMeta = (sel, v) => { const m = D.querySelector(sel); if (m && v) m.setAttribute('content', v); };
+  setMeta('meta[name=description]', desc);
+  setMeta('meta[property="og:title"]', title); setMeta('meta[property="og:description"]', desc);
+  setMeta('meta[name="twitter:title"]', title); setMeta('meta[name="twitter:description"]', desc);
+  setMeta('meta[property="og:locale"]', c);
+  const here = urlOf(c, p);
+  setMeta('meta[property="og:url"]', here);
+  const can = D.querySelector('link[rel=canonical]'); if (can) can.setAttribute('href', here);
+  D.documentElement.lang = c; if (c === 'ar') D.documentElement.dir = 'rtl';
+
+  // JSON-LD
+  D.querySelectorAll('script[type="application/ld+json"]').forEach((s) => {
+    try {
+      const j = JSON.parse(s.textContent);
+      for (const g of j['@graph'] || []) {
+        if (g['@type'] === 'WebPage') { g['@id'] = here + '#page'; g.url = here; if (title) g.name = title; if (desc) g.description = desc; g.inLanguage = c; delete g.about; }
+      }
+      s.textContent = JSON.stringify(j);
+    } catch { /* ponechaj */ }
+  });
+
+  // načítač/presmerovanie preč, kľúče pre texty zo skriptov dnu
+  D.querySelectorAll('script').forEach((s) => { if (/aiwebplus\.lang/.test(s.textContent)) s.remove(); });
+  D.querySelectorAll('link[rel=alternate][hreflang]').forEach((n) => n.remove());
+  const keys = Object.fromEntries(Object.entries(d).filter(([k]) => /^j/.test(k) || k === 't130'));
+  const sc = D.createElement('script'); sc.textContent = 'window.yanifyD=' + JSON.stringify(keys).replace(/</g, '\\u003c');
+  D.body.insertBefore(sc, D.body.firstChild);
+  const hl = D.createElement('div'); hl.innerHTML = hreflang(p).replace(/<!--\/?hl-->/g, '');
+  [...hl.children].forEach((n) => D.head.appendChild(n));
+
+  // relatívne adresy → koreňové
+  const attrs = [['link', 'href'], ['img', 'src'], ['source', 'src'], ['script', 'src'], ['video', 'src'], ['video', 'poster'], ['audio', 'src'], ['iframe', 'src'], ['a', 'href'], ['image', 'href'], ['use', 'href']];
+  for (const [tag, at] of attrs) D.querySelectorAll(`${tag}[${at}]`).forEach((e) => { const v = e.getAttribute(at); const n = rewriteUrl(v, base, tag === 'a' || tag === 'use'); if (n !== v) e.setAttribute(at, n); });
+  D.querySelectorAll('[srcset]').forEach((e) => e.setAttribute('srcset', e.getAttribute('srcset').split(',').map((x) => { const [u, ...r] = x.trim().split(/\s+/); return [rewriteUrl(u, base, false), ...r].join(' '); }).join(', ')));
+  D.querySelectorAll('style').forEach((s) => { s.textContent = rewriteCss(s.textContent, base); });
+  D.querySelectorAll('[style]').forEach((e) => e.setAttribute('style', rewriteCss(e.getAttribute('style'), base)));
+
+  const out = `ukazky/${c}/${p.dir}/${p.file}`;
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, dom.serialize());
+  dom.window.close();
+}
+
+for (const c of LANGS) if (existsSync('ukazky/' + c)) rmSync('ukazky/' + c, { recursive: true });
+for (const p of PAGES) patchSk(p);
+let n = 0;
+for (const p of PAGES) for (const c of LANGS) { await build(p, c); n++; }
+console.log('hotovo:', n, 'stránok');
