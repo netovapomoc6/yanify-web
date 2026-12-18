@@ -326,7 +326,7 @@
  },
  "mq": {
   "ctx": "div",
-  "note": "bežiaci pás veľkým písmom, krátky slogan, pomlčky „—“ ostanú"
+  "note": "bežiaci pás veľkým písmom, krátky slogan bez pomlčiek (musí sa zmestiť na šírku)"
  },
  "flow.1": {
   "ctx": "h2"
@@ -776,6 +776,48 @@
   "ctx": "a"
  },
  "sluzby.55": {
+  "ctx": "p"
+ },
+ "x.4": {
+  "ctx": "h2"
+ },
+ "x.5": {
+  "ctx": "p"
+ },
+ "x.6": {
+  "ctx": "summary"
+ },
+ "x.7": {
+  "ctx": "p"
+ },
+ "x.8": {
+  "ctx": "summary"
+ },
+ "x.9": {
+  "ctx": "p"
+ },
+ "x.10": {
+  "ctx": "summary"
+ },
+ "x.11": {
+  "ctx": "p"
+ },
+ "x.12": {
+  "ctx": "summary"
+ },
+ "x.13": {
+  "ctx": "p"
+ },
+ "x.14": {
+  "ctx": "summary"
+ },
+ "x.15": {
+  "ctx": "p"
+ },
+ "x.16": {
+  "ctx": "summary"
+ },
+ "x.17": {
   "ctx": "p"
  },
  "kontakt.1": {

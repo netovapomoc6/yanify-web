@@ -37,6 +37,31 @@ const fonts = index.match(/<style>(@font-face[\s\S]*?)<\/style>/)[1].replace(/ur
 const plans = [...index.matchAll(/<div class="pc[^"]*">(?:<em>[^<]*<\/em>)?<b>([^<]+)<\/b><i>([^<]+)<\/i>/g)].map((m) => ({ name: m[1], price: m[2] }));
 if (plans.length !== 3) throw new Error('nenašli sa 3 balíky v index.html');
 
+// ---------- GEO: štruktúrované údaje (JSON-LD) ----------
+// Ceny a texty sa berú z index.html (tam je pravda, rovnako ako tabuľka balíkov), nič sa nepíše ručne.
+const plain = (h) => h.replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const planTot = [...index.matchAll(/<div class="plan[^"]*"><div class="n"[^>]*>(Start|Pro|Max)[\s\S]*?<div class="tot"[^>]*>(.*?)<\/div>/g)].map((m) => ({ name: m[1], tot: plain(m[2]) }));
+if (planTot.length !== 3) throw new Error('nenašli sa 3 bloky balíkov (.plan s .tot) v index.html');
+const priceNum = (t) => { const m = t.match(/(\d+),(\d\d)\s*€/); if (!m) throw new Error('cena balíka sa nedá prečítať: ' + t); return `${m[1]}.${m[2]}`; };
+const ORG = { '@type': 'Organization', '@id': 'https://yanify.com/#organization', name: 'Yanify', url: 'https://yanify.com/', logo: 'https://yanify.com/mark.webp',
+  description: 'Yanify postaví firemný web za pár minút a potom sa o neho stará AI: píše príspevky a články, pripravuje výzvy na úhradu a odpovede na e-maily. Služba pre malé a stredné firmy.',
+  email: 'nikol@netovapomoc.sk',
+  parentOrganization: { '@type': 'Organization', name: 'Netova pomoc s. r. o.', url: 'https://netovapomoc.sk/', vatID: 'SK2121741941',
+    address: { '@type': 'PostalAddress', streetAddress: 'Karpatské námestie 7770/10A', postalCode: '831 06', addressLocality: 'Bratislava', addressCountry: 'SK' } } };
+// sameAs: doplniť až po overení konkrétnych profilov (LinkedIn, Facebook, Google Business Profile, katalógy); nevymýšľať
+const offers = (only) => plans.map((p, i) => (only && !only(i) ? null : ({ '@type': 'Offer', name: `Yanify ${p.name}`, url: 'https://yanify.com/#cennik',
+  price: priceNum(p.price), priceCurrency: 'EUR', priceSpecification: { '@type': 'UnitPriceSpecification', price: priceNum(p.price), priceCurrency: 'EUR', valueAddedTaxIncluded: false, billingDuration: 'P1M', unitCode: 'MON' },
+  description: `${p.price} bez DPH pri ročnej platbe. ${planTot[i].tot}.` }))).filter(Boolean);
+const faqLd = (pairs) => ({ '@type': 'FAQPage', mainEntity: pairs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+const ldScript = (graph) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
+const indexFaq = [...((index.match(/<section id="faq">[\s\S]*?<\/section>/) || [''])[0]).matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/g)].map((m) => [plain(m[1]), plain(m[2])]);
+if (indexFaq.length < 5) throw new Error('v index.html chýba sekcia #faq s aspoň 5 otázkami (GEO)');
+const homeLd = ldScript([ORG,
+  { '@type': 'WebSite', '@id': 'https://yanify.com/#website', url: 'https://yanify.com/', name: 'Yanify', inLanguage: 'sk', publisher: { '@id': 'https://yanify.com/#organization' } },
+  { '@type': 'Service', '@id': 'https://yanify.com/#service', name: 'Yanify', serviceType: 'Firemný web a marketing s AI', provider: { '@id': 'https://yanify.com/#organization' }, url: 'https://yanify.com/',
+    description: 'Firemný web za pár minút a AI, ktorá pripravuje príspevky, články, výzvy na úhradu, pripomienky a odpovede na e-maily. Vy ich len schválite. 14 dní zadarmo.', offers: offers() },
+  faqLd(indexFaq)]);
+
 /** Riadok tabuľky podľa názvu služby: hodnoty pre 3 balíky a stav. */
 function row(name) {
   for (const line of index.split('\n')) {
@@ -280,6 +305,11 @@ for (const id of ids) {
   if (cells.some((c) => typeof c === 'string' && /mesačne|rozhovorov/.test(c))) {
     faq.splice(2, 0, ['Aké sú limity?', plans.map((p, i) => (cells[i] === false ? null : `${p.name}: ${value(cells[i])}`)).filter(Boolean).join('; ') + '.']);
   }
+  const ld = ldScript([ORG,
+    { '@type': 'Service', '@id': `https://yanify.com/sluzby/${id}/#service`, name: s.name, serviceType: s.group, description: s.lead, url: `https://yanify.com/sluzby/${id}/`, provider: { '@id': 'https://yanify.com/#organization' },
+      offers: plans.map((p, i) => (cells[i] === false ? null : { ...offers((j) => j === i)[0], description: `${p.price} bez DPH pri ročnej platbe. ${planTot[i].tot}. Služba v balíku ${p.name}: ${plain(String(value(cells[i])))}.` })).filter(Boolean) },
+    faqLd(faq),
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Yanify', item: 'https://yanify.com/' }, { '@type': 'ListItem', position: 2, name: s.name, item: `https://yanify.com/sluzby/${id}/` }] }]);
   const out = `<!DOCTYPE html>
 <html lang="sk">
 <head>
@@ -287,6 +317,7 @@ for (const id of ids) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title${di(`${id}.title`, `${s.name} – Yanify`, 'titulok stránky: názov služby – Yanify')}>${esc(s.name)} – Yanify</title><meta name="description" content="${esc(s.short)}"${da('content', `${id}.short`, s.short, 'meta popis stránky služby (vyhľadávače)')}>
 <link rel="canonical" href="https://yanify.com/sluzby/${id}/">
+${ld}
 <link rel="icon" href="/mark.webp">
 ${langRuntime}
 <style>${fonts}</style>
@@ -366,6 +397,8 @@ for (const id of ids) {
   const name = data.services[id].row;
   next = next.replace(`<div class="pn">${name}<`, `<div class="pn"><a href="/sluzby/${id}/">${name}</a><`);
 }
+// GEO: JSON-LD úvodu (značky <!--geo--> držia vložený kus, aby sa dal prepísať)
+next = next.replace(/<!--geo-->[\s\S]*?<!--\/geo-->/, () => `<!--geo-->${homeLd}<!--/geo-->`);
 // menu „Služby“ v hlavičke a v mobilnom menu (značky <!--sl--> držia vložený kus, aby sa dal prepísať)
 next = next.replace(/<!--sl-->[\s\S]*?<!--\/sl-->/g, '').replace(/\/\*sl\*\/[\s\S]*?\/\*\/sl\*\//g, '');
 const mob = `<details class="ms"><summary>Služby</summary>${GROUPS.map(([g]) => `<b>${g}</b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}`).join('')}</details>`;
