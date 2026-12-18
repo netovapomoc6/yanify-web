@@ -20,6 +20,7 @@ const PAGES = [
   { set: 'ukazky-atelier', dir: 'atelier', file: 'index.html' },
   ...['sluzby', 'cennik', 'kontakt', 'o-nas', 'realizacie', 'rekonstrukcie'].map((p) => ({ set: 'ukazky-atelier-' + p, dir: 'atelier', file: p + '.html' })),
 ];
+const OGL = { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', pl: 'pl_PL', hu: 'hu_HU', uk: 'uk_UA', es: 'es_ES', pt: 'pt_PT', fr: 'fr_FR', it: 'it_IT', nl: 'nl_NL', ro: 'ro_RO', hr: 'hr_HR', sl: 'sl_SI', sv: 'sv_SE', da: 'da_DK', fi: 'fi_FI', no: 'nb_NO', el: 'el_GR', tr: 'tr_TR', bg: 'bg_BG', ar: 'ar_AR', ja: 'ja_JP', zh: 'zh_CN' };
 const urlOf = (c, p) => `${ORIGIN}/ukazky/${c ? c + '/' : ''}${p.dir}/${p.file === 'index.html' ? '' : p.file}`;
 
 // ---- slovenské stránky: presmerovanie + hreflang ----
@@ -79,7 +80,8 @@ async function build(p, c) {
   setMeta('meta[name=description]', desc);
   setMeta('meta[property="og:title"]', title); setMeta('meta[property="og:description"]', desc);
   setMeta('meta[name="twitter:title"]', title); setMeta('meta[name="twitter:description"]', desc);
-  setMeta('meta[property="og:locale"]', c);
+  setMeta('meta[property="og:locale"]', OGL[c] || c);
+  setMeta('meta[property="og:site_name"]', 'Yanify');
   const here = urlOf(c, p);
   setMeta('meta[property="og:url"]', here);
   const can = D.querySelector('link[rel=canonical]'); if (can) can.setAttribute('href', here);
@@ -89,8 +91,10 @@ async function build(p, c) {
   D.querySelectorAll('script[type="application/ld+json"]').forEach((s) => {
     try {
       const j = JSON.parse(s.textContent);
-      for (const g of j['@graph'] || []) {
-        if (g['@type'] === 'WebPage') { g['@id'] = here + '#page'; g.url = here; if (title) g.name = title; if (desc) g.description = desc; g.inLanguage = c; delete g.about; }
+      // FAQPage a BreadcrumbList sú len slovenské, v jazykových verziách ich vynecháme
+      j['@graph'] = (j['@graph'] || []).filter((g) => !['FAQPage', 'BreadcrumbList'].includes(g['@type']));
+      for (const g of j['@graph']) {
+        if (g['@type'] === 'WebPage') { if (g.isPartOf) g.isPartOf.name = 'Yanify'; g['@id'] = here + '#page'; g.url = here; if (title) g.name = title; if (desc) g.description = desc; g.inLanguage = c; delete g.about; }
       }
       s.textContent = JSON.stringify(j);
     } catch { /* ponechaj */ }
@@ -108,7 +112,7 @@ async function build(p, c) {
   // relatívne adresy → koreňové
   const attrs = [['link', 'href'], ['img', 'src'], ['source', 'src'], ['script', 'src'], ['video', 'src'], ['video', 'poster'], ['audio', 'src'], ['iframe', 'src'], ['a', 'href'], ['image', 'href'], ['use', 'href']];
   for (const [tag, at] of attrs) D.querySelectorAll(`${tag}[${at}]`).forEach((e) => { const v = e.getAttribute(at); const n = rewriteUrl(v, base, tag === 'a' || tag === 'use'); if (n !== v) e.setAttribute(at, n); });
-  D.querySelectorAll('[srcset]').forEach((e) => e.setAttribute('srcset', e.getAttribute('srcset').split(',').map((x) => { const [u, ...r] = x.trim().split(/\s+/); return [rewriteUrl(u, base, false), ...r].join(' '); }).join(', ')));
+  for (const at of ['srcset', 'imagesrcset']) D.querySelectorAll(`[${at}]`).forEach((e) => e.setAttribute(at, e.getAttribute(at).split(',').map((x) => { const [u, ...r] = x.trim().split(/\s+/); return [rewriteUrl(u, base, false), ...r].join(' '); }).join(', ')));
   D.querySelectorAll('style').forEach((s) => { s.textContent = rewriteCss(s.textContent, base); });
   D.querySelectorAll('[style]').forEach((e) => e.setAttribute('style', rewriteCss(e.getAttribute('style'), base)));
 
