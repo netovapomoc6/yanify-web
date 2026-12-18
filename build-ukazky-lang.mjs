@@ -119,7 +119,7 @@ async function build(p, c) {
 
   const out = `ukazky/${c}/${p.dir}/${p.file}`;
   mkdirSync(dirname(out), { recursive: true });
-  writeFileSync(out, dom.serialize().replace('OD ROKU 2007', STAMP[c] || 'OD ROKU 2007'));
+  writeFileSync(out, dom.serialize().replace('OD ROKU 2007', STAMP[c] || 'OD ROKU 2007').replace(/example\.sk/g,'example.com'));
   dom.window.close();
 }
 
