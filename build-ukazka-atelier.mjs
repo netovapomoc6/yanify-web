@@ -43,7 +43,7 @@ const btn = (href, label, cls = 'btn-acc') => `<a class="btn ${cls}" href="${hre
 const link = (href, label) => `<a class="link" href="${href}">${label}${sv('arrow')}</a>`;
 const hasSmall = (src, n) => existsSync(new URL(`img/${src}-${n}.webp`, OUT));
 const img = (src, alt, w = 1168, h = 880, extra = 'loading="lazy"') => {
-  const n = src === 'hero' ? 480 : 640;
+  const n = src === 'hero' ? 640 : 800;
   const set = w > 720 && hasSmall(src, n) ? ` srcset="img/${src}-${n}.webp ${n}w, img/${src}.webp ${w}w" sizes="${src === 'hero' ? '(min-width:1000px) 500px, min(78vw,380px)' : '(min-width:1000px) 52vw, 100vw'}"` : '';
   return `<img src="img/${src}.webp"${set} width="${w}" height="${h}" alt="${alt}" ${extra}>`;
 };
@@ -96,7 +96,6 @@ ${seoHead({ file, title, desc, body })}
 <link rel="preload" href="fonts/Fraunces_400Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Fraunces_300Light_Italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonts/InstrumentSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../fonts/InstrumentSans_600SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 </head><body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
