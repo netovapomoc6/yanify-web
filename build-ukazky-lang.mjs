@@ -21,6 +21,7 @@ const PAGES = [
   ...['sluzby', 'cennik', 'kontakt', 'o-nas', 'realizacie', 'rekonstrukcie'].map((p) => ({ set: 'ukazky-atelier-' + p, dir: 'atelier', file: p + '.html' })),
 ];
 const OGL = { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', pl: 'pl_PL', hu: 'hu_HU', uk: 'uk_UA', es: 'es_ES', pt: 'pt_PT', fr: 'fr_FR', it: 'it_IT', nl: 'nl_NL', ro: 'ro_RO', hr: 'hr_HR', sl: 'sl_SI', sv: 'sv_SE', da: 'da_DK', fi: 'fi_FI', no: 'nb_NO', el: 'el_GR', tr: 'tr_TR', bg: 'bg_BG', ar: 'ar_AR', ja: 'ja_JP', zh: 'zh_CN' };
+const STAMP = {"cs": "OD ROKU 2007", "en": "SINCE 2007", "de": "SEIT 2007", "pl": "OD 2007 ROKU", "hu": "2007 ÓTA", "uk": "З 2007 РОКУ", "es": "DESDE 2007", "pt": "DESDE 2007", "fr": "DEPUIS 2007", "it": "DAL 2007", "nl": "SINDS 2007", "ro": "DIN 2007", "hr": "OD 2007.", "sl": "OD LETA 2007", "sv": "SEDAN 2007", "da": "SIDEN 2007", "fi": "VUODESTA 2007", "no": "SIDEN 2007", "el": "ΑΠΟ ΤΟ 2007", "tr": "2007'DEN BERİ", "bg": "ОТ 2007 Г.", "ar": "منذ 2007", "ja": "2007年から", "zh": "自2007年"};  // pečiatka v SVG (mimo prekladových kľúčov)
 const urlOf = (c, p) => `${ORIGIN}/ukazky/${c ? c + '/' : ''}${p.dir}/${p.file === 'index.html' ? '' : p.file}`;
 
 // ---- slovenské stránky: presmerovanie + hreflang ----
@@ -118,7 +119,7 @@ async function build(p, c) {
 
   const out = `ukazky/${c}/${p.dir}/${p.file}`;
   mkdirSync(dirname(out), { recursive: true });
-  writeFileSync(out, dom.serialize());
+  writeFileSync(out, dom.serialize().replace('OD ROKU 2007', STAMP[c] || 'OD ROKU 2007'));
   dom.window.close();
 }
 
