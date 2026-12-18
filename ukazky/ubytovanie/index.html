@@ -95,7 +95,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stro
 
 /* hero */
 .hero{position:relative;min-height:max(100svh,680px);display:flex;flex-direction:column;color:#fff;background:var(--forest2);isolation:isolate;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2;animation:heroimg 2.4s var(--ease) both}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2;}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,20,15,.62) 0,rgba(10,20,15,.18) 26%,rgba(10,20,15,0) 55%,rgba(10,20,15,.6) 100%),linear-gradient(90deg,rgba(10,20,15,.66) 0,rgba(10,20,15,.3) 45%,rgba(10,20,15,0) 75%)}
 .hero .wrap{width:100%;flex:1;display:flex;flex-direction:column;padding-top:clamp(124px,19vh,196px);padding-bottom:clamp(20px,3.4vh,40px)}
 .hero .eyebrow{color:#fff;opacity:.92}
@@ -186,7 +186,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stro
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .gal button:hover img{transform:scale(1.05)}
 .gal .w2{grid-column:span 2}.gal .h2{grid-row:span 2}
-.gal span{position:absolute;left:12px;bottom:12px;background:rgba(22,33,28,.62);color:#fff;font-size:13px;font-weight:500;padding:5px 12px;border-radius:99px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;transform:translateY(6px);transition:.3s}
+.gal span{position:absolute;left:12px;bottom:12px;background:rgba(22,33,28,.8);color:#fff;font-size:13px;font-weight:500;padding:5px 12px;border-radius:99px;opacity:0;transform:translateY(6px);transition:.3s}
 .gal button:hover span,.gal button:focus-visible span{opacity:1;transform:none}
 @media(max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:42vw}.gal span{display:none}}
 dialog.lb{border:0;padding:0;background:rgba(12,20,16,.94);width:100vw;height:100dvh;max-width:none;max-height:none;color:#fff}
@@ -339,6 +339,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
   .js .ph[data-r] img{transform:none;opacity:1}
   .js .bars:not(.in) i::after{transform:scaleX(var(--v))}
 }
+main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:auto 800px}
 </style>
 </head>
 <body>
