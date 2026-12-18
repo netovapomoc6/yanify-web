@@ -1,7 +1,7 @@
 // Zostaví ukážkový VIACSTRÁNKOVÝ web „Lipa Atelier“ do ukazky/atelier/ (7 stránok so spoločnou hlavičkou a pätou).
 // Štruktúra stránok kopíruje kostru newo1: Domov, Služby (+ detail služby), Cenník, Realizácie, O nás, Kontakt.
 // Spustenie: node build-ukazka-atelier.mjs
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 
 const OUT = new URL('./ukazky/atelier/', import.meta.url);
 const TEL = '000 000 000';
@@ -41,11 +41,47 @@ const sv = (n) => `<svg viewBox="0 0 24 24" aria-hidden="true">${P[n].replace(/(
 const stars = `<span class="stars" aria-hidden="true">${`<svg viewBox="0 0 24 24">${P.star.replace(/(\d)\.(\d)00/g, '$1.$2')}</svg>`.repeat(5)}</span>`;
 const btn = (href, label, cls = 'btn-acc') => `<a class="btn ${cls}" href="${href}">${label}${sv('arrow')}</a>`;
 const link = (href, label) => `<a class="link" href="${href}">${label}${sv('arrow')}</a>`;
-const img = (src, alt, w = 1168, h = 880, extra = 'loading="lazy"') => `<img src="img/${src}.webp" width="${w}" height="${h}" alt="${alt}" ${extra}>`;
+const hasSmall = (src, n) => existsSync(new URL(`img/${src}-${n}.webp`, OUT));
+const img = (src, alt, w = 1168, h = 880, extra = 'loading="lazy"') => {
+  const n = src === 'hero' ? 480 : 640;
+  const set = w > 720 && hasSmall(src, n) ? ` srcset="img/${src}-${n}.webp ${n}w, img/${src}.webp ${w}w" sizes="${src === 'hero' ? '(min-width:1000px) 500px, min(78vw,380px)' : '(min-width:1000px) 52vw, 100vw'}"` : '';
+  return `<img src="img/${src}.webp"${set} width="${w}" height="${h}" alt="${alt}" ${extra}>`;
+};
 const ph = (src, alt, extra = '') => `<figure class="ph" data-r ${extra}>${img(src, alt)}</figure>`;
 
 const LOGO = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42h36"/><path d="M11 42V22L24 9l13 13v20"/><path d="M24 42V24"/><path d="M24 31c-5 0-7-3-7-7 5 0 7 3 7 7zM24 27c4 0 6-2.500 6-6-4 0-6 2.500-6 6z"/></svg>`.replace(/(\d)\.(\d)00/g, '$1.$2');
 const logo = (href = 'index.html') => `<a class="logo" href="${href}" aria-label="Lipa Atelier – úvod">${LOGO}<span>Lipa<small>ATELIER · DOMY · ZÁHRADY</small></span></a>`;
+
+
+const SITE = 'https://yanify.com/ukazky/atelier/';
+const plain = (t) => t.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
+function seoHead({ file, title, desc, body }) {
+  const url = SITE + (file === 'index.html' ? '' : file);
+  const full = `${title} | Lipa Atelier – ukážka webu od Yanify`;
+  const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+  const graph = [{
+    '@type': 'WebPage', '@id': url + '#page', url, name: full, description: desc, inLanguage: 'sk',
+    isPartOf: { '@type': 'WebSite', name: 'Yanify – ukážkové weby', url: 'https://yanify.com/' },
+    primaryImageOfPage: { '@type': 'ImageObject', url: SITE + 'nahlad.webp', width: 1200, height: 900 },
+    about: 'Ukážková šablóna webu s vymyslenou firmou, ktorú vytvorila Yanify.',
+  }];
+  if (file !== 'index.html') graph.push({ '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Domov', item: SITE },
+    { '@type': 'ListItem', position: 2, name: title, item: url }] });
+  const qa = [...body.matchAll(/<details[^>]*><summary>(.*?)<span class="pm"><\/span><\/summary><p>(.*?)<\/p><\/details>/gs)];
+  if (qa.length) graph.push({ '@type': 'FAQPage', mainEntity: qa.map((m) => ({ '@type': 'Question', name: plain(m[1]), acceptedAnswer: { '@type': 'Answer', text: plain(m[2]) } })) });
+  const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+  return `<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website"><meta property="og:locale" content="sk_SK"><meta property="og:site_name" content="Yanify – ukážky webov">
+<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}nahlad.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">${ld}</script>`;
+}
+
+const CSS = readFileSync(new URL('style.css', OUT), 'utf8')
+  .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/ ?([{};,>]) ?/g, '$1').replace(/;}/g, '}').replace(/url\(\.\.\/\.\.\//g, 'url(../../').trim();
 
 function shell({ file, title, desc, body }) {
   const nav = NAV.map(([h, l]) => `<a href="${h}"${h === file || (file === 'rekonstrukcie.html' && h === 'sluzby.html') ? ' aria-current="page"' : ''}>${l}</a>`).join('');
@@ -54,12 +90,14 @@ function shell({ file, title, desc, body }) {
 <html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title} | Lipa Atelier – ukážka webu od Yanify</title>
 <meta name="description" content="${desc}">
-<meta name="robots" content="noindex">
+${seoHead({ file, title, desc, body })}
 <meta name="theme-color" content="#0d1a13">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Fraunces_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Fraunces_300Light_Italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonts/InstrumentSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="preload" href="../../fonts/InstrumentSans_600SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<style>${CSS}</style>
 </head><body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
 <header class="hdr" id="hdr"><div class="wrap in">
@@ -78,14 +116,14 @@ ${body}
 <div class="cta"><p class="d"><a href="kontakt.html">Postavme to <em>spolu.</em></a></p>${btn('kontakt.html', 'Dohodnúť stretnutie', 'btn-cream')}</div>
 <div class="top">
 <div>${logo()}<p style="max-width:34ch">Navrhujeme a staviame rodinné domy, interiéry a záhrady. Jeden tím od prvej čiary po odovzdanie kľúčov.</p></div>
-<div><h4>Stránky</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
-<div><h4>Služby</h4><ul><li><a href="sluzby.html#novostavby">Novostavby na kľúč</a></li><li><a href="rekonstrukcie.html">Rekonštrukcie domov</a></li><li><a href="sluzby.html#interiery">Interiéry</a></li><li><a href="sluzby.html#zahrady">Záhrady a terasy</a></li></ul></div>
-<div><h4>Kontakt</h4><ul><li><a href="tel:000000000">${TEL}</a></li><li><a href="mailto:atelier@example.com">atelier@example.com</a></li><li>Lipová 12, Podhorie</li><li>Po – Pi 8:00 – 17:00</li></ul></div>
+<div><p class="fh">Stránky</p><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
+<div><p class="fh">Služby</p><ul><li><a href="sluzby.html#novostavby">Novostavby na kľúč</a></li><li><a href="rekonstrukcie.html">Rekonštrukcie domov</a></li><li><a href="sluzby.html#interiery">Interiéry</a></li><li><a href="sluzby.html#zahrady">Záhrady a terasy</a></li></ul></div>
+<div><p class="fh">Kontakt</p><ul><li><a href="tel:000000000">${TEL}</a></li><li><a href="mailto:atelier@example.com">atelier@example.com</a></li><li>Lipová 12, Podhorie</li><li>Po – Pi 8:00 – 17:00</li></ul></div>
 </div>
 <div class="bot"><span>© <span id="yr">2026</span> Lipa Atelier</span><span class="demo">Ukážka webu od <a href="https://yanify.com/" style="text-decoration:underline">Yanify</a> — nie je to skutočná firma. Názov, ceny, recenzie a kontakty sú vymyslené.</span></div>
 </div></footer>
 <div class="mbar"><div>Nezáväzná konzultácia<b>${TEL}</b></div>${btn('kontakt.html', 'Mám záujem')}</div>
-<script src="app.js?v=2" defer></script>
+<script src="app.js?v=3" defer></script>
 </body></html>
 `;
 }
@@ -169,7 +207,7 @@ const home = `<section class="hero" id="top"><div class="wrap g">
 </form>
 </div>
 <figure class="arch a" style="--i:2">
-<div class="ph"><img src="img/hero.webp" width="960" height="1440" alt="Moderný rodinný dom s dreveným obkladom pri starej lipe" fetchpriority="high"></div>
+<div class="ph">${img('hero', 'Moderný rodinný dom s dreveným obkladom pri starej lipe', 960, 1440, 'fetchpriority="high"')}</div>
 <span class="dim v" aria-hidden="true"><i>6,40 m</i></span><span class="dim h" aria-hidden="true"><i>9,20 m</i></span>
 <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="stp" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><circle cx="60" cy="60" r="59"/><text><textPath href="#stp" textLength="276">LIPA ATELIER · OD ROKU 2007 · </textPath></text><path class="lf" d="M60 76V56M60 66c-7 0-10-4-10-10 7 0 10 4 10 10zM60 60c6 0 9-3.5 9-9-6 0-9 3.5-9 9z"/></svg>
 <figcaption><b>Dom pod lipou</b><span>Novostavba · 168 m² · 2026</span></figcaption>
@@ -297,6 +335,7 @@ const PLANS = [
 const ROWS = [['Obhliadka a zameranie', 1, 1, 1], ['3D vizualizácie', 1, 1, 1], ['Rozpočet po položkách', 1, 1, 1], ['Projekt a povolenia', 0, 1, 1], ['Stavba vlastným tímom', 0, 1, 1], ['Týždenné správy s fotkami', 0, 1, 1], ['Záruka 5 rokov', 0, 1, 1], ['Nábytok na mieru', 0, 0, 1], ['Terasa a záhrada', 0, 0, 1]];
 const pricing = `${phero({ crumb: ['Cenník'], eyebrow: 'Cenník', h1: 'Cena, ktorá sa <em>nemení</em>', lead: 'Sumu poznáte pred podpisom zmluvy. Počas stavby rastie iba vtedy, keď si sami objednáte niečo navyše.', pills: [['euro', 'Platba po etapách'], ['doc', 'Rozpočet po položkách'], ['eye', 'Obhliadka zadarmo']] })}
 <section class="sec"><div class="wrap">
+<h2 class="sr">Balíky a ceny</h2>
 <div class="plans">${PLANS.map(([n, f, pre, pr, inc, tag, b], i) => `<article class="plan${tag ? ' top' : ''}" data-r style="--dl:${i * 0.08}s">${tag ? `<span class="tag">${tag}</span>` : ''}<h3>${n}</h3><p class="for">${f}</p><div class="pr"><small>${pre}</small><b>${pr}</b></div><ul class="inc">${inc.map((t) => `<li>${sv('check')}${t}</li>`).join('')}</ul>${btn('kontakt.html', 'Mám záujem', b)}</article>`).join('')}</div>
 <p data-r style="margin-top:22px;font-size:14px;color:var(--mut)">Ceny sú bez DPH a slúžia na orientáciu. Presnú cenu dostanete po obhliadke.</p>
 </div></section>
@@ -331,6 +370,7 @@ const CATS = [['*', 'Všetko'], ['domy', 'Domy'], ['interiery', 'Interiéry'], [
 const gallery = `${phero({ crumb: ['Realizácie'], eyebrow: 'Realizácie', h1: 'Stavby, pod ktoré sa <em>podpíšeme</em>', lead: 'Výber z viac ako 180 odovzdaných domov, interiérov a záhrad. Každú z nich vám po dohode s majiteľom radi ukážeme aj naživo.', pills: [['home', '182 stavieb'], ['award', '3 ocenenia za architektúru']] })}
 <section class="sec"><div class="wrap">
 <div class="filter" role="group" aria-label="Filter realizácií" data-r>${CATS.map(([f, l], i) => `<button type="button" data-f="${f}" aria-pressed="${i === 0}">${l}<sup>${f === '*' ? CASES.length : CASES.filter((c) => c[4] === f).length}</sup></button>`).join('')}</div>
+<h2 class="sr">Naše realizácie</h2>
 <div class="gal">${CASES.map(([s, t, p, y, c, cls]) => `<article class="it ${cls}" data-c="${c}" data-r><button type="button" aria-label="Zväčšiť: ${t}">${img(s, t)}</button><div><div class="row"><h3>${t}</h3><span class="yr">${y}</span></div><p>${p}</p></div></article>`).join('\n')}</div>
 </div></section>
 

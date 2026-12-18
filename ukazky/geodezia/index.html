@@ -1,12 +1,20 @@
 <!DOCTYPE html>
 <html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Meridian Geodézia | Ukážka webu od Yanify</title>
+<meta name="description" content="Meridian Geodézia: zememeračské práce, vytýčenie a zameranie pozemkov, geometrické plány a katastrálne konanie. Ukážka webu od Yanify.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://yanify.com/ukazky/geodezia/">
+<meta property="og:type" content="website"><meta property="og:locale" content="sk_SK"><meta property="og:site_name" content="Yanify – ukážky webov">
+<meta property="og:title" content="Meridian Geodézia | Ukážka webu od Yanify"><meta property="og:description" content="Meridian Geodézia: zememeračské práce, vytýčenie a zameranie pozemkov, geometrické plány a katastrálne konanie. Ukážka webu od Yanify."><meta property="og:url" content="https://yanify.com/ukazky/geodezia/">
+<meta property="og:image" content="https://yanify.com/ukazky/geodezia/nahlad.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://yanify.com/ukazky/geodezia/#page", "url": "https://yanify.com/ukazky/geodezia/", "name": "Meridian Geodézia | Ukážka webu od Yanify", "description": "Meridian Geodézia: zememeračské práce, vytýčenie a zameranie pozemkov, geometrické plány a katastrálne konanie. Ukážka webu od Yanify.", "inLanguage": "sk", "isPartOf": {"@type": "WebSite", "name": "Yanify – ukážkové weby", "url": "https://yanify.com/"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://yanify.com/ukazky/geodezia/nahlad.webp", "width": 1200, "height": 900}, "about": "Ukážková šablóna webu s vymyslenou firmou, ktorú vytvorila Yanify."}]}</script>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:IS;src:url(../../fonts/InstrumentSans_700Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:IS;src:url(../../fonts/InstrumentSans_400Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:AN;src:url(../../fonts/Anton_400Regular.woff2) format("woff2");font-display:swap}
-:root{--bg:#10131a;--bg2:#171b25;--r:#e0383e;--t:#f3f4f7;--g:#9aa1b2;--l:rgba(255,255,255,.1)}
+:root{--bg:#10131a;--bg2:#171b25;--r:#c92b31;--rt:#ff5a5f;--t:#f3f4f7;--g:#9aa1b2;--l:rgba(255,255,255,.1)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--t);font:400 18px/1.55 IS,system-ui,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
@@ -19,14 +27,14 @@ nav{display:flex;gap:28px;font-size:15px;color:var(--g)}nav a:hover{color:var(--
 .btn:hover{transform:translateY(-2px)}.btn.o{background:none;border:1px solid var(--l);box-shadow:none}
 .hero{padding:clamp(40px,7vw,96px) 0;background:radial-gradient(60% 50% at 20% 0,rgba(224,56,62,.22),transparent 70%)}
 .hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,72px);align-items:center}
-.k{color:var(--r);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.k{color:var(--rt);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
 h1{font:400 clamp(46px,7.4vw,118px)/.98 AN,Impact,sans-serif;text-transform:uppercase;margin:14px 0 20px}
-h1 em{font-style:normal;color:var(--r)}
+h1 em{font-style:normal;color:var(--rt)}
 .lead{color:var(--g);max-width:520px;font-size:clamp(17px,1.5vw,20px)}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 36px}
 .st{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .st div{background:var(--bg2);border:1px solid var(--l);border-radius:14px;padding:16px}
-.st b{display:block;font:400 clamp(26px,3vw,40px)/1 AN;color:var(--r)}.st span{font-size:13px;color:var(--g)}
+.st b{display:block;font:400 clamp(26px,3vw,40px)/1 AN;color:var(--rt)}.st span{font-size:13px;color:var(--g)}
 .ph{position:relative}.ph img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;display:block}
 .ph::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--r);border-radius:28px;z-index:-1;opacity:.6}
 section{padding:clamp(56px,8vw,120px) 0}
@@ -34,10 +42,10 @@ h2{font:400 clamp(36px,5.2vw,80px)/1.02 AN;text-transform:uppercase;margin:12px 
 .gr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .c{background:var(--bg2);border:1px solid var(--l);border-radius:20px;padding:28px;transition:border-color .2s,transform .2s}
 .c:hover{border-color:var(--r);transform:translateY(-4px)}
-.c i{font:normal 400 14px AN;color:var(--r);letter-spacing:.1em}.c h3{font-size:22px;margin:10px 0 8px}.c p{color:var(--g);font-size:16px}
+.c i{font:normal 400 14px AN;color:var(--rt);letter-spacing:.1em}.c h3{font-size:22px;margin:10px 0 8px}.c p{color:var(--g);font-size:16px}
 .stp{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .stp div{border-top:2px solid var(--r);padding-top:18px;counter-increment:s}
-.stp div::before{content:"0" counter(s);font:400 44px AN;color:var(--r)}.stp b{display:block;font-size:20px;margin:6px 0}.stp span{color:var(--g);font-size:16px}
+.stp div::before{content:"0" counter(s);font:400 44px AN;color:var(--rt)}.stp b{display:block;font-size:20px;margin:6px 0}.stp span{color:var(--g);font-size:16px}
 .end{background:var(--r);border-radius:32px;padding:clamp(32px,6vw,80px);display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
 .end h2{margin:0;max-width:700px}.end .btn{background:#fff;color:#10131a;box-shadow:none}
 footer{padding:32px 0 48px;color:var(--g);font-size:14px;border-top:1px solid var(--l)}
