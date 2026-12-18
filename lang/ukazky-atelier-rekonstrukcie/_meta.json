@@ -1,0 +1,464 @@
+{
+ "t01": {
+  "ctx": "odkaz v menu"
+ },
+ "t02": {
+  "ctx": "text sekcie"
+ },
+ "t03": {
+  "ctx": "odkaz v menu"
+ },
+ "t04": {
+  "ctx": "odkaz v menu"
+ },
+ "t05": {
+  "ctx": "odkaz v menu"
+ },
+ "t06": {
+  "ctx": "odkaz v menu"
+ },
+ "t07": {
+  "ctx": "odkaz v menu"
+ },
+ "t08": {
+  "ctx": "odkaz v menu"
+ },
+ "t09": {
+  "ctx": "tlačidlo"
+ },
+ "t10": {
+  "ctx": "odkaz v menu"
+ },
+ "t11": {
+  "ctx": "odkaz v menu"
+ },
+ "t12": {
+  "ctx": "odkaz v menu"
+ },
+ "t13": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t14": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t15": {
+  "ctx": "text sekcie"
+ },
+ "t16": {
+  "ctx": "text sekcie"
+ },
+ "t17": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t18": {
+  "ctx": "text sekcie"
+ },
+ "t19": {
+  "ctx": "text sekcie"
+ },
+ "t20": {
+  "ctx": "text sekcie"
+ },
+ "t21": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t22": {
+  "ctx": "text sekcie"
+ },
+ "t23": {
+  "ctx": "text sekcie"
+ },
+ "t24": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t25": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t26": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t27": {
+  "ctx": "text sekcie"
+ },
+ "t28": {
+  "ctx": "text sekcie"
+ },
+ "t29": {
+  "ctx": "text sekcie"
+ },
+ "t30": {
+  "ctx": "text sekcie"
+ },
+ "t31": {
+  "ctx": "text sekcie"
+ },
+ "t32": {
+  "ctx": "text sekcie"
+ },
+ "t33": {
+  "ctx": "text sekcie"
+ },
+ "t34": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t35": {
+  "ctx": "text sekcie"
+ },
+ "t36": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t37": {
+  "ctx": "text sekcie"
+ },
+ "t38": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t39": {
+  "ctx": "text sekcie"
+ },
+ "t40": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t41": {
+  "ctx": "text sekcie"
+ },
+ "t42": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t43": {
+  "ctx": "text sekcie"
+ },
+ "t44": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t45": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t46": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t47": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t48": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t49": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t50": {
+  "ctx": "text sekcie"
+ },
+ "t51": {
+  "ctx": "text sekcie"
+ },
+ "t52": {
+  "ctx": "text sekcie"
+ },
+ "t53": {
+  "ctx": "text sekcie"
+ },
+ "t54": {
+  "ctx": "text sekcie"
+ },
+ "t55": {
+  "ctx": "text sekcie"
+ },
+ "t56": {
+  "ctx": "text sekcie"
+ },
+ "t57": {
+  "ctx": "text sekcie"
+ },
+ "t58": {
+  "ctx": "text sekcie"
+ },
+ "t59": {
+  "ctx": "text sekcie"
+ },
+ "t60": {
+  "ctx": "text sekcie"
+ },
+ "t61": {
+  "ctx": "text sekcie"
+ },
+ "t62": {
+  "ctx": "text sekcie"
+ },
+ "t63": {
+  "ctx": "text sekcie"
+ },
+ "t64": {
+  "ctx": "text sekcie"
+ },
+ "t65": {
+  "ctx": "text sekcie"
+ },
+ "t66": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t67": {
+  "ctx": "text sekcie"
+ },
+ "t68": {
+  "ctx": "text sekcie"
+ },
+ "t69": {
+  "ctx": "text sekcie"
+ },
+ "t70": {
+  "ctx": "text sekcie"
+ },
+ "t71": {
+  "ctx": "text sekcie"
+ },
+ "t72": {
+  "ctx": "text sekcie"
+ },
+ "t73": {
+  "ctx": "text sekcie"
+ },
+ "t74": {
+  "ctx": "text sekcie"
+ },
+ "t75": {
+  "ctx": "text sekcie"
+ },
+ "t76": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t77": {
+  "ctx": "text sekcie"
+ },
+ "t78": {
+  "ctx": "text sekcie"
+ },
+ "t79": {
+  "ctx": "text sekcie"
+ },
+ "t80": {
+  "ctx": "text sekcie"
+ },
+ "t81": {
+  "ctx": "text sekcie"
+ },
+ "t82": {
+  "ctx": "text sekcie"
+ },
+ "t83": {
+  "ctx": "text sekcie"
+ },
+ "t84": {
+  "ctx": "text sekcie"
+ },
+ "t85": {
+  "ctx": "odkaz v menu"
+ },
+ "t86": {
+  "ctx": "text sekcie"
+ },
+ "t87": {
+  "ctx": "text sekcie"
+ },
+ "t88": {
+  "ctx": "text sekcie"
+ },
+ "t89": {
+  "ctx": "odkaz v menu"
+ },
+ "t90": {
+  "ctx": "odkaz v menu"
+ },
+ "t91": {
+  "ctx": "odkaz v menu"
+ },
+ "t92": {
+  "ctx": "odkaz v menu"
+ },
+ "t93": {
+  "ctx": "odkaz v menu"
+ },
+ "t94": {
+  "ctx": "odkaz v menu"
+ },
+ "t95": {
+  "ctx": "text sekcie"
+ },
+ "t96": {
+  "ctx": "odkaz v menu"
+ },
+ "t97": {
+  "ctx": "odkaz v menu"
+ },
+ "t98": {
+  "ctx": "odkaz v menu"
+ },
+ "t99": {
+  "ctx": "odkaz v menu"
+ },
+ "t100": {
+  "ctx": "text sekcie"
+ },
+ "t101": {
+  "ctx": "odkaz v menu"
+ },
+ "t102": {
+  "ctx": "text sekcie"
+ },
+ "t103": {
+  "ctx": "text sekcie"
+ },
+ "t104": {
+  "ctx": "odkaz v menu"
+ },
+ "t105": {
+  "ctx": "päta stránky"
+ },
+ "t106": {
+  "ctx": "alt text fotografie"
+ },
+ "t107": {
+  "ctx": "alt text fotografie"
+ },
+ "t108": {
+  "ctx": "alt text fotografie"
+ },
+ "t109": {
+  "ctx": "alt text fotografie"
+ },
+ "t110": {
+  "ctx": "alt text fotografie"
+ },
+ "t111": {
+  "ctx": "alt text fotografie"
+ },
+ "t112": {
+  "ctx": "alt text fotografie"
+ },
+ "t113": {
+  "ctx": "alt text fotografie"
+ },
+ "t114": {
+  "ctx": "alt text fotografie"
+ },
+ "t115": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "keep": [
+   "Lipa"
+  ]
+ },
+ "t116": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t117": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t118": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t119": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t120": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t121": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t122": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t123": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t124": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t125": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t126": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t127": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t128": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t129": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t130": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t131": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t132": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t133": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t134": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "keep": [
+   "Lipa"
+  ]
+ },
+ "t135": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "keep": [
+   "Lipa"
+  ]
+ },
+ "t136": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t137": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t138": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t139": {
+  "ctx": "aria-label",
+  "keep": [
+   "Lipa"
+  ]
+ },
+ "t140": {
+  "ctx": "aria-label"
+ },
+ "t141": {
+  "ctx": "aria-label"
+ },
+ "t142": {
+  "ctx": "aria-label"
+ },
+ "t143": {
+  "ctx": "aria-label"
+ },
+ "t144": {
+  "ctx": "aria-label"
+ },
+ "t145": {
+  "ctx": "aria-label"
+ },
+ "t146": {
+  "ctx": "aria-label",
+  "keep": [
+   "Lipa"
+  ]
+ },
+ "meta.title": {
+  "ctx": "titulok stránky v prehliadači",
+  "keep": [
+   "Lipa"
+  ]
+ },
+ "meta.desc": {
+  "ctx": "popis stránky pre vyhľadávače"
+ }
+}
