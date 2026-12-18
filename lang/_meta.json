@@ -305,6 +305,15 @@
  "ukazky.11": {
   "ctx": "a"
  },
+ "ukazky.14": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.15": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.16": {
+  "ctx": "a"
+ },
  "ukazky.12": {
   "ctx": "button [aria-label]"
  },
