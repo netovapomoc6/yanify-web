@@ -142,7 +142,7 @@ form.ask input::placeholder{color:#5b706b}
 .shd{padding:0 var(--gut);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,64px)}
 .shd h2{font-size:clamp(48px,8vw,140px)}
 .shd p{max-width:440px;color:var(--g);font-size:19px}
-.rail{display:flex;gap:clamp(16px,2vw,32px);padding:0 var(--gut);width:max-content;transform:translateX(var(--dx,0px));will-change:transform}
+.rail{display:flex;gap:clamp(16px,2vw,32px);padding:0 var(--gut);width:max-content;transform:translateX(calc(6vw - clamp(0,(var(--p) - .1)/.8,1)*var(--t,0px) + var(--dx,0px)));will-change:transform}
 .demo{width:clamp(280px,29vw,560px);flex:none}
 @media(min-width:821px){.rail{cursor:grab;user-select:none;touch-action:pan-y}.rail.drag{cursor:grabbing}}
 .rnav{display:flex;justify-content:flex-end;gap:8px;padding:18px var(--gut) 0}
@@ -819,7 +819,8 @@ document.getElementById('ask').addEventListener('submit',e=>{
   var s=document.getElementById('ukazky'),r=s&&s.querySelector('.rail');if(!r)return;
   var btn=s.querySelectorAll('.rnav button'),dx=0,x0=null,d0=0;
   function wide(){return innerWidth>820}
-  function base(){var p=parseFloat(getComputedStyle(r).getPropertyValue('--p'))||0;return 0}
+  function fit(){r.style.setProperty('--t',Math.max(0,r.offsetWidth-document.documentElement.clientWidth+innerWidth*.06)+'px')}
+  function base(){var p=parseFloat(getComputedStyle(r).getPropertyValue('--p'))||0,t=parseFloat(r.style.getPropertyValue('--t'))||0;return innerWidth*.06-Math.max(0,Math.min(1,(p-.1)/.8))*t}
   function set(v){
     var W=document.documentElement.clientWidth,b=base(),min=Math.min(0,W-r.offsetWidth),
         lo=Math.min(min-b,0),hi=Math.max(-b,0);
@@ -843,8 +844,10 @@ document.getElementById('ask').addEventListener('submit',e=>{
     set(dx+Number(b.dataset.d)*r.querySelector('.demo').offsetWidth);
     setTimeout(function(){r.style.transition=''},470);
   })});
-  addEventListener('scroll',function(){if(wide()&&x0===null)requestAnimationFrame(function(){requestAnimationFrame(function(){set(dx)})})},{passive:true});
-  addEventListener('resize',function(){if(wide())set(dx);else{dx=0;r.style.removeProperty('--dx')}});
+  var vis=false;function tick(){if(!vis)return;if(wide()&&x0===null)set(dx);requestAnimationFrame(tick)}
+  if('IntersectionObserver'in window)new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!vis){vis=true;requestAnimationFrame(tick)}else vis=v}).observe(s);
+  addEventListener('resize',function(){if(wide()){fit();set(dx)}else{dx=0;r.style.removeProperty('--dx')}});
+  fit();if(document.fonts)document.fonts.ready.then(fit);addEventListener('load',function(){fit();if(wide())set(dx)});
   if(wide())set(0);
 })();
 </script>
