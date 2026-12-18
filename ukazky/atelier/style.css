@@ -623,3 +623,5 @@ dialog.lb .x{top:20px;right:20px}dialog.lb .p{left:20px;top:50%;margin-top:-26px
 @media(prefers-reduced-motion:reduce){.bp .ln>*{stroke-dashoffset:0}.js .sched li:not(.in) .trk i{transform:none}}
 
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:auto 800px}
