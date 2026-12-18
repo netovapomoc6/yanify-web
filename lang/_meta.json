@@ -285,7 +285,7 @@
   "ctx": "img [alt]"
  },
  "ukazky.5": {
-  "ctx": "div"
+  "ctx": "a"
  },
  "ukazky.6": {
   "ctx": "a [aria-label]"
@@ -294,7 +294,7 @@
   "ctx": "img [alt]"
  },
  "ukazky.8": {
-  "ctx": "div"
+  "ctx": "a"
  },
  "ukazky.9": {
   "ctx": "a [aria-label]"
@@ -303,7 +303,7 @@
   "ctx": "img [alt]"
  },
  "ukazky.11": {
-  "ctx": "div"
+  "ctx": "a"
  },
  "ukazky.12": {
   "ctx": "button [aria-label]"
