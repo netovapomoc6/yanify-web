@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="sk">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script>/*yl*/(function(){try{var v=localStorage.getItem('aiwebplus.lang');if(!/^[a-z]{2}$/.test(v)||v==='sk'||'cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' ').indexOf(v)<0)return;location.replace('/ukazky/'+v+'/'+location.pathname.replace(/^\/ukazky\//,'')+location.search+location.hash)}catch(e){}})()</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vila Borievka — ubytovanie v horách pre 6 hostí | Ukážka webu od Yanify</title>
 <meta name="description" content="Ukážková šablóna webu pre ubytovanie: horská vila s tromi spálňami, krbom a záhradou. Vymyslený podnik, web vytvorila Yanify.">
@@ -341,7 +341,7 @@ details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
 }
 main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:auto 800px}.cvoff main>section{content-visibility:visible!important}
 </style>
-</head>
+<!--hl--><link rel="alternate" hreflang="sk" href="https://yanify.com/ukazky/ubytovanie/"><link rel="alternate" hreflang="x-default" href="https://yanify.com/ukazky/ubytovanie/"><link rel="alternate" hreflang="cs" href="https://yanify.com/ukazky/cs/ubytovanie/"><link rel="alternate" hreflang="en" href="https://yanify.com/ukazky/en/ubytovanie/"><link rel="alternate" hreflang="de" href="https://yanify.com/ukazky/de/ubytovanie/"><link rel="alternate" hreflang="pl" href="https://yanify.com/ukazky/pl/ubytovanie/"><link rel="alternate" hreflang="hu" href="https://yanify.com/ukazky/hu/ubytovanie/"><link rel="alternate" hreflang="uk" href="https://yanify.com/ukazky/uk/ubytovanie/"><link rel="alternate" hreflang="es" href="https://yanify.com/ukazky/es/ubytovanie/"><link rel="alternate" hreflang="pt" href="https://yanify.com/ukazky/pt/ubytovanie/"><link rel="alternate" hreflang="fr" href="https://yanify.com/ukazky/fr/ubytovanie/"><link rel="alternate" hreflang="it" href="https://yanify.com/ukazky/it/ubytovanie/"><link rel="alternate" hreflang="nl" href="https://yanify.com/ukazky/nl/ubytovanie/"><link rel="alternate" hreflang="ro" href="https://yanify.com/ukazky/ro/ubytovanie/"><link rel="alternate" hreflang="hr" href="https://yanify.com/ukazky/hr/ubytovanie/"><link rel="alternate" hreflang="sl" href="https://yanify.com/ukazky/sl/ubytovanie/"><link rel="alternate" hreflang="sv" href="https://yanify.com/ukazky/sv/ubytovanie/"><link rel="alternate" hreflang="da" href="https://yanify.com/ukazky/da/ubytovanie/"><link rel="alternate" hreflang="fi" href="https://yanify.com/ukazky/fi/ubytovanie/"><link rel="alternate" hreflang="no" href="https://yanify.com/ukazky/no/ubytovanie/"><link rel="alternate" hreflang="el" href="https://yanify.com/ukazky/el/ubytovanie/"><link rel="alternate" hreflang="tr" href="https://yanify.com/ukazky/tr/ubytovanie/"><link rel="alternate" hreflang="bg" href="https://yanify.com/ukazky/bg/ubytovanie/"><link rel="alternate" hreflang="ar" href="https://yanify.com/ukazky/ar/ubytovanie/"><link rel="alternate" hreflang="ja" href="https://yanify.com/ukazky/ja/ubytovanie/"><link rel="alternate" hreflang="zh" href="https://yanify.com/ukazky/zh/ubytovanie/"><!--/hl--></head>
 <body><script>window.yT=function(k,f){var d=window.yanifyD;return d&&d[k]!=null?d[k]:f}</script>
 <a class="skip" href="#obsah" data-i18n="t01">Preskočiť na obsah</a>
 
@@ -809,11 +809,5 @@ main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:au
   lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')lshow(gi-1);if(e.key==='ArrowRight')lshow(gi+1)});
 })();
 </script>
-<script>(function(){var K='aiwebplus.lang',D=document,H=D.documentElement,L='cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' '),c='sk';try{var v=localStorage.getItem(K);c=/^[a-z]{2}$/.test(v)?v:(navigator.language||'sk').slice(0,2).toLowerCase()}catch(e){}if(c==='nb'||c==='nn')c='no';if(c==='sk'||L.indexOf(c)<0)return;
-var hs=D.createElement('style');hs.textContent='body{display:none}';D.head.appendChild(hs);var show=function(){hs.remove()};setTimeout(show,2500);
-fetch('/lang/ukazky-ubytovanie/'+c+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){window.yanifyD=d;var run=function(){D.querySelectorAll('[data-i18n]').forEach(function(e){var t=d[e.getAttribute('data-i18n')];if(t!=null)e.innerHTML=t});
-D.querySelectorAll('[data-i18n-tn]').forEach(function(e){var ks=e.getAttribute('data-i18n-tn').split(','),i=0,ns=[].filter.call(e.childNodes,function(n){return n.nodeType===3&&/\p{L}{3,}/u.test(n.data)&&!/^[\d\s.,+€%\/:–-]+$/.test(n.data.trim())});ns.forEach(function(n){var t=d[ks[i++]];if(t==null)return;var x=D.createElement('i');x.innerHTML=t;n.data=n.data.match(/^\s*/)[0]+x.textContent+n.data.match(/\s*$/)[0]})});
-D.querySelectorAll('[data-i18n-attr]').forEach(function(e){e.getAttribute('data-i18n-attr').split(',').forEach(function(p){var q=p.split(':'),t=d[q[1]];if(t!=null)e.setAttribute(q[0],t)})});
-if(d['meta.title'])D.title=d['meta.title'];var m=D.querySelector('meta[name=description]');if(m&&d['meta.desc'])m.setAttribute('content',d['meta.desc']);H.lang=c;if(c==='ar')H.dir='rtl';if(window.yanifySay)window.yanifySay();if(window.yanifyRe)window.yanifyRe();show()};
-D.readyState==='loading'?D.addEventListener('DOMContentLoaded',run):run()}).catch(show)})()</script></body>
+</body>
 </html>

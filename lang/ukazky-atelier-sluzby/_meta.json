@@ -432,7 +432,8 @@
   "ctx": "titulok stránky v prehliadači",
   "keep": [
    "Lipa"
-  ]
+  ],
+  "note": "Browser tab title: TRANSLATE the descriptive words (page name, business type) into the target language; only the invented firm name stays unchanged. The result must differ from the Slovak source."
  },
  "meta.desc": {
   "ctx": "popis stránky pre vyhľadávače"

@@ -1,0 +1,812 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ヴィラ Borievka — 6名様の山の宿 | Yanifyのウェブサイト例</title>
+<meta name="description" content="宿泊施設向けウェブサイトのサンプルテンプレート：三つの寝室、暖炉、庭を備えた山のヴィラ。架空の事業者で、ウェブサイトはYanifyが作成しました。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://yanify.com/ukazky/ja/ubytovanie/">
+<meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="Yanify">
+<meta property="og:title" content="ヴィラ Borievka — 6名様の山の宿 | Yanifyのウェブサイト例"><meta property="og:description" content="宿泊施設向けウェブサイトのサンプルテンプレート：三つの寝室、暖炉、庭を備えた山のヴィラ。架空の事業者で、ウェブサイトはYanifyが作成しました。"><meta property="og:url" content="https://yanify.com/ukazky/ja/ubytovanie/">
+<meta property="og:image" content="https://yanify.com/ukazky/ubytovanie/nahlad.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://yanify.com/ukazky/ja/ubytovanie/#page","url":"https://yanify.com/ukazky/ja/ubytovanie/","name":"ヴィラ Borievka — 6名様の山の宿 | Yanifyのウェブサイト例","description":"宿泊施設向けウェブサイトのサンプルテンプレート：三つの寝室、暖炉、庭を備えた山のヴィラ。架空の事業者で、ウェブサイトはYanifyが作成しました。","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"Yanify","url":"https://yanify.com/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://yanify.com/ukazky/ubytovanie/nahlad.webp","width":1200,"height":900}}]}</script>
+<meta name="theme-color" content="#1e3a2f">
+<link rel="icon" href="/ukazky/ubytovanie/logo.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/ukazky/ubytovanie/img/hero.webp" imagesrcset="/ukazky/ubytovanie/img/hero-m.webp 900w, /ukazky/ubytovanie/img/hero.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/InstrumentSans_500Medium.woff2" crossorigin="">
+<script>(function(r,d){r.classList.add('js');if(location.hash)r.classList.add('cvoff');d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a)r.classList.add('cvoff')},true)})(document.documentElement,document)</script>
+<style>
+@font-face{font-family:IS;src:url(/fonts/InstrumentSans_400Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:IS;src:url(/fonts/InstrumentSans_500Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:IS;src:url(/fonts/InstrumentSans_600SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --bg:#f5f1e8;--paper:#fffdf8;--sand:#e9e1d1;--ink:#16211c;--mut:#5c6a62;
+  --forest:#1e3a2f;--forest2:#162b23;--moss:#8fa58f;--acc:#c4703d;--acc2:#a95a2c;
+  --line:rgba(22,33,28,.13);--linew:rgba(255,255,255,.18);
+  --r:22px;--rs:14px;--gut:clamp(20px,5vw,72px);--sec:clamp(84px,11vw,168px);
+  --f:IS,"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1)
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{padding-inline:var(--gut);max-width:1560px;margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:99px;z-index:200}
+.skip:focus{left:12px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* typografia */
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.h2{font-size:clamp(38px,6.2vw,96px);line-height:1;letter-spacing:-.035em;font-weight:500;text-wrap:balance}
+.h3{font-size:clamp(22px,2vw,28px);line-height:1.15;letter-spacing:-.02em;font-weight:500}
+.lead{font-size:clamp(18px,1.5vw,22px);line-height:1.55;color:var(--mut);max-width:56ch}
+.sec{padding-block:var(--sec)}
+.head{display:grid;gap:22px;margin-bottom:clamp(36px,5vw,72px)}
+@media(min-width:900px){.head.split{grid-template-columns:1.25fr .75fr;align-items:end;gap:48px}.head.split .lead{justify-self:end}}
+
+/* tlačidlá */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 24px;border-radius:99px;border:1px solid transparent;font-weight:600;font-size:15px;letter-spacing:.01em;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease);white-space:nowrap}
+.btn svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn:active{transform:scale(.98)}
+.btn-acc{background:var(--acc2);color:#fff}.btn-acc:hover{background:#8f4a22}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:var(--forest)}
+.btn-line{border-color:var(--line)}.btn-line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn-sm{height:42px;padding:0 20px;font-size:14px}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;border-bottom:1px solid currentColor;padding-bottom:3px}
+.link svg{width:16px;height:16px;transition:transform .3s var(--ease)}.link:hover svg{transform:translateX(4px)}
+
+/* hlavička */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:100;color:#fff;transition:background .35s,color .35s,box-shadow .35s,transform .4s var(--ease)}
+.hdr .in{display:flex;align-items:center;gap:28px;height:84px;transition:height .35s var(--ease)}
+.hdr:not(.sc){background:linear-gradient(rgba(14,26,21,.62),rgba(14,26,21,0))}
+.hdr.sc{background:rgba(245,241,232,.86);color:var(--ink);-webkit-backdrop-filter:saturate(1.4) blur(18px);backdrop-filter:saturate(1.4) blur(18px);box-shadow:0 1px 0 var(--line)}
+.hdr.sc .in{height:68px}
+.logo{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-right:auto}
+.logo svg{width:38px;height:38px}
+.logo small{display:block;font-size:10.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;opacity:.72;margin-top:1px}
+.logo span{line-height:1.1}
+.nav{display:flex;gap:6px}
+.nav a{padding:9px 14px;border-radius:99px;font-size:15px;font-weight:500;transition:background .25s}
+.nav a:hover{background:rgba(255,255,255,.16)}.hdr.sc .nav a:hover{background:rgba(22,33,28,.07)}
+.tel{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px}
+.tel svg{width:18px;height:18px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid currentColor;background:none;cursor:pointer;position:relative;opacity:.95}
+.burger i{position:absolute;left:13px;right:13px;height:1.5px;background:currentColor;transition:transform .35s var(--ease),top .35s var(--ease)}
+.burger i:first-child{top:18px}.burger i:last-child{top:26px}
+.mo .burger i:first-child{top:22px;transform:rotate(45deg)}.mo .burger i:last-child{top:22px;transform:rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:90;background:var(--forest2);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:110px var(--gut) 36px;visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}
+.mo .mnav{visibility:visible;opacity:1}
+.mnav a.big{display:flex;justify-content:space-between;align-items:baseline;font-size:clamp(34px,10vw,52px);letter-spacing:-.03em;font-weight:500;line-height:1.25;border-bottom:1px solid var(--linew);padding:8px 0}
+.mnav a.big small{font-size:13px;letter-spacing:.1em;opacity:.5}
+.mnav .foot{display:grid;gap:14px;font-size:16px}
+.mo .hdr{color:#fff;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+@media(max-width:1060px){.nav,.hdr .tel{display:none}.burger{display:block}.hdr .in{gap:12px;height:72px}}
+@media(max-width:420px){.hdr .btn{padding:0 16px}.logo small{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:max(100svh,680px);display:flex;flex-direction:column;color:#fff;background:var(--forest2);isolation:isolate;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2;}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,20,15,.62) 0,rgba(10,20,15,.18) 26%,rgba(10,20,15,0) 55%,rgba(10,20,15,.6) 100%),linear-gradient(90deg,rgba(10,20,15,.66) 0,rgba(10,20,15,.3) 45%,rgba(10,20,15,0) 75%)}
+.hero .wrap{width:100%;flex:1;display:flex;flex-direction:column;padding-top:clamp(124px,19vh,196px);padding-bottom:clamp(20px,3.4vh,40px)}
+.hero .eyebrow{color:#fff;opacity:.92}
+.hero h1{font-size:clamp(44px,7.4vw,112px);line-height:.98;letter-spacing:-.04em;font-weight:500;margin-top:22px;max-width:12.5em;text-wrap:balance}
+.hero p.sub{font-size:clamp(17px,1.45vw,21px);line-height:1.55;max-width:34em;margin-top:24px;color:rgba(255,255,255,.9)}
+.hero .acts{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:30px}
+.hero .link{color:#fff}
+.rate{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500}
+.stars{display:inline-flex;gap:2px;color:#f2c46b}.stars svg{width:15px;height:15px;fill:currentColor}
+.hero .a{animation:up .9s var(--ease) both;animation-delay:calc(var(--i)*.09s + .15s)}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes heroimg{from{transform:scale(1.08)}to{transform:none}}
+
+/* rezervačná lišta */
+.book{margin-top:auto;padding-top:36px}
+.bar{display:grid;grid-template-columns:1fr 1fr 1fr auto;align-items:stretch;gap:0;background:rgba(255,253,248,.96);color:var(--ink);border-radius:var(--r);padding:8px;max-width:940px;box-shadow:0 24px 60px -24px rgba(0,0,0,.55)}
+.fld{position:relative;display:grid;gap:1px;padding:10px 20px;border-radius:var(--rs);transition:background .2s}
+.fld+.fld::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:1px;background:var(--line)}
+.fld:hover,.fld:focus-within{background:rgba(22,33,28,.05)}
+.fld label{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.fld input,.fld select{border:0;background:none;padding:2px 0;font-size:16px;font-weight:500;width:100%;min-width:0;outline:0;appearance:none;-webkit-appearance:none;height:28px;cursor:pointer}
+.bar .btn{height:auto;min-height:56px;border-radius:var(--rs);padding:0 28px;margin-left:8px}
+.bar-note{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:13.5px;color:rgba(255,255,255,.86)}
+.bar-note span{display:inline-flex;align-items:center;gap:7px}.bar-note svg{width:15px;height:15px}
+@media(max-width:820px){
+  .bar{grid-template-columns:1fr 1fr;padding:6px}
+  .fld{padding:9px 14px}
+  .fld:nth-child(3)::before{display:none}
+  .fld:nth-child(3){border-top:1px solid var(--line);border-radius:0 0 0 var(--rs)}
+  .bar .btn{margin:6px 0 0 6px;min-height:50px;padding:0 18px}
+  .bar-note{display:none}
+  .book{padding-top:28px}
+}
+
+/* fakty */
+.facts{border-bottom:1px solid var(--line)}
+.facts ul{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{padding:clamp(22px,3vw,40px) 0;display:grid;gap:4px}
+.facts li+li{border-left:1px solid var(--line);padding-left:clamp(16px,3vw,40px)}
+.facts b{font-size:clamp(34px,4.6vw,68px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.facts span{font-size:14.5px;color:var(--mut)}
+@media(max-width:700px){.facts ul{grid-template-columns:1fr 1fr}.facts li:nth-child(3){border-left:0;padding-left:0}.facts li:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* o vile */
+.about{display:grid;gap:clamp(36px,5vw,80px)}
+.about .big{font-size:clamp(26px,3.5vw,54px);line-height:1.14;letter-spacing:-.03em;font-weight:500;text-wrap:pretty}
+.about .big em{font-style:normal;color:var(--moss)}
+.about .cols{display:grid;gap:22px;color:var(--mut);margin-top:28px;max-width:62ch}
+.duo{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(12px,2vw,28px);align-items:end}
+.ph{overflow:hidden;border-radius:var(--r);background:var(--sand);position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.duo .ph:first-child{aspect-ratio:4/3}.duo .ph:last-child{aspect-ratio:3/4;margin-bottom:clamp(24px,5vw,80px)}
+@media(min-width:1000px){.about{grid-template-columns:.95fr 1.05fr;align-items:center}}
+
+/* izby */
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.8vw,28px)}
+.room .ph{aspect-ratio:4/5}
+.room:hover .ph img{transform:scale(1.045)}
+.chip{position:absolute;left:14px;top:14px;background:rgba(255,253,248,.94);color:var(--ink);font-size:13px;font-weight:600;padding:7px 13px;border-radius:99px;display:inline-flex;gap:7px;align-items:center}
+.chip svg{width:15px;height:15px}
+.room h3{margin-top:20px}
+.room p{color:var(--mut);margin-top:6px;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags li{font-size:13.5px;font-weight:500;border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+@media(max-width:860px){
+  .rooms{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);scroll-padding-inline:var(--gut);scrollbar-width:none;padding-bottom:6px}
+  .rooms::-webkit-scrollbar{display:none}.room{scroll-snap-align:start}
+}
+
+/* vybavenie */
+.dark{background:var(--forest);color:#f3efe4}
+.dark .eyebrow{color:#e0a274}.dark .lead{color:rgba(243,239,228,.72)}
+.am{display:grid;gap:clamp(36px,5vw,72px)}
+.am-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--linew);border:1px solid var(--linew);border-radius:var(--r);overflow:hidden}
+.am-grid li{background:var(--forest);padding:clamp(20px,2.4vw,34px);display:grid;gap:10px;align-content:start;transition:background .3s}
+.am-grid li:hover{background:#234436}
+.am-grid svg.i{width:28px;height:28px;color:#e0a274;margin-bottom:8px}
+.am-grid b{font-size:19px;font-weight:500;letter-spacing:-.01em}
+.am-grid span{font-size:15px;line-height:1.5;color:rgba(243,239,228,.68)}
+@media(min-width:1000px){.am{grid-template-columns:.8fr 1.2fr;align-items:start}.am .stick{position:sticky;top:120px}}
+@media(max-width:520px){.am-grid li{padding:18px 16px}.am-grid b{font-size:17px}.am-grid span{font-size:14px}}
+.am .stick .ph{aspect-ratio:4/3;margin-top:36px}
+
+/* galéria */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,19vw,300px);grid-auto-flow:dense;gap:clamp(8px,1vw,16px)}
+.gal button{all:unset;cursor:zoom-in;position:relative;overflow:hidden;border-radius:var(--r);background:var(--sand);display:block}
+.gal button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal button:hover img{transform:scale(1.05)}
+.gal .w2{grid-column:span 2}.gal .h2{grid-row:span 2}
+.gal span{position:absolute;left:12px;bottom:12px;background:rgba(22,33,28,.8);color:#fff;font-size:13px;font-weight:500;padding:5px 12px;border-radius:99px;opacity:0;transform:translateY(6px);transition:.3s}
+.gal button:hover span,.gal button:focus-visible span{opacity:1;transform:none}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:42vw}.gal span{display:none}}
+dialog.lb{border:0;padding:0;background:rgba(12,20,16,.94);width:100vw;height:100dvh;max-width:none;max-height:none;color:#fff}
+dialog.lb::backdrop{background:rgba(12,20,16,.9)}
+dialog.lb[open]{display:grid;place-items:center}
+.lb img{max-width:min(92vw,1400px);max-height:82dvh;width:auto;height:auto;border-radius:var(--rs)}
+.lb .cap{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:14px;opacity:.8}
+.rb{width:52px;height:52px;border-radius:50%;border:1px solid currentColor;background:none;display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.rb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.lb .rb{position:absolute;border-color:rgba(255,255,255,.35)}.lb .rb:hover{background:#fff;color:var(--ink)}
+.lb .x{top:20px;right:20px}.lb .p{left:20px;top:50%;margin-top:-26px}.lb .n{right:20px;top:50%;margin-top:-26px}
+@media(max-width:700px){.lb .p,.lb .n{top:auto;bottom:60px;margin:0}.lb .p{left:calc(50% - 62px)}.lb .n{right:calc(50% - 62px)}.lb .cap{bottom:128px}}
+
+/* okolie */
+.near{display:grid;gap:clamp(28px,4vw,64px)}
+.near-stage{display:none}
+.near-list li{border-top:1px solid var(--line)}
+.near-list li:last-child{border-bottom:1px solid var(--line)}
+.near-list a{display:grid;grid-template-columns:auto 1fr auto;gap:6px 18px;align-items:baseline;padding:clamp(20px,2.4vw,32px) 0;transition:padding .35s var(--ease)}
+.near-list .no{font-size:13px;font-weight:600;color:var(--acc2);letter-spacing:.08em}
+.near-list b{font-size:clamp(24px,2.9vw,42px);font-weight:500;letter-spacing:-.03em;line-height:1.1}
+.near-list .dist{font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 12px;white-space:nowrap;align-self:center}
+.near-list p{grid-column:2/4;color:var(--mut);font-size:16px;max-width:52ch}
+.near-list .ph{grid-column:1/4;aspect-ratio:16/10;margin-top:12px}
+@media(min-width:1000px){
+  .near{grid-template-columns:1fr 1fr;align-items:start}
+  .near-stage{display:block;position:sticky;top:110px;aspect-ratio:4/4.4;border-radius:var(--r);overflow:hidden;background:var(--sand)}
+  .near-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .6s,transform 1.2s var(--ease)}
+  .near-stage img.on{opacity:1;transform:none}
+  .near-list .ph{display:none}
+  .near-list li.on a,.near-list a:hover{padding-left:14px}
+  .near-list li:not(.on) b{color:rgba(22,33,28,.45)}.near-list b{transition:color .3s}
+}
+
+/* recenzie */
+.rev{background:var(--paper);border-block:1px solid var(--line)}
+.rev-grid{display:grid;gap:clamp(36px,5vw,80px)}
+.score{display:grid;gap:14px;align-content:start}
+.score .num{font-size:clamp(96px,13vw,200px);line-height:.9;padding-bottom:.08em;letter-spacing:-.06em;font-weight:500}
+.score .num sup{font-size:.22em;letter-spacing:0;vertical-align:top;position:relative;top:.5em;margin-left:.2em;color:var(--mut);font-weight:500}
+.score .stars svg{width:22px;height:22px}.score .stars{color:var(--acc)}
+.score p{color:var(--mut);font-size:15.5px;max-width:30ch}
+.bars{display:grid;gap:9px;margin-top:10px;max-width:320px}
+.bars li{display:grid;grid-template-columns:92px 1fr 30px;gap:12px;align-items:center;font-size:13.5px;color:var(--mut)}
+.bars i{height:3px;background:var(--line);border-radius:3px;position:relative;overflow:hidden}
+.bars i::after{content:"";position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(var(--v));transition:transform 1.2s var(--ease) .2s}
+.js .bars:not(.in) i::after{transform:scaleX(0)}
+.bars b{font-weight:600;color:var(--ink);text-align:right}
+.quotes{display:grid;min-width:0}
+.q-stage{display:grid}
+.q{grid-area:1/1;display:grid;gap:clamp(22px,3vw,40px);align-content:start;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .6s var(--ease),transform .7s var(--ease),visibility .6s}
+.q.on{opacity:1;visibility:visible;transform:none}
+.q blockquote{font-size:clamp(25px,3.3vw,50px);line-height:1.16;letter-spacing:-.03em;font-weight:500;text-wrap:pretty}
+.q blockquote::before{content:"„";color:var(--acc)}.q blockquote::after{content:"“";color:var(--acc)}
+.q figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.av{width:46px;height:46px;border-radius:50%;background:var(--forest);color:#f3efe4;display:grid;place-items:center;font-weight:600;font-size:16px;flex:none}
+.q .who{display:grid;line-height:1.3}.q .who b{font-weight:600}.q .who span{font-size:14px;color:var(--mut)}
+.src{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;border:1px solid var(--line);border-radius:99px;padding:6px 13px}
+.src .stars{color:var(--acc)}.src .stars svg{width:13px;height:13px}
+.q-ctl{display:flex;align-items:center;gap:16px;margin-top:clamp(28px,4vw,52px);padding-top:22px;border-top:1px solid var(--line)}
+.q-ctl .rb:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.q-ctl .rb{border-color:var(--line)}
+.q-count{font-size:14px;font-weight:600;letter-spacing:.08em;font-variant-numeric:tabular-nums;min-width:62px}
+.q-prog{flex:1;height:2px;background:var(--line);position:relative;border-radius:2px;overflow:hidden}
+.q-prog i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(.2);transition:transform .6s var(--ease)}
+@media(min-width:1000px){.rev-grid{grid-template-columns:.72fr 1.28fr}}
+@media(max-width:560px){.src{margin-left:0}}
+
+/* pás s fotkou */
+.band{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff;isolation:isolate;overflow:hidden}
+.band>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;z-index:-2;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,20,15,.1) 30%,rgba(10,20,15,.78) 100%)}
+.band .wrap{width:100%;padding-block:clamp(40px,6vw,84px);display:grid;gap:28px}
+.band .h2{max-width:11em}
+@media(min-width:900px){.band .wrap{grid-template-columns:1fr auto;align-items:end}}
+
+/* otázky */
+.faq{display:grid;gap:clamp(32px,5vw,80px)}
+@media(min-width:1000px){.faq{grid-template-columns:.8fr 1.2fr}}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-size:clamp(19px,1.7vw,24px);font-weight:500;letter-spacing:-.015em;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);position:relative;flex:none;transition:background .3s,transform .4s var(--ease)}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:11px;right:11px;top:50%;height:1.5px;margin-top:-.75px;background:currentColor;transition:transform .4s var(--ease)}
+summary .pm::after{transform:rotate(90deg)}
+details[open] .pm{background:var(--ink);color:#fff}details[open] .pm::after{transform:none}
+details p{color:var(--mut);padding:0 56px 26px 0;max-width:62ch}
+
+/* rezervácia */
+.res{display:grid;gap:clamp(32px,5vw,72px)}
+@media(min-width:1000px){.res{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.host{display:flex;gap:16px;align-items:center;margin-top:36px;padding:14px;border:1px solid var(--linew);border-radius:var(--r)}
+.host img{width:84px;height:84px;border-radius:16px;object-fit:cover;object-position:75% 30%;flex:none}
+.host b{font-weight:500;font-size:18px;display:block}.host span{font-size:14.5px;color:rgba(243,239,228,.7)}
+.cinfo{display:grid;gap:2px;margin-top:28px}
+.cinfo a,.cinfo div{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--linew);font-size:17px}
+.cinfo svg.i{color:#e0a274}
+.form{background:var(--paper);color:var(--ink);border-radius:calc(var(--r) + 6px);padding:clamp(22px,3vw,44px);display:grid;gap:16px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label.f{display:grid;gap:7px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--mut)}
+.form input:not([type=checkbox]),.form select,.form textarea{width:100%;min-width:0;height:54px;border:1px solid var(--line);border-radius:var(--rs);background:#fff;padding:0 16px;font-size:16px;font-weight:400;color:var(--ink);transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.form textarea{height:112px;padding:14px 16px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:var(--forest);box-shadow:0 0 0 4px rgba(30,58,47,.12)}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.opt span{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border:1px solid var(--line);border-radius:99px;font-size:14.5px;font-weight:500;transition:.2s}
+.opt span svg{width:17px;height:17px}
+.opt input:checked+span{background:var(--forest);color:#fff;border-color:var(--forest)}
+.opt input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--mut);line-height:1.45}
+.agree input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--forest);flex:none}
+.form .btn{height:56px;font-size:16px;width:100%}
+.form small{font-size:13px;color:var(--mut);text-align:center}
+.thanks{display:none;text-align:center;padding:clamp(28px,5vw,64px) 8px;gap:14px;justify-items:center}
+.thanks .ok{width:64px;height:64px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center}
+.thanks .ok svg{width:28px;height:28px}
+.form.done>*:not(.thanks){display:none}.form.done .thanks{display:grid}
+@media(max-width:520px){.form .row{gap:10px}.form input:not([type=checkbox]),.form select{padding:0 12px}}
+
+/* päta */
+.ftr{background:var(--forest2);color:rgba(243,239,228,.74);padding:clamp(48px,6vw,84px) 0 28px;font-size:15px}
+.ftr .top{display:grid;gap:36px;padding-bottom:44px}
+.ftr .logo{color:#f3efe4}
+.ftr .fh{margin:0 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#f3efe4;opacity:.6}
+.ftr li{padding:4px 0}.ftr a:hover{color:#fff}
+.ftr .bot{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;border-top:1px solid var(--linew);padding-top:22px;font-size:13.5px}
+.ftr .demo{color:#f3efe4}
+@media(min-width:820px){.ftr .top{grid-template-columns:1.6fr 1fr 1fr 1fr}}
+@media(max-width:819px){.ftr{padding-bottom:104px}}
+
+/* mobilná lišta */
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:80;display:none;align-items:center;justify-content:space-between;gap:12px;background:rgba(22,33,28,.94);color:#fff;border-radius:20px;padding:10px 10px 10px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .5s var(--ease)}
+.mbar.on{transform:none}
+.mbar div{line-height:1.2;font-size:13px;color:rgba(255,255,255,.7)}.mbar b{display:block;color:#fff;font-size:17px;font-weight:600}
+@media(max-width:819px){.mbar{display:flex}}
+
+/* nábehy */
+.js [data-r]{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r].in{opacity:1;transform:none}
+.js .ph[data-r]{transform:none;transition:opacity .5s,background .5s;transition-delay:var(--d,0s)}
+.js .ph[data-r]:not(.in){background:transparent}
+.js .ph[data-r] img{transform:scale(1.12);opacity:0;transition:transform 1.6s var(--ease),opacity .9s var(--ease);transition-delay:var(--d,0s)}
+.js .ph[data-r].in img{transform:none;opacity:1}
+.room:hover .ph[data-r].in img{transform:scale(1.045)}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .js [data-r],.js .ph[data-r]{opacity:1;transform:none}
+  .js .ph[data-r] img{transform:none;opacity:1}
+  .js .bars:not(.in) i::after{transform:scaleX(var(--v))}
+}
+main>section:not(:first-child){content-visibility:auto;contain-intrinsic-size:auto 800px}.cvoff main>section{content-visibility:visible!important}
+</style>
+<!--hl--><!--/hl--><link rel="alternate" hreflang="sk" href="https://yanify.com/ukazky/ubytovanie/"><link rel="alternate" hreflang="x-default" href="https://yanify.com/ukazky/ubytovanie/"><link rel="alternate" hreflang="cs" href="https://yanify.com/ukazky/cs/ubytovanie/"><link rel="alternate" hreflang="en" href="https://yanify.com/ukazky/en/ubytovanie/"><link rel="alternate" hreflang="de" href="https://yanify.com/ukazky/de/ubytovanie/"><link rel="alternate" hreflang="pl" href="https://yanify.com/ukazky/pl/ubytovanie/"><link rel="alternate" hreflang="hu" href="https://yanify.com/ukazky/hu/ubytovanie/"><link rel="alternate" hreflang="uk" href="https://yanify.com/ukazky/uk/ubytovanie/"><link rel="alternate" hreflang="es" href="https://yanify.com/ukazky/es/ubytovanie/"><link rel="alternate" hreflang="pt" href="https://yanify.com/ukazky/pt/ubytovanie/"><link rel="alternate" hreflang="fr" href="https://yanify.com/ukazky/fr/ubytovanie/"><link rel="alternate" hreflang="it" href="https://yanify.com/ukazky/it/ubytovanie/"><link rel="alternate" hreflang="nl" href="https://yanify.com/ukazky/nl/ubytovanie/"><link rel="alternate" hreflang="ro" href="https://yanify.com/ukazky/ro/ubytovanie/"><link rel="alternate" hreflang="hr" href="https://yanify.com/ukazky/hr/ubytovanie/"><link rel="alternate" hreflang="sl" href="https://yanify.com/ukazky/sl/ubytovanie/"><link rel="alternate" hreflang="sv" href="https://yanify.com/ukazky/sv/ubytovanie/"><link rel="alternate" hreflang="da" href="https://yanify.com/ukazky/da/ubytovanie/"><link rel="alternate" hreflang="fi" href="https://yanify.com/ukazky/fi/ubytovanie/"><link rel="alternate" hreflang="no" href="https://yanify.com/ukazky/no/ubytovanie/"><link rel="alternate" hreflang="el" href="https://yanify.com/ukazky/el/ubytovanie/"><link rel="alternate" hreflang="tr" href="https://yanify.com/ukazky/tr/ubytovanie/"><link rel="alternate" hreflang="bg" href="https://yanify.com/ukazky/bg/ubytovanie/"><link rel="alternate" hreflang="ar" href="https://yanify.com/ukazky/ar/ubytovanie/"><link rel="alternate" hreflang="ja" href="https://yanify.com/ukazky/ja/ubytovanie/"><link rel="alternate" hreflang="zh" href="https://yanify.com/ukazky/zh/ubytovanie/"></head>
+<body><script>window.yanifyD={"t130":"お支払いはありません。予約は当方の確認後に確定します。","j1":"日付、お名前、メールアドレス、同意を入力してください。","j2":"メニューを閉じる","j3":"メニューを開く","j4":"写真を拡大"}</script><script>window.yT=function(k,f){var d=window.yanifyD;return d&&d[k]!=null?d[k]:f}</script>
+<a class="skip" href="#obsah" data-i18n="t01">コンテンツへスキップ</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="currentColor" opacity=".14"></rect><path d="M8 22.5 20 11l12 11.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M20 31V19m0 4.500-4-3.200M20 27l4.200-3.400M20 27.500l-4-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path><circle cx="25.600" cy="22.300" r="1.500" fill="#c4703d"></circle></symbol>
+  <symbol id="star" viewBox="0 0 20 20"><path d="m10 1.600 2.600 5.300 5.800.800-4.200 4.100 1 5.800L10 14.900l-5.200 2.700 1-5.800L1.600 7.700l5.800-.800z"></path></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="arl" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"></path></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m4 7 8 6 8-6"></path></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"></path><circle cx="12" cy="9.500" r="2.500"></circle></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"></path></symbol>
+  <symbol id="bed" viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 15h18M3 18v2m18-2v2M7 9V7a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v2"></path></symbol>
+  <symbol id="bath" viewBox="0 0 24 24"><path d="M3 12h18v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4zM6 12V6.500A2.500 2.500 0 0 1 8.500 4c1.200 0 2.200.800 2.400 2M7 19l-1 2m11-2 1 2"></path></symbol>
+  <symbol id="fire" viewBox="0 0 24 24"><path d="M12 3c.500 3.500 5 5.500 5 10.500a5 5 0 0 1-10 0c0-1.800.800-3 1.800-4 .300 1.500 1 2.300 2 2.500C10.500 9 10.800 6 12 3z"></path></symbol>
+  <symbol id="pot" viewBox="0 0 24 24"><path d="M5 10h14v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM3 10h18M9 6c0-1 1-1.500 1-3m4 3c0-1 1-1.500 1-3"></path></symbol>
+  <symbol id="wifi" viewBox="0 0 24 24"><path d="M3 9.500a13 13 0 0 1 18 0M6 13a8.500 8.500 0 0 1 12 0m-9 3.300a4.300 4.300 0 0 1 6 0"></path><circle cx="12" cy="19.300" r=".800" fill="currentColor"></circle></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="M4 16v-3.500L6 7.500A2 2 0 0 1 7.900 6h8.200A2 2 0 0 1 18 7.500l2 5V16M4 12.500h16M4 16h16v2.500M4 16v2.500"></path><circle cx="7.500" cy="14.300" r=".700" fill="currentColor"></circle><circle cx="16.500" cy="14.300" r=".700" fill="currentColor"></circle></symbol>
+  <symbol id="paw" viewBox="0 0 24 24"><circle cx="7" cy="10" r="1.800"></circle><circle cx="17" cy="10" r="1.800"></circle><circle cx="10" cy="6" r="1.800"></circle><circle cx="14" cy="6" r="1.800"></circle><path d="M12 12c-2.500 0-5 3-5 5.200 0 1.300 1 2.300 2.300 2.300 1 0 1.700-.500 2.700-.500s1.700.500 2.700.500c1.300 0 2.300-1 2.300-2.300C17 15 14.500 12 12 12z"></path></symbol>
+  <symbol id="kid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M9.500 14.500a3.500 3.500 0 0 0 5 0M9.500 10.500h.01m4.990 0h.01M12 4c-1 1-1 2.500.500 3"></path></symbol>
+  <symbol id="tree" viewBox="0 0 24 24"><path d="M12 21v-6m0 0L6 15l3.500-4.500H7.500L12 4l4.500 6.500h-2L18 15z"></path></symbol>
+  <symbol id="cup" viewBox="0 0 24 24"><path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5zM17 10h1.500a2.500 2.500 0 0 1 0 5H17M9 3v3m4-3v3"></path></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.200"></circle><path d="M3 19.500c.500-3.300 3-5 6-5s5.500 1.700 6 5M16 5.200a3.200 3.200 0 0 1 0 5.800m2 3.800c1.600.700 2.700 2.200 3 4.700"></path></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.500c0 4.300 3 7.700 7 9.500 4-1.800 7-5.200 7-9.500V6z"></path><path d="m9 12 2.200 2.200L15 10.300"></path></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="Vila Borievka – トップ" data-i18n-attr="aria-label:t221">
+      <svg aria-hidden="true"><use href="#logo"></use></svg>
+      <span data-i18n-tn="t175">Vila Borievka<small data-i18n="t02">ポドリエ</small></span>
+    </a>
+    <nav class="nav" aria-label="メインナビゲーション" data-i18n-attr="aria-label:t222">
+      <a href="#vila" data-i18n="t03">ヴィラ</a><a href="#izby" data-i18n="t04">客室</a><a href="#galeria" data-i18n="t05">ギャラリー</a><a href="#okolie" data-i18n="t06">周辺</a><a href="#recenzie" data-i18n="t07">口コミ</a><a href="#otazky" data-i18n="t08">よくある質問</a>
+    </nav>
+    <a class="tel" href="tel:000000000"><svg class="i" aria-hidden="true"><use href="#phone"></use></svg>000 000 000</a>
+    <a class="btn btn-acc btn-sm" href="#rezervacia" data-i18n="t09">予約</a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mnav" data-i18n-attr="aria-label:t223"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav aria-label="モバイルナビゲーション" data-i18n-attr="aria-label:t224">
+    <a class="big" href="#vila" data-i18n-tn="t176">ヴィラ <small>01</small></a>
+    <a class="big" href="#izby" data-i18n-tn="t177">客室 <small>02</small></a>
+    <a class="big" href="#galeria" data-i18n-tn="t178">ギャラリー <small>03</small></a>
+    <a class="big" href="#okolie" data-i18n-tn="t179">周辺 <small>04</small></a>
+    <a class="big" href="#recenzie" data-i18n-tn="t180">口コミ <small>05</small></a>
+    <a class="big" href="#rezervacia" data-i18n-tn="t181">予約 <small>06</small></a>
+  </nav>
+  <div class="foot">
+    <a href="tel:000000000">000 000 000</a>
+    <a href="mailto:info@example.sk" data-i18n="t10">info@example.sk</a>
+  </div>
+</div>
+
+<main id="obsah">
+
+<!-- HERO: text hore, malé tlačidlo, rezervačná lišta dole -->
+<section class="hero" id="top">
+  <img src="/ukazky/ubytovanie/img/hero.webp" srcset="/ukazky/ubytovanie/img/hero-m.webp 900w, /ukazky/ubytovanie/img/hero.webp 1920w" sizes="100vw" width="1920" height="1200" alt="夕暮れの庭とあずまやがあるVila Borievka" fetchpriority="high" decoding="async" data-i18n-attr="alt:t153">
+  <div class="wrap">
+    <span class="eyebrow a" style="--i:0" data-i18n="t11">山のヴィラ · 定員6名 · ポドリエ</span>
+    <h1 class="a" style="--i:1" data-i18n="t12">静けさ、眺め、そして&nbsp;あなただけの家。</h1>
+    <p class="sub a" style="--i:2" data-i18n="t13">3つの寝室、暖炉、あずまや付きの庭、そして柵のすぐ向こうに山々。ヴィラ全体をあなただけに。</p>
+    <div class="acts a" style="--i:3">
+      <a class="btn btn-acc btn-sm" href="#rezervacia" data-i18n-tn="t182">滞在を予約 <svg aria-hidden="true"><use href="#arr"></use></svg></a>
+      <a class="link" href="#vila" data-i18n="t14">ヴィラを見る</a>
+      <span class="rate" data-i18n-tn="t183"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg></span>4,9 · 128件の評価</span>
+    </div>
+
+    <div class="book a" style="--i:5">
+      <form class="bar" id="bar" aria-label="空き状況の確認" data-i18n-attr="aria-label:t225">
+        <div class="fld"><label for="b-od" data-i18n="t15">チェックイン</label><input type="date" id="b-od" name="od"></div>
+        <div class="fld"><label for="b-do" data-i18n="t16">チェックアウト</label><input type="date" id="b-do" name="do"></div>
+        <div class="fld"><label for="b-h" data-i18n="t17">人数</label>
+          <select id="b-h" name="hostia"><option data-i18n="t18">2名</option><option data-i18n="t19">3名</option><option selected="" data-i18n="t20">4名</option><option data-i18n="t21">5名</option><option data-i18n="t22">6名</option><option data-i18n="t23">6名 + 追加ベッド2</option></select></div>
+        <button class="btn btn-ink" type="submit" data-i18n="t24">空室を確認</button>
+      </form>
+      <div class="bar-note">
+        <span data-i18n-tn="t184"><svg class="i" aria-hidden="true"><use href="#check"></use></svg>ヴィラ一棟1泊240€から</span>
+        <span data-i18n-tn="t185"><svg class="i" aria-hidden="true"><use href="#check"></use></svg>24時間以内に確認</span>
+        <span data-i18n-tn="t186"><svg class="i" aria-hidden="true"><use href="#check"></use></svg>到着14日前まで無料キャンセル</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAKTY -->
+<section class="facts" aria-label="数字で見るヴィラ" data-i18n-attr="aria-label:t226">
+  <div class="wrap">
+    <ul>
+      <li data-r=""><b>6 + 2</b><span data-i18n="t25">人数と追加ベッド</span></li>
+      <li data-r="" style="--d:.08s"><b>3</b><span data-i18n="t26">2階の寝室</span></li>
+      <li data-r="" style="--d:.16s"><b>2</b><span data-i18n="t27">バスルーム、シャワーと浴槽</span></li>
+      <li data-r="" style="--d:.24s"><b>200 m</b><span data-i18n="t28">村の中心まで</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- O VILE -->
+<section class="sec" id="vila">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow" data-r="" data-i18n="t29">ヴィラについて</span>
+      <p class="big" data-r="" style="--d:.08s;margin-top:22px" data-i18n="t30">テラスでコーヒーを飲みながら一日が始まり、そして&nbsp;暖炉のそばで終わる家。<em>ほかのことはすべて後回し。</em></p>
+      <div class="cols" data-r="" style="--d:.16s">
+        <p data-i18n="t31">Vila Borievkaは2階建てです。1階には暖炉のあるリビング、8人掛けのダイニング、設備の整ったキッチンがあります。2階には静かな寝室が3つと浴槽付きのバスルームがあります。</p>
+        <p data-i18n="t32">家の周りにはあずまやとグリルがある庭があります。敷地内に直接駐車でき、村の中心までは徒歩3分です。</p>
+      </div>
+      <p data-r="" style="--d:.22s;margin-top:30px"><a class="link" href="#izby" data-i18n-tn="t187">客室を見る <svg aria-hidden="true"><use href="#arr"></use></svg></a></p>
+    </div>
+    <div class="duo">
+      <figure class="ph" data-r=""><img src="/ukazky/ubytovanie/img/jedalen.webp" srcset="/ukazky/ubytovanie/img/jedalen-800.webp 800w, /ukazky/ubytovanie/img/jedalen.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="長い木製のテーブルと暖炉があるダイニング" data-i18n-attr="alt:t154"></figure>
+      <figure class="ph" data-r="" style="--d:.15s"><img src="/ukazky/ubytovanie/img/terasa.webp" srcset="/ukazky/ubytovanie/img/terasa-800.webp 800w, /ukazky/ubytovanie/img/terasa.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="ヴィラ前の花と座席のあるテラス" data-i18n-attr="alt:t155"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- IZBY -->
+<section class="sec" id="izby" style="padding-top:0">
+  <div class="wrap">
+    <div class="head split">
+      <div><span class="eyebrow" data-r="" data-i18n="t33">客室</span><h2 class="h2" data-r="" style="--d:.08s;margin-top:18px" data-i18n="t34">3つの寝室、ひとつの安らかな眠り。</h2></div>
+      <p class="lead" data-r="" style="--d:.16s" data-i18n="t35">どの部屋にも上質なマットレス、遮光カーテン、緑の眺めがあります。寝具とタオルはご用意しています。</p>
+    </div>
+    <div class="rooms">
+      <article class="room">
+        <figure class="ph" data-r=""><img src="/ukazky/ubytovanie/img/izba-1.webp" srcset="/ukazky/ubytovanie/img/izba-1-800.webp 800w, /ukazky/ubytovanie/img/izba-1.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="2台のベッドと庭に面した窓があるLúkaの寝室" data-i18n-attr="alt:t156"><span class="chip" data-i18n-tn="t188"><svg class="i" aria-hidden="true"><use href="#bed"></use></svg>ベッド2台</span></figure>
+        <h3 class="h3" data-r="" data-i18n="t36">寝室ルカ</h3>
+        <p data-r="" data-i18n="t37">庭に面した窓、作り付けのクローゼット、朝日。</p>
+        <ul class="tags" data-r=""><li>14 m²</li><li data-i18n="t38">クローゼット</li><li data-i18n="t39">エアコン</li></ul>
+      </article>
+      <article class="room">
+        <figure class="ph" data-r="" style="--d:.1s"><img src="/ukazky/ubytovanie/img/izba-2.webp" srcset="/ukazky/ubytovanie/img/izba-2-800.webp 800w, /ukazky/ubytovanie/img/izba-2.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="2台のベッドと大きな窓があるHrebeňの寝室" data-i18n-attr="alt:t157"><span class="chip" data-i18n-tn="t189"><svg class="i" aria-hidden="true"><use href="#bed"></use></svg>ベッド2台</span></figure>
+        <h3 class="h3" data-r="" data-i18n="t40">寝室フレベニュ</h3>
+        <p data-r="" data-i18n="t41">バルコニーと山の眺めがある最大の寝室。</p>
+        <ul class="tags" data-r=""><li>18 m²</li><li data-i18n="t42">バルコニー</li><li data-i18n="t43">ベビーベッド</li></ul>
+      </article>
+      <article class="room">
+        <figure class="ph" data-r="" style="--d:.2s"><img src="/ukazky/ubytovanie/img/apartman.webp" srcset="/ukazky/ubytovanie/img/apartman-800.webp 800w, /ukazky/ubytovanie/img/apartman.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="ソファ、テレビ、ダイニングコーナーがあるリビング" data-i18n-attr="alt:t158"><span class="chip" data-i18n-tn="t190"><svg class="i" aria-hidden="true"><use href="#users"></use></svg>+ エキストラベッド2台</span></figure>
+        <h3 class="h3" data-r="" data-i18n="t44">リビング</h3>
+        <p data-r="" data-i18n="t45">ソファベッド、大型テレビ、みんなで過ごす夜のためのスペース。</p>
+        <ul class="tags" data-r=""><li>32 m²</li><li data-i18n="t46">暖炉</li><li data-i18n="t47">スマートTV</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VYBAVENIE -->
+<section class="sec dark" id="vybavenie">
+  <div class="wrap am">
+    <div class="stick">
+      <span class="eyebrow" data-r="" data-i18n="t48">設備</span>
+      <h2 class="h2" data-r="" style="--d:.08s;margin-top:18px" data-i18n="t49">すべてご用意しています。</h2>
+      <p class="lead" data-r="" style="--d:.16s;margin-top:22px" data-i18n="t50">あとは来るだけ。コーヒーメーカーから子供用椅子まで、ご自宅で当たり前のものはすべてヴィラに揃っています。</p>
+      <figure class="ph" data-r="" style="--d:.2s"><img src="/ukazky/ubytovanie/img/ranajky.webp" srcset="/ukazky/ubytovanie/img/ranajky-800.webp 800w, /ukazky/ubytovanie/img/ranajky.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="コーヒー、ジュース、クロワッサン付きのテラス朝食" data-i18n-attr="alt:t159"></figure>
+    </div>
+    <ul class="am-grid" data-r="" style="--d:.1s">
+      <li><svg class="i" aria-hidden="true"><use href="#pot"></use></svg><b data-i18n="t51">充実のキッチン</b><span data-i18n="t52">食洗機、オーブン、コンロ、冷凍庫付き冷蔵庫。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#cup"></use></svg><b data-i18n="t53">コーヒーメーカー</b><span data-i18n="t54">初日の朝用のカプセルはご用意しています。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#fire"></use></svg><b data-i18n="t55">暖炉と床暖房</b><span data-i18n="t56">薪は準備済み、家中が暖かい。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#wifi"></use></svg><b data-i18n="t57">高速Wi‑Fi</b><span data-i18n="t58">光回線300 Mb/s、快適な仕事も映画も。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#bath"></use></svg><b data-i18n="t59">2つのバスルーム</b><span data-i18n="t60">1階にシャワー、2階に浴槽、ドライヤーと洗濯機。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#kid"></use></svg><b data-i18n="t61">お子様向け</b><span data-i18n="t62">ベビーベッド、子ども椅子、階段ガード、おもちゃ。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#paw"></use></svg><b data-i18n="t63">犬も歓迎です</b><span data-i18n="t64">柵付きの庭、犬用の食器とベッド。</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#car"></use></svg><b data-i18n="t65">駐車場</b><span data-i18n="t66">敷地内に駐車スペースふたつ、無料。</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- GALÉRIA -->
+<section class="sec" id="galeria">
+  <div class="wrap">
+    <div class="head split">
+      <div><span class="eyebrow" data-r="" data-i18n="t67">ギャラリー</span><h2 class="h2" data-r="" style="--d:.08s;margin-top:18px" data-i18n="t68">中も外もご覧ください。</h2></div>
+      <p class="lead" data-r="" style="--d:.16s" data-i18n="t69">写真はクリックで拡大できます。実際のヴィラも写真と同じです。</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="w2 h2" data-r="" type="button"><img src="/ukazky/ubytovanie/img/g-krb.webp" srcset="/ukazky/ubytovanie/img/g-krb-800.webp 800w, /ukazky/ubytovanie/img/g-krb.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="夕日の中、屋外暖炉があるテラス" data-i18n-attr="alt:t160"><span data-i18n="t70">暖炉付きテラス</span></button>
+      <button data-r="" style="--d:.06s" type="button"><img src="/ukazky/ubytovanie/img/g-ranajky.webp" srcset="/ukazky/ubytovanie/img/g-ranajky-800.webp 800w, /ukazky/ubytovanie/img/g-ranajky.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="谷を望むバルコニーでの朝食" data-i18n-attr="alt:t161"><span data-i18n="t71">眺めのよい朝食</span></button>
+      <button class="h2" data-r="" style="--d:.12s" type="button"><img src="/ukazky/ubytovanie/img/g-vecer.webp" srcset="/ukazky/ubytovanie/img/g-vecer-800.webp 800w, /ukazky/ubytovanie/img/g-vecer.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="夕暮れのあずまやで夕食をとる家族" data-i18n-attr="alt:t162"><span data-i18n="t72">ガゼボでの夕べ</span></button>
+      <button data-r="" style="--d:.06s" type="button"><img src="/ukazky/ubytovanie/img/g-kupelna.webp" srcset="/ukazky/ubytovanie/img/g-kupelna-800.webp 800w, /ukazky/ubytovanie/img/g-kupelna.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="シャワーブース付きのバスルーム" data-i18n-attr="alt:t163"><span data-i18n="t73">バスルーム</span></button>
+      <button data-r="" type="button"><img src="/ukazky/ubytovanie/img/g-detail.webp" srcset="/ukazky/ubytovanie/img/g-detail-800.webp 800w, /ukazky/ubytovanie/img/g-detail.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="白いタオル付きのベッドメイク済みベッド" data-i18n-attr="alt:t164"><span data-i18n="t74">寝室のディテール</span></button>
+      <button class="w2" data-r="" style="--d:.06s" type="button"><img src="/ukazky/ubytovanie/img/g-altanok.webp" srcset="/ukazky/ubytovanie/img/g-altanok-800.webp 800w, /ukazky/ubytovanie/img/g-altanok.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="木製のあずまやがある庭" data-i18n-attr="alt:t165"><span data-i18n="t75">庭</span></button>
+      <button data-r="" style="--d:.12s" type="button"><img src="/ukazky/ubytovanie/img/g-kuchyna.webp" srcset="/ukazky/ubytovanie/img/g-kuchyna-800.webp 800w, /ukazky/ubytovanie/img/g-kuchyna.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="冷蔵庫と電子レンジがある明るいキッチン" data-i18n-attr="alt:t166"><span data-i18n="t76">キッチン</span></button>
+      <button class="w2" data-r="" type="button"><img src="/ukazky/ubytovanie/img/g-vchod.webp" srcset="/ukazky/ubytovanie/img/g-vchod-800.webp 800w, /ukazky/ubytovanie/img/g-vchod.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="バラに囲まれたヴィラの入口" data-i18n-attr="alt:t167"><span data-i18n="t77">入口</span></button>
+      <button class="w2" data-r="" style="--d:.06s" type="button"><img src="/ukazky/ubytovanie/img/g-parkovanie.webp" srcset="/ukazky/ubytovanie/img/g-parkovanie-800.webp 800w, /ukazky/ubytovanie/img/g-parkovanie.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="ヴィラ前の駐車場" data-i18n-attr="alt:t168"><span data-i18n="t78">敷地内駐車場</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- OKOLIE -->
+<section class="sec" id="okolie" style="padding-top:0">
+  <div class="wrap">
+    <div class="head split">
+      <div><span class="eyebrow" data-r="" data-i18n="t79">周辺</span><h2 class="h2" data-r="" style="--d:.08s;margin-top:18px" data-i18n="t80">門の先には山が広がります。</h2></div>
+      <p class="lead" data-r="" style="--d:.16s" data-i18n="t81">遠出なしで行ける四つのヒント。ほかの外出先を載せた地図はヴィラにあります。</p>
+    </div>
+    <div class="near">
+      <div class="near-stage" id="stage" data-r="">
+        <img class="on" src="/ukazky/ubytovanie/img/o-dedina.webp" srcset="/ukazky/ubytovanie/img/o-dedina-800.webp 800w, /ukazky/ubytovanie/img/o-dedina.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img src="/ukazky/ubytovanie/img/o-kupele.webp" srcset="/ukazky/ubytovanie/img/o-kupele-800.webp 800w, /ukazky/ubytovanie/img/o-kupele.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img src="/ukazky/ubytovanie/img/o-cyklo.webp" srcset="/ukazky/ubytovanie/img/o-cyklo-800.webp 800w, /ukazky/ubytovanie/img/o-cyklo.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+        <img src="/ukazky/ubytovanie/img/o-mapa.webp" srcset="/ukazky/ubytovanie/img/o-mapa-800.webp 800w, /ukazky/ubytovanie/img/o-mapa.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="">
+      </div>
+      <ol class="near-list" id="near">
+        <li class="on" data-r=""><a href="#rezervacia"><span class="no">01</span><b data-i18n="t82">木造家屋の村</b><span class="dist" data-i18n="t83">徒歩12分</span><p data-i18n="t84">絵が描かれた木造家屋、小さな博物館、自家製ケーキのカフェ。</p><figure class="ph"><img src="/ukazky/ubytovanie/img/o-dedina.webp" srcset="/ukazky/ubytovanie/img/o-dedina-800.webp 800w, /ukazky/ubytovanie/img/o-dedina.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="山の下に建つ絵付けされた木造家屋" data-i18n-attr="alt:t169"></figure></a></li>
+        <li data-r=""><a href="#rezervacia"><span class="no">02</span><b data-i18n="t85">温泉</b><span class="dist" data-i18n="t86">車で15分</span><p data-i18n="t87">温水の屋外プール、年中営業。</p><figure class="ph"><img src="/ukazky/ubytovanie/img/o-kupele.webp" srcset="/ukazky/ubytovanie/img/o-kupele-800.webp 800w, /ukazky/ubytovanie/img/o-kupele.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="山を望む温泉プールでくつろぐ家族" data-i18n-attr="alt:t170"></figure></a></li>
+        <li data-r=""><a href="#rezervacia"><span class="no">03</span><b data-i18n="t88">川沿いのサイクリングコース</b><span class="dist" data-i18n="t89">車で5分</span><p data-i18n="t90">子どもにもおすすめの平坦なコース。自転車は貸し出します。</p><figure class="ph"><img src="/ukazky/ubytovanie/img/o-cyklo.webp" srcset="/ukazky/ubytovanie/img/o-cyklo-800.webp 800w, /ukazky/ubytovanie/img/o-cyklo.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="川沿いを自転車で走るカップル" data-i18n-attr="alt:t171"></figure></a></li>
+        <li data-r=""><a href="#rezervacia"><span class="no">04</span><b data-i18n="t91">ハイキングと展望</b><span class="dist" data-i18n="t92">門から</span><p data-i18n="t93">標識のある遊歩道はヴィラから300 mです。地図は到着時にお渡しします。</p><figure class="ph"><img src="/ukazky/ubytovanie/img/o-mapa.webp" srcset="/ukazky/ubytovanie/img/o-mapa-800.webp 800w, /ukazky/ubytovanie/img/o-mapa.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="テーブルの上の観光地図、カメラ、コーヒー" data-i18n-attr="alt:t172"></figure></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- RECENZIE -->
+<section class="sec rev" id="recenzie">
+  <div class="wrap rev-grid">
+    <div class="score">
+      <span class="eyebrow" data-r="" data-i18n="t94">ゲストのレビュー</span>
+      <div class="num" data-r="" style="--d:.08s" aria-label="5段階中4,9" data-i18n-attr="aria-label:t227">4,9<sup>/ 5</sup></div>
+      <span class="stars" data-r="" style="--d:.14s" aria-hidden="true"><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg></span>
+      <p data-r="" style="--d:.18s" data-i18n="t95">GoogleとBookingの認証済みレビュー128件の平均。</p>
+      <ul class="bars" data-r="" style="--d:.22s">
+        <li data-i18n-tn="t191">清潔さ<i style="--v:.99"></i><b>5,0</b></li>
+        <li data-i18n-tn="t192">立地<i style="--v:.97"></i><b>4,9</b></li>
+        <li data-i18n-tn="t193">コミュニケーション<i style="--v:.98"></i><b>4,9</b></li>
+        <li data-i18n-tn="t194">快適さ<i style="--v:.95"></i><b>4,8</b></li>
+      </ul>
+    </div>
+
+    <div class="quotes" id="quotes" role="region" aria-roledescription="karusel" aria-label="ゲストのレビュー" data-r="" style="--d:.12s" data-i18n-attr="aria-label:t228">
+      <div class="q-stage" aria-live="polite">
+        <figure class="q on">
+          <blockquote data-i18n="t96">今まで泊まった中で一番素敵な貸切宿。子どもも私たちも帰りたくないほどでした。</blockquote>
+          <figcaption><span class="av" aria-hidden="true" data-i18n="t97">MK</span><span class="who"><b data-i18n="t98">モニカ K.</b><span data-i18n="t99">子ども2人の家族・2026年8月</span></span><span class="src" data-i18n-tn="t195"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg></span>5,0 · サンプルレビュー</span></figcaption>
+        </figure>
+        <figure class="q" aria-hidden="true">
+          <blockquote data-i18n="t100">暖炉、静けさ、ベッドから直接見える眺め。すべて清潔で香りよく、細部まで行き届いています。</blockquote>
+          <figcaption><span class="av" aria-hidden="true" data-i18n="t101">TH</span><span class="who"><b data-i18n="t102">トマーシュ H.</b><span data-i18n="t103">カップル・2026年10月</span></span><span class="src" data-i18n-tn="t196"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg></span>10 / 10 · サンプルレビュー</span></figcaption>
+        </figure>
+        <figure class="q" aria-hidden="true">
+          <blockquote data-i18n="t104">犬連れで行きましたが、まったく問題ありませんでした。柵付きの庭は私たちにとって最高です。</blockquote>
+          <figcaption><span class="av" aria-hidden="true" data-i18n="t105">IB</span><span class="who"><b data-i18n="t106">イヴァ B.</b><span data-i18n="t107">友人のグループ・2026年5月</span></span><span class="src" data-i18n-tn="t197"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg></span>5,0 · サンプルレビュー</span></figcaption>
+        </figure>
+        <figure class="q" aria-hidden="true">
+          <blockquote data-i18n="t108">到着案内は早く届き、わかりやすかったです。キッチンは家のものより充実しています。</blockquote>
+          <figcaption><span class="av" aria-hidden="true" data-i18n="t109">JN</span><span class="who"><b data-i18n="t110">ヤルミラ N.</b><span data-i18n="t111">家族のお祝い・2026年2月</span></span><span class="src" data-i18n-tn="t198"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg></span>9,8 / 10 · サンプルレビュー</span></figcaption>
+        </figure>
+        <figure class="q" aria-hidden="true">
+          <blockquote data-i18n="t112">中心部まで徒歩三分なのに、とても静か。もう三年続けて来ています。</blockquote>
+          <figcaption><span class="av" aria-hidden="true" data-i18n="t113">ZP</span><span class="who"><b data-i18n="t114">ゾルターン P.</b><span data-i18n="t115">常連ゲスト・2025年12月</span></span><span class="src" data-i18n-tn="t199"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg></span>5,0 · サンプルレビュー</span></figcaption>
+        </figure>
+      </div>
+      <div class="q-ctl">
+        <button class="rb" type="button" id="q-prev" aria-label="前のレビュー" data-i18n-attr="aria-label:t229"><svg aria-hidden="true"><use href="#arl"></use></svg></button>
+        <button class="rb" type="button" id="q-next" aria-label="次のレビュー" data-i18n-attr="aria-label:t230"><svg aria-hidden="true"><use href="#arr"></use></svg></button>
+        <span class="q-count" id="q-count">01 / 05</span>
+        <span class="q-prog" aria-hidden="true"><i id="q-prog"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PÁS -->
+<section class="band" aria-label="予約する" data-i18n-attr="aria-label:t231">
+  <img id="bandimg" src="/ukazky/ubytovanie/img/cta.webp" srcset="/ukazky/ubytovanie/img/cta-800.webp 800w, /ukazky/ubytovanie/img/cta.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="夕日の中、谷を望む屋外暖炉でのくつろぎ" data-i18n-attr="alt:t173">
+  <div class="wrap">
+    <h2 class="h2" data-r="" data-i18n="t116">夕べは暖炉のそばで。朝は&nbsp;眺めとともに。</h2>
+    <a class="btn btn-acc" href="#rezervacia" data-r="" style="--d:.1s" data-i18n-tn="t200">日程を選ぶ <svg aria-hidden="true"><use href="#arr"></use></svg></a>
+  </div>
+</section>
+
+<!-- OTÁZKY -->
+<section class="sec" id="otazky">
+  <div class="wrap faq">
+    <div>
+      <span class="eyebrow" data-r="" data-i18n="t117">よくある質問</span>
+      <h2 class="h2" data-r="" style="--d:.08s;margin-top:18px" data-i18n="t118">旅行前に知っておきたいこと</h2>
+    </div>
+    <div data-r="" style="--d:.12s">
+      <details open=""><summary data-i18n-tn="t201">ヴィラは何人まで宿泊できますか？<span class="pm" aria-hidden="true"></span></summary><p data-i18n="t119">ヴィラは三つの寝室に6名まで。リビングのソファベッドに追加ベッドが2台あります。</p></details>
+      <details><summary data-i18n-tn="t202">犬同伴で宿泊できますか？<span class="pm" aria-hidden="true"></span></summary><p data-i18n="t120">はい。犬は追加料金なしで歓迎します。予約時にその旨を選択してください。</p></details>
+      <details><summary data-i18n-tn="t203">駐車場はどこですか？<span class="pm" aria-hidden="true"></span></summary><p data-i18n="t121">敷地内に専用駐車スペースがふたつあります。駐車は無料です。</p></details>
+      <details><summary data-i18n-tn="t204">チェックインとチェックアウトは何時ですか？<span class="pm" aria-hidden="true"></span></summary><p data-i18n="t122">チェックインは15:00から、チェックアウトは10:00まで。前日に送る案内に従ってセルフチェックインしていただきます。</p></details>
+      <details><summary data-i18n-tn="t205">レクリエーション券は使えますか？<span class="pm" aria-hidden="true"></span></summary><p data-i18n="t123">はい。勤務先向けの請求書は滞在後に発行します。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- REZERVÁCIA -->
+<section class="sec dark" id="rezervacia">
+  <div class="wrap res">
+    <div>
+      <span class="eyebrow" data-r="" data-i18n="t124">予約</span>
+      <h2 class="h2" data-r="" style="--d:.08s;margin-top:18px" data-i18n="t125">いつお越しですか？</h2>
+      <p class="lead" data-r="" style="--d:.16s;margin-top:22px" data-i18n="t126">日程と人数をお選びください。24時間以内に空室確認と料金をお送りします。</p>
+      <div class="cinfo" data-r="" style="--d:.2s">
+        <a href="tel:000000000"><svg class="i" aria-hidden="true"><use href="#phone"></use></svg>000 000 000</a>
+        <a href="mailto:info@example.sk" data-i18n-tn="t206"><svg class="i" aria-hidden="true"><use href="#mail"></use></svg>info@example.sk</a>
+        <div data-i18n-tn="t207"><svg class="i" aria-hidden="true"><use href="#pin"></use></svg>Podhorie 12, 000 00 Podhorie</div>
+      </div>
+      <div class="host" data-r="" style="--d:.24s">
+        <img src="/ukazky/ubytovanie/img/domaca.webp" srcset="/ukazky/ubytovanie/img/domaca-800.webp 800w, /ukazky/ubytovanie/img/domaca.webp 1168w" sizes="(min-width:1000px) 50vw, 100vw" width="1168" height="880" loading="lazy" decoding="async" alt="ヴィラの入口で客を迎える女性オーナー" data-i18n-attr="alt:t174">
+        <div><b data-i18n="t127">Janaがお迎えします</b><span data-i18n="t128">ヴィラを自ら管理し、たいてい1時間以内に返信します。</span></div>
+      </div>
+    </div>
+
+    <form class="form" id="form" novalidate="" data-r="" style="--d:.12s">
+      <div class="row">
+        <label class="f" data-i18n-tn="t208">チェックイン<input type="date" name="od" id="f-od" required=""></label>
+        <label class="f" data-i18n-tn="t209">チェックアウト<input type="date" name="do" id="f-do" required=""></label>
+      </div>
+      <div class="row">
+        <label class="f" data-i18n-tn="t210">大人<select name="dospeli" id="f-h"><option>1</option><option selected="">2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <label class="f" data-i18n-tn="t211">子供<select name="deti"><option selected="">0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <div class="opts" role="group" aria-label="滞在オプション" data-i18n-attr="aria-label:t232">
+        <label class="opt"><input type="checkbox" name="pes"><span data-i18n-tn="t212"><svg class="i" aria-hidden="true"><use href="#paw"></use></svg>犬同伴で来ます</span></label>
+        <label class="opt"><input type="checkbox" name="postielka"><span data-i18n-tn="t213"><svg class="i" aria-hidden="true"><use href="#kid"></use></svg>ベビーベッド</span></label>
+        <label class="opt"><input type="checkbox" name="poukaz"><span data-i18n-tn="t214"><svg class="i" aria-hidden="true"><use href="#shield"></use></svg>レクリエーション券</span></label>
+      </div>
+      <div class="row">
+        <label class="f" data-i18n-tn="t215">氏名<input type="text" name="meno" autocomplete="name" required="" placeholder="山田 花子" data-i18n-attr="placeholder:t237"></label>
+        <label class="f" data-i18n-tn="t216">電話番号<input type="tel" name="tel" autocomplete="tel" placeholder="000 000 000"></label>
+      </div>
+      <label class="f" data-i18n-tn="t217">メールアドレス<input type="email" name="email" autocomplete="email" required="" placeholder="taro@example.jp" data-i18n-attr="placeholder:t238"></label>
+      <label class="f" data-i18n-tn="t218">備考（任意）<textarea name="sprava" placeholder="例：到着時間や特別なご要望" data-i18n-attr="placeholder:t239"></textarea></label>
+      <label class="agree"><input type="checkbox" name="suhlas" required=""><span data-i18n="t129">予約手続きのため、個人情報の処理に同意します。</span></label>
+      <button class="btn btn-acc" type="submit" data-i18n-tn="t219">仮予約を送信 <svg aria-hidden="true"><use href="#arr"></use></svg></button>
+      <small id="f-msg" role="status" data-i18n="t130">お支払いはありません。予約は当方の確認後に確定します。</small>
+      <div class="thanks" role="status" aria-live="polite">
+        <span class="ok"><svg class="i" aria-hidden="true"><use href="#check"></use></svg></span>
+        <h3 class="h3" data-i18n="t131">ありがとうございます、承りました。</h3>
+        <p style="color:var(--mut);max-width:38ch" data-i18n="t132">これはウェブサイトのデモです。フォームは何も送信していません。実際のサイトでは24時間以内に日程の確認が届きます。</p>
+        <button class="btn btn-line btn-sm" type="button" id="again" data-i18n="t133">もう一度入力</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="logo" href="#top"><svg aria-hidden="true"><use href="#logo"></use></svg><span data-i18n-tn="t220">Vila Borievka<small data-i18n="t134">ポドリエ</small></span></a>
+        <p style="margin-top:18px;max-width:34ch" data-i18n="t135">暖炉、庭、眺望を備えた6名様用の山のヴィラ。一棟まるごと貸切。</p>
+      </div>
+      <div><p class="fh" data-i18n="t136">ヴィラ</p><ul><li><a href="#vila" data-i18n="t137">ヴィラについて</a></li><li><a href="#izby" data-i18n="t138">客室</a></li><li><a href="#vybavenie" data-i18n="t139">設備</a></li><li><a href="#galeria" data-i18n="t140">ギャラリー</a></li></ul></div>
+      <div><p class="fh" data-i18n="t141">滞在</p><ul><li><a href="#okolie" data-i18n="t142">周辺</a></li><li><a href="#recenzie" data-i18n="t143">口コミ</a></li><li><a href="#otazky" data-i18n="t144">よくある質問</a></li><li><a href="#rezervacia" data-i18n="t145">予約</a></li></ul></div>
+      <div><p class="fh" data-i18n="t146">お問い合わせ</p><ul><li><a href="tel:000000000">000 000 000</a></li><li><a href="mailto:info@example.sk" data-i18n="t147">info@example.sk</a></li><li data-i18n="t148">Podhorie 12, 000 00 Podhorie</li></ul></div>
+    </div>
+    <div class="bot">
+      <span class="demo" data-i18n="t149">Yanifyによるウェブサイトのデモ — 実在する事業者ではありません。</span>
+      <span data-i18n="t150">名称、ロゴ、レビュー、連絡先はすべて架空です。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <div data-i18n="t151"><b>1泊240€から</b>ヴィラ一棟 · 6名</div>
+  <a class="btn btn-acc btn-sm" href="#rezervacia" data-i18n="t152">予約</a>
+</div>
+
+<dialog class="lb" id="lb" aria-label="拡大写真" data-i18n-attr="aria-label:t233">
+  <img id="lb-img" alt="" width="1168" height="880">
+  <p class="cap" id="lb-cap"></p>
+  <button class="rb x" type="button" id="lb-x" aria-label="閉じる" data-i18n-attr="aria-label:t234"><svg aria-hidden="true"><use href="#x"></use></svg></button>
+  <button class="rb p" type="button" id="lb-p" aria-label="前の写真" data-i18n-attr="aria-label:t235"><svg aria-hidden="true"><use href="#arl"></use></svg></button>
+  <button class="rb n" type="button" id="lb-n" aria-label="次の写真" data-i18n-attr="aria-label:t236"><svg aria-hidden="true"><use href="#arr"></use></svg></button>
+</dialog>
+
+<script>
+(function(){
+  var d=document,$=function(s,c){return (c||d).querySelector(s)},$$=function(s,c){return [].slice.call((c||d).querySelectorAll(s))};
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  /* hlavička + mobilná lišta */
+  var hdr=$('#hdr'),mbar=$('#mbar'),hero=$('.hero'),res=$('#rezervacia'),band=$('#bandimg'),tick=0;
+  function onScroll(){
+    tick=0;var y=scrollY;
+    hdr.classList.toggle('sc',y>40);
+    var r=res.getBoundingClientRect();
+    mbar.classList.toggle('on',y>hero.offsetHeight-120&&r.top>innerHeight*.6);
+    if(!reduce&&band){var b=band.parentNode.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight){band.style.transform='translate3d(0,'+((b.top+b.height/2-innerHeight/2)*-.06).toFixed(1)+'px,0)'}}
+  }
+  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(onScroll)}},{passive:true});requestAnimationFrame(onScroll);
+
+  /* mobilné menu */
+  var burger=$('#burger'),mnav=$('#mnav');
+  function menu(o){d.documentElement.classList.toggle('mo',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?yT('j2','Zavrieť menu'):yT('j3','Otvoriť menu'));mnav.setAttribute('aria-hidden',!o);d.body.style.overflow=o?'hidden':''}
+  burger.addEventListener('click',function(){menu(!d.documentElement.classList.contains('mo'))});
+  $$('a',mnav).forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  /* nábehy pri scrollovaní */
+  var els=$$('[data-r]');
+  if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add('in')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+  }
+
+  /* dátumy */
+  function iso(t){return new Date(t.getTime()-t.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+  var now=new Date(),a=new Date(now.getTime()+14*864e5),b=new Date(now.getTime()+17*864e5);
+  var bod=$('#b-od'),bdo=$('#b-do'),fod=$('#f-od'),fdo=$('#f-do');
+  [bod,fod].forEach(function(i){i.min=iso(now);i.value=iso(a)});[bdo,fdo].forEach(function(i){i.min=iso(a);i.value=iso(b)});
+  function pair(o,t){o.addEventListener('change',function(){if(!o.value)return;var n=new Date(new Date(o.value).getTime()+864e5);t.min=iso(n);if(!t.value||t.value<=o.value)t.value=iso(n)})}
+  pair(bod,bdo);pair(fod,fdo);
+
+  /* rezervačná lišta -> formulár */
+  $('#bar').addEventListener('submit',function(e){
+    e.preventDefault();fod.value=bod.value;fdo.value=bdo.value;fdo.min=bdo.min;
+    var n=parseInt($('#b-h').value,10)||2;$('#f-h').value=String(Math.min(n,6));
+    res.scrollIntoView({behavior:reduce?'auto':'smooth'});
+    setTimeout(function(){$('input[name=meno]').focus({preventScroll:true})},700);
+  });
+
+  /* formulár – nič neodosiela */
+  var form=$('#form'),msg=$('#f-msg'),msg0=msg.textContent;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=$$('[required]',form).filter(function(i){return !i.checkValidity()})[0];
+    if(bad){msg.textContent=yT('j1','Doplňte, prosím, termín, meno, e-mail a súhlas.');msg.style.color='#a3401c';bad.focus();return}
+    form.classList.add('done');$('.thanks',form).scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+  });
+  $('#again').addEventListener('click',function(){form.classList.remove('done');msg.textContent=yT(msg.getAttribute('data-i18n'),msg0);msg.style.color=''});
+
+  /* recenzie */
+  var qs=$$('.q'),qi=0,qt=null,cnt=$('#q-count'),prog=$('#q-prog'),box=$('#quotes');
+  function p2(n){return (n<10?'0':'')+n}
+  function show(n){
+    qi=(n+qs.length)%qs.length;
+    qs.forEach(function(q,i){q.classList.toggle('on',i===qi);q.setAttribute('aria-hidden',i!==qi)});
+    cnt.textContent=p2(qi+1)+' / '+p2(qs.length);prog.style.transform='scaleX('+((qi+1)/qs.length)+')';
+  }
+  function auto(){clearInterval(qt);if(!reduce)qt=setInterval(function(){show(qi+1)},6500)}
+  $('#q-prev').addEventListener('click',function(){show(qi-1);auto()});
+  $('#q-next').addEventListener('click',function(){show(qi+1);auto()});
+  box.addEventListener('mouseenter',function(){clearInterval(qt)});box.addEventListener('mouseleave',auto);
+  box.addEventListener('focusin',function(){clearInterval(qt)});
+  box.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){show(qi-1)}if(e.key==='ArrowRight'){show(qi+1)}});
+  var sx=null;box.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  box.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>44){show(qi+(dx<0?1:-1));auto()}sx=null},{passive:true});
+  show(0);
+  if('IntersectionObserver' in window){new IntersectionObserver(function(en){en[0].isIntersecting?auto():clearInterval(qt)},{threshold:.3}).observe(box)}
+
+  /* okolie – výmena fotky */
+  var st=$$('#stage img'),nl=$$('#near li');
+  nl.forEach(function(li,i){function on(){nl.forEach(function(x,j){x.classList.toggle('on',j===i)});st.forEach(function(x,j){x.classList.toggle('on',j===i)})}
+    li.addEventListener('mouseenter',on);li.addEventListener('focusin',on)});
+
+  /* galéria – zväčšenie */
+  var lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),gb=$$('#gal button'),gi=0;
+  function lshow(n){gi=(n+gb.length)%gb.length;var im=$('img',gb[gi]);li.src=im.getAttribute('src');li.alt=im.alt;lc.textContent=im.alt+' · '+(gi+1)+' / '+gb.length}
+  var gl=function(){gb.forEach(function(b){b.setAttribute('aria-label',yT('j4','Zväčšiť fotku')+': '+$('img',b).alt)})};window.yanifyRe=gl;gb.forEach(function(b,i){b.setAttribute('aria-label',yT('j4','Zväčšiť fotku')+': '+$('img',b).alt);b.addEventListener('click',function(){lshow(i);if(lb.showModal)lb.showModal();else lb.setAttribute('open','')})});
+  $('#lb-x').addEventListener('click',function(){lb.close()});
+  $('#lb-p').addEventListener('click',function(){lshow(gi-1)});$('#lb-n').addEventListener('click',function(){lshow(gi+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+  lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')lshow(gi-1);if(e.key==='ArrowRight')lshow(gi+1)});
+})();
+</script>
+
+
+</body></html>
