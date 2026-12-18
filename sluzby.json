@@ -473,6 +473,66 @@
     ]
    ]
   },
+  "push": {
+   "group": "AI Marketing+",
+   "row": "Upozornenia z webu",
+   "name": "Upozornenia z webu",
+   "short": "Akcia príde návštevníkom rovno na obrazovku.",
+   "lead": "Návštevníci webu si môžu zapnúť upozornenia. Vy napíšete krátku správu o akcii alebo novinke a appka ju pošle všetkým odberateľom priamo do telefónu či počítača.",
+   "ai": [
+    "Na váš web pridá jemnú ponuku zapnúť upozornenia.",
+    "Doručí vašu správu všetkým odberateľom naraz.",
+    "Odberateľov, ktorí upozornenia zrušili, sama vyradí."
+   ],
+   "you": "Napíšete nadpis a krátky text a kliknete na Odoslať.",
+   "benefits": [
+    [
+     "Správa priamo na obrazovke",
+     "Odberateľ uvidí upozornenie v telefóne či počítači, aj keď práve nie je na vašom webe.",
+     "web.dev (Google)",
+     "https://web.dev/articles/push-notifications-overview"
+    ],
+    [
+     "Nepotrebujete e-mail ani telefónne číslo",
+     "Stačí, že si návštevník upozornenia na vašom webe zapne. Oslovíte tak aj ľudí, ktorí vám kontakt nenechali."
+    ],
+    [
+     "Hodí sa na veci, ktoré platia teraz",
+     "Akcia do konca týždňa alebo uvoľnený termín. Krátka správa sa k ľuďom dostane hneď."
+    ],
+    [
+     "Dostanú ju len tí, ktorí chcú",
+     "Upozornenia si každý zapína sám a kedykoľvek ich vypne. Na iPhone si treba web najprv pridať na plochu.",
+     "WebKit (Apple)",
+     "https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/"
+    ]
+   ],
+   "demo": {
+    "title": "Upozornenie v telefóne",
+    "body": "Vaša firma · teraz\nJesenné termíny servisu sú otvorené. Ťuknite a vyberte si deň.",
+    "approve": false,
+    "heading": "Takto vyzerá výstup",
+    "sub": "Takto si môžete predstaviť, čo od služby dostanete."
+   },
+   "faq": [
+    [
+     "Musia si to ľudia zapnúť?",
+     "Áno, upozornenia dostanú len tí, ktorí s nimi súhlasili."
+    ],
+    [
+     "Funguje to na mobile?",
+     "Áno, na Androide aj na novších iPhonoch."
+    ],
+    [
+     "Ako dostanem upozornenia na svoj web?",
+     "Ak web beží u nás, ponuku na zapnutie upozornení naň vložíme sami spolu s chatom. Návštevník ju uvidí v rohu stránky a odber zapne jedným klikom. Služba funguje na webe, ktorý beží u nás."
+    ],
+    [
+     "Koľko upozornení môžem poslať?",
+     "V balíku Max 2 upozornenia mesačne, najviac jedno za deň, každé všetkým odberateľom naraz."
+    ]
+   ]
+  },
   "invoicing": {
    "group": "AI Business+",
    "row": "Výzvy na úhradu",
