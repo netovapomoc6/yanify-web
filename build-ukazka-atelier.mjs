@@ -123,7 +123,7 @@ ${body}
 <div class="bot"><span>© <span id="yr">2026</span> Lipa Atelier</span><span class="demo">Ukážka webu od <a href="https://yanify.com/" style="text-decoration:underline">Yanify</a> — nie je to skutočná firma. Názov, ceny, recenzie a kontakty sú vymyslené.</span></div>
 </div></footer>
 <div class="mbar"><div>Nezáväzná konzultácia<b>${TEL}</b></div>${btn('kontakt.html', 'Mám záujem')}</div>
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=4" defer></script>
 </body></html>
 `;
 }
