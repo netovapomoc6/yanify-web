@@ -104,7 +104,7 @@ const NOTES = {
   'hero.l': 'ľavá polovica veľkého nadpisu na úvodnej obrazovke, spolu s kľúčom hero.r tvorí vetu „Firma, ktorá beží sama.“ (spolu: The business that runs by itself.). Vždy dva riadky oddelené <br>, každý riadok najviac 9 znakov (veľké písmo), ak sa to dá',
   'hero.r': 'pravá polovica veľkého nadpisu, nadväzuje na hero.l. Dva riadky oddelené <br>, druhý riadok je v <span>, každý riadok najviac 9 znakov (veľké písmo), ak sa to dá',
   'words': 'odsek, ktorého slová sa postupne rozsvecujú pri rolovaní; <b> označuje zvýraznené slová, ponechaj <b> okolo zodpovedajúcej časti',
-  'mq': 'bežiaci pás veľkým písmom, krátky slogan, pomlčky „—“ ostanú',
+  'mq': 'bežiaci pás veľkým písmom, krátky slogan bez pomlčiek (musí sa zmestiť na šírku)',
   'mq.label': 'aria-label bežiaceho pásu (ten istý obsah ako pás, čítačka obrazovky)',
 };
 for (const [k, [t, ctx]] of Object.entries(EXTRA)) { vals[k] = t; meta[k] = { ctx }; keys.set(t, k); used.add(k); }
