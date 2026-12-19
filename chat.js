@@ -194,9 +194,14 @@
     // text/plain = bez preflight požiadavky, server si JSON rozoberie sám.
     fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ key: key, conversation: conv, message: q }) })
       .then(function (r) { return r.json(); })
-      .then(function (d) { wait.textContent = d && d.ok ? d.answer : t.err; })
+      .then(function (d) {
+        // Majiteľ chat vypol: skry bublinu aj okno a pre túto session ich už nezobrazuj.
+        if (d && d.error === 'chat_off') { try { sessionStorage.setItem('mr-chat-off', '1'); } catch (e) {} host.style.display = 'none'; return; }
+        wait.textContent = d && d.ok ? d.answer : t.err;
+      })
       .catch(function () { wait.textContent = t.err; })
       .then(function () { send.disabled = false; log.scrollTop = log.scrollHeight; });
   };
+  try { if (sessionStorage.getItem('mr-chat-off') === '1') host.style.display = 'none'; } catch (e) {}
   document.body.appendChild(host);
 })();
