@@ -741,19 +741,27 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
     <div class="nl-row"><label class="nl-hp" for="nl-email" data-i18n="odber.3">Váš e-mail</label><input id="nl-email" type="email" name="email" autocomplete="email" maxlength="254" required placeholder="Váš e-mail" data-i18n-attr="placeholder:odber.3"><button class="btn" type="submit" data-i18n="odber.4">Odoberať novinky</button></div>
     <div class="nl-ok"><input id="nl-consent" type="checkbox" required><div><label for="nl-consent" data-i18n="odber.5">Súhlasím so zasielaním noviniek od firmy Yanify na tento e-mail. Súhlas môžem kedykoľvek odvolať odhlásením.</label> <a href="/legal/privacy-sk" data-i18n="ftr.9">Ochrana údajov</a></div></div>
     <div class="nl-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+    <div id="nl-cap"></div>
     <p id="nl-msg" role="status" aria-live="polite"></p>
   </form>
   <script>(function(){var f=document.getElementById('nl'),m=document.getElementById('nl-msg'),b=f.querySelector('button'),d=document,
 T={ok:'Skontrolujte si e-mail a potvrďte odber.',email:'Zadajte platnú e-mailovú adresu.',consent:'Bez súhlasu vás nemôžeme prihlásiť. Zaškrtnite políčko.',rate:'Priveľa pokusov. Skúste to neskôr.',err:'Niečo sa nepodarilo. Skúste to znova.'};
 function say(k){m.className=k==='ok'?'nl-good':'nl-er';m.textContent=window.yT?yT('js.nl.'+k,T[k]):T[k]}
 d.addEventListener('yanify-lang-applied',function(){m.textContent=''});
+/* Cloudflare Turnstile: nacita sa az pri prvom kliknuti do formulara */
+var tok='',wid=null,loaded=false,wait=[];
+function done(t){tok=t;wait.splice(0).forEach(function(r){r(t)})}
+function cap(){if(loaded)return;loaded=true;window.nlCapReady=function(){wid=turnstile.render('#nl-cap',{sitekey:'0x4AAAAAAG5Iq5B0lHFiMIJz',theme:'dark',language:d.documentElement.lang.slice(0,2),appearance:'interaction-only',callback:done,'expired-callback':function(){tok=''},'error-callback':function(){done('')}})};
+var s=d.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=nlCapReady';s.onerror=function(){loaded=false;done('')};d.head.appendChild(s)}
+f.addEventListener('focusin',cap);
+function token(){cap();return tok?Promise.resolve(tok):new Promise(function(r){wait.push(r);setTimeout(function(){r(tok)},20000)})}
 f.addEventListener('submit',function(e){e.preventDefault();var v=f.email.value.trim();
 if(!/^[^ @,;<>"()]+@[^ @,;<>"()]+[.][a-z]{2,}$/i.test(v))return say('email');
 if(!d.getElementById('nl-consent').checked)return say('consent');
 b.disabled=true;m.textContent='';
-fetch('https://netovapomoc.app.n8n.cloud/webhook/mr-odber-prihlas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v,form_key:'05022ce07dc7fb1cc4c767bafceaa290',consent:true,lang:d.documentElement.lang.slice(0,2),url:location.href,website:f.website.value})})
+token().then(function(t){return fetch('https://netovapomoc.app.n8n.cloud/webhook/mr-odber-prihlas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({captcha:t,email:v,form_key:'05022ce07dc7fb1cc4c767bafceaa290',consent:true,lang:d.documentElement.lang.slice(0,2),url:location.href,website:f.website.value})})})
 .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(r.status===429)say('rate');else if(r.ok&&j.ok){say('ok');f.reset()}else say(j.error==='invalid_email'?'email':j.error==='consent_required'?'consent':'err')})})
-.catch(function(){say('err')}).then(function(){b.disabled=false})})})()</script>
+.catch(function(){say('err')}).then(function(){b.disabled=false;tok='';if(wid!==null)turnstile.reset(wid)})})})()</script>
 </section>
 
 <section id="kontakt">
