@@ -189,7 +189,7 @@ form.ask input::placeholder{color:#5b706b}
 #odber h2{font-size:clamp(40px,6vw,104px)}#odber>p{color:var(--g);max-width:640px;font-size:19px;margin:14px 0 28px}
 #odber form{max-width:640px}.nl-row{display:flex;flex-wrap:wrap;gap:10px}.nl-row input{flex:1 1 240px;width:100%;min-height:52px;border-radius:999px;border:1px solid rgba(238,243,239,.4);background:transparent;color:var(--w);font:500 16px var(--b);padding:0 20px}.nl-row .btn{flex:0 1 auto;white-space:normal;text-align:center}
 .nl-ok{display:flex;gap:12px;align-items:flex-start;margin-top:16px;font-size:15px;color:#b6c8c3}.nl-ok input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--m)}.nl-ok a{color:var(--m)}
-.nl-hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#nl-msg{margin-top:14px;font-weight:600}#nl-msg.er{color:#ffb4a8}#nl-msg.ok{color:var(--m)}
+.nl-hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#nl-msg{margin-top:14px;font-weight:600}#nl-msg.nl-er{color:#ffb4a8}#nl-msg.nl-good{color:var(--m)}
 #mb{display:none}
 
 /* app */
@@ -745,7 +745,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
   </form>
   <script>(function(){var f=document.getElementById('nl'),m=document.getElementById('nl-msg'),b=f.querySelector('button'),d=document,
 T={ok:'Skontrolujte si e-mail a potvrďte odber.',email:'Zadajte platnú e-mailovú adresu.',consent:'Bez súhlasu vás nemôžeme prihlásiť. Zaškrtnite políčko.',rate:'Priveľa pokusov. Skúste to neskôr.',err:'Niečo sa nepodarilo. Skúste to znova.'};
-function say(k){m.className=k==='ok'?'ok':'er';m.textContent=window.yT?yT('js.nl.'+k,T[k]):T[k]}
+function say(k){m.className=k==='ok'?'nl-good':'nl-er';m.textContent=window.yT?yT('js.nl.'+k,T[k]):T[k]}
 d.addEventListener('yanify-lang-applied',function(){m.textContent=''});
 f.addEventListener('submit',function(e){e.preventDefault();var v=f.email.value.trim();
 if(!/^[^ @,;<>"()]+@[^ @,;<>"()]+[.][a-z]{2,}$/i.test(v))return say('email');
