@@ -20,7 +20,7 @@ t=d?d[q[1]]:null;if(t==null)t=o.a[a];if(e.getAttribute(a)!==t)e.setAttribute(a,t
 D.querySelectorAll('header nav .dd,#mm .ms').forEach(function(r){w=D.createTreeWalker(r,4);while(n=w.nextNode()){x=O.get(n);if(x===undefined){x=n.data;O.set(n,x)}
 o=x.trim();t=d?d['m:'+o]:null;t=t==null?x:x.replace(o,function(){return t});if(n.data!==t)n.data=t}});
 H.lang=c;if(c==='ar')H.dir='rtl';else H.removeAttribute('dir');cur=c;DD=d;
-D.querySelectorAll('a[href^="/legal/"]').forEach(function(l){l.setAttribute('href',l.getAttribute('href').replace(/-(sk|en)$/,c==='sk'||c==='cs'?'-sk':'-en'))});
+D.querySelectorAll('a[href^="/legal/"]').forEach(function(l){l.setAttribute('href',l.getAttribute('href').replace(/-(sk|cs|en)$/,c==='sk'?'-sk':c==='cs'?'-cs':'-en'))});
 D.dispatchEvent(new CustomEvent('yanify-lang-applied',{detail:c}));show()}
 function go(c){D.dispatchEvent(new Event('yanify-lang-pre'));want=c;if(c==='sk'){if(cur!=='sk')ap('sk',null);return}
 load(c).then(function(d){if(want===c)ap(c,d)},function(){delete C[c];show()})}
@@ -185,6 +185,11 @@ form.ask input::placeholder{color:#5b706b}
 #kontakt{padding:clamp(56px,7vw,110px) var(--gut);display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end;justify-content:space-between;border-top:1px solid rgba(238,243,239,.14)}
 #kontakt h2{font-size:clamp(40px,6vw,104px)}
 #kontakt p{color:var(--g);max-width:460px;font-size:19px;margin-top:14px}
+#odber{padding:clamp(56px,7vw,110px) var(--gut);border-top:1px solid rgba(238,243,239,.14)}
+#odber h2{font-size:clamp(40px,6vw,104px)}#odber>p{color:var(--g);max-width:640px;font-size:19px;margin:14px 0 28px}
+#odber form{max-width:640px}.nl-row{display:flex;flex-wrap:wrap;gap:10px}.nl-row input{flex:1 1 240px;width:100%;min-height:52px;border-radius:999px;border:1px solid rgba(238,243,239,.4);background:transparent;color:var(--w);font:500 16px var(--b);padding:0 20px}.nl-row .btn{flex:0 1 auto;white-space:normal;text-align:center}
+.nl-ok{display:flex;gap:12px;align-items:flex-start;margin-top:16px;font-size:15px;color:#b6c8c3}.nl-ok input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--m)}.nl-ok a{color:var(--m)}
+.nl-hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#nl-msg{margin-top:14px;font-weight:600}#nl-msg.er{color:#ffb4a8}#nl-msg.ok{color:var(--m)}
 #mb{display:none}
 
 /* app */
@@ -727,6 +732,28 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
     <details><summary data-i18n="x.14">Aké služby Yanify obsahuje?</summary><p data-i18n="x.15">Služby sú v troch skupinách. AI Web+ je web a prehľad návštevnosti a dopytov. AI Marketing+ sú príspevky na sociálne siete, články na blog, technické SEO a rýchlosť, viditeľnosť v AI vyhľadávačoch, e-mail marketing, novinky na Google profile a upozornenia z webu. AI Business+ sú výzvy na úhradu, pripomienky, chat na webe 24/7, e-maily so zákazníkmi, cenové ponuky, žiadosti o recenzie a prehľady pre majiteľa.</p></details>
     <details><summary data-i18n="x.16">Kto Yanify prevádzkuje?</summary><p data-i18n="x.17">Yanify prevádzkuje spoločnosť Netova pomoc s. r. o. so sídlom na Karpatskom námestí 7770/10A v Bratislave. Podpora je dostupná e-mailom.</p></details>
   </div>
+</section>
+
+<section id="odber">
+  <h2 class="d" data-i18n="odber.1">Novinky od Yanify</h2>
+  <p data-i18n="odber.2">Občas vám pošleme, čo je v Yanify nové.</p>
+  <form id="nl" novalidate>
+    <div class="nl-row"><label class="nl-hp" for="nl-email" data-i18n="odber.3">Váš e-mail</label><input id="nl-email" type="email" name="email" autocomplete="email" maxlength="254" required placeholder="Váš e-mail" data-i18n-attr="placeholder:odber.3"><button class="btn" type="submit" data-i18n="odber.4">Odoberať novinky</button></div>
+    <div class="nl-ok"><input id="nl-consent" type="checkbox" required><div><label for="nl-consent" data-i18n="odber.5">Súhlasím so zasielaním noviniek od firmy Yanify na tento e-mail. Súhlas môžem kedykoľvek odvolať odhlásením.</label> <a href="/legal/privacy-sk" data-i18n="ftr.9">Ochrana údajov</a></div></div>
+    <div class="nl-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+    <p id="nl-msg" role="status" aria-live="polite"></p>
+  </form>
+  <script>(function(){var f=document.getElementById('nl'),m=document.getElementById('nl-msg'),b=f.querySelector('button'),d=document,
+T={ok:'Skontrolujte si e-mail a potvrďte odber.',email:'Zadajte platnú e-mailovú adresu.',consent:'Bez súhlasu vás nemôžeme prihlásiť. Zaškrtnite políčko.',rate:'Priveľa pokusov. Skúste to neskôr.',err:'Niečo sa nepodarilo. Skúste to znova.'};
+function say(k){m.className=k==='ok'?'ok':'er';m.textContent=window.yT?yT('js.nl.'+k,T[k]):T[k]}
+d.addEventListener('yanify-lang-applied',function(){m.textContent=''});
+f.addEventListener('submit',function(e){e.preventDefault();var v=f.email.value.trim();
+if(!/^[^ @,;<>"()]+@[^ @,;<>"()]+[.][a-z]{2,}$/i.test(v))return say('email');
+if(!d.getElementById('nl-consent').checked)return say('consent');
+b.disabled=true;m.textContent='';
+fetch('https://netovapomoc.app.n8n.cloud/webhook/mr-odber-prihlas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v,form_key:'05022ce07dc7fb1cc4c767bafceaa290',consent:true,lang:d.documentElement.lang.slice(0,2),url:location.href,website:f.website.value})})
+.then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(r.status===429)say('rate');else if(r.ok&&j.ok){say('ok');f.reset()}else say(j.error==='invalid_email'?'email':j.error==='consent_required'?'consent':'err')})})
+.catch(function(){say('err')}).then(function(){b.disabled=false})})})()</script>
 </section>
 
 <section id="kontakt">

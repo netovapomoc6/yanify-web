@@ -98,6 +98,11 @@ const EXTRA = {
   'js.m.t2': ['Platíte 45,50 € s DPH každý mesiac', 'pod cenou karty pri mesačnej platbe'],
   'js.pern.m': ['Platíte každý mesiac. Pri ročnej platbe vyjde balík lacnejšie.', 'poznámka pri prepínači Mesačne'],
   'js.fine.err': ['Vložte odkaz na Facebook alebo na váš web, prípadne napíšte pár slov o tom, čo robíte.', 'chybová hláška pod políčkom'],
+  'js.nl.ok': ['Skontrolujte si e-mail a potvrďte odber.', 'odber noviniek: úspešné prihlásenie, treba kliknúť na odkaz v e-maile'],
+  'js.nl.email': ['Zadajte platnú e-mailovú adresu.', 'odber noviniek: chyba'],
+  'js.nl.consent': ['Bez súhlasu vás nemôžeme prihlásiť. Zaškrtnite políčko.', 'odber noviniek: chýba súhlas'],
+  'js.nl.rate': ['Priveľa pokusov. Skúste to neskôr.', 'odber noviniek: chyba'],
+  'js.nl.err': ['Niečo sa nepodarilo. Skúste to znova.', 'odber noviniek: chyba'],
 };
 // ručne pomenované kľúče (hero a pás), s poznámkou pre prekladateľa
 const NOTES = {
@@ -113,7 +118,7 @@ function pre(el) {
   let p = el;
   while (p) {
     const id = p.attrs && attr(p, 'id');
-    if (id && ['hd', 'hero', 'say', 'web', 'marketing', 'business', 'appka', 'ukazky', 'mq', 'flow', 'porovnanie', 'ucet', 'predel', 'cennik', 'sluzby', 'kontakt', 'end', 'mb'].includes(id)) return id === 'hd' ? 'hdr' : id;
+    if (id && ['hd', 'hero', 'say', 'web', 'marketing', 'business', 'appka', 'ukazky', 'mq', 'flow', 'porovnanie', 'ucet', 'predel', 'cennik', 'sluzby', 'odber', 'kontakt', 'end', 'mb'].includes(id)) return id === 'hd' ? 'hdr' : id;
     if (p.tag === 'footer') return 'ftr';
     p = p.parent;
   }

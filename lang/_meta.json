@@ -29,6 +29,21 @@
  "js.fine.err": {
   "ctx": "chybová hláška pod políčkom"
  },
+ "js.nl.ok": {
+  "ctx": "odber noviniek: úspešné prihlásenie, treba kliknúť na odkaz v e-maile"
+ },
+ "js.nl.email": {
+  "ctx": "odber noviniek: chyba"
+ },
+ "js.nl.consent": {
+  "ctx": "odber noviniek: chýba súhlas"
+ },
+ "js.nl.rate": {
+  "ctx": "odber noviniek: chyba"
+ },
+ "js.nl.err": {
+  "ctx": "odber noviniek: chyba"
+ },
  "meta.title": {
   "ctx": "title"
  },
@@ -820,6 +835,24 @@
  "x.17": {
   "ctx": "p"
  },
+ "odber.1": {
+  "ctx": "h2.d"
+ },
+ "odber.2": {
+  "ctx": "p"
+ },
+ "odber.3": {
+  "ctx": "label.nl-hp"
+ },
+ "odber.4": {
+  "ctx": "button.btn"
+ },
+ "odber.5": {
+  "ctx": "label"
+ },
+ "ftr.9": {
+  "ctx": "a"
+ },
  "kontakt.1": {
   "ctx": "h2"
  },
@@ -881,9 +914,6 @@
   "ctx": "nav [aria-label]"
  },
  "ftr.8": {
-  "ctx": "a"
- },
- "ftr.9": {
   "ctx": "a"
  },
  "ftr.10": {
