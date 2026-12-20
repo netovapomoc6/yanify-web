@@ -1,7 +1,7 @@
 {
  "services": {
   "insights": {
-   "group": "AI Web+",
+   "group": "Websites+",
    "row": "Prehľad návštevnosti a dopytov",
    "name": "Prehľad návštevnosti a dopytov",
    "short": "Návštevnosť, rýchlosť a dopyty v appke.",

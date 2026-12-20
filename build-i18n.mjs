@@ -71,7 +71,7 @@ const INLINE = new Set(['b', 'i', 'em', 'strong', 'span', 'u', 's', 'small', 'br
 const SKIP_TAGS = new Set(['script', 'style', 'svg', 'noscript', 'video', 'head']);
 const TR_ATTRS = ['alt', 'title', 'aria-label', 'placeholder'];
 // názvy značiek a vymyslených firiem z ukážok: nepreklápajú sa
-const BRANDS = ['AI Marketing+', 'AI Business+', 'AI Web+', 'Yanify', 'Appka', 'Start', 'Pro', 'Max', 'Salón Lea', 'Elektro Hronec', 'Kaviareň Pod vežou', 'Fyzio Brod'];
+const BRANDS = ['AI Marketing+', 'AI Business+', 'Websites+', 'Yanify', 'Appka', 'Start', 'Pro', 'Max', 'Salón Lea', 'Elektro Hronec', 'Kaviareň Pod vežou', 'Fyzio Brod'];
 const brandRe = new RegExp(BRANDS.map(b => b.replace(/[+.*?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
 const hasWords = t => /\p{L}/u.test(t.replace(/&[a-z#0-9]+;/gi, ' ').replace(brandRe, ' '));
 const norm = s => s.replace(/\s+/g, ' ').trim();
