@@ -20,7 +20,7 @@ const START = '/welcome';
 
 // ---------- preklady: register kľúčov ----------
 const SK = {}, META = {};
-const BRANDS = ['AI Marketing+', 'AI Business+', 'AI Web+', 'Yanify', 'Appka', 'Start', 'Pro', 'Max'];
+const BRANDS = ['AI Marketing+', 'AI Business+', 'Websites+', 'Yanify', 'Appka', 'Start', 'Pro', 'Max'];
 const brandRe = new RegExp(BRANDS.map((b) => b.replace(/[+.*?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
 const hasWords = (t) => /\p{L}/u.test(t.replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(brandRe, ' '));
 function reg(k, val, ctx, keep) {
@@ -159,7 +159,7 @@ footer{padding:40px var(--gut) 56px;font-size:14px;color:var(--g);display:flex;f
 header nav>a{display:none}header{gap:12px}.end>img{object-position:78% 50%}.end::before{background:linear-gradient(0deg,rgba(3,11,12,.9),rgba(3,11,12,.25))}.end{justify-content:flex-end}.pk{grid-template-columns:minmax(0,1fr)}.pk li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px;padding:16px 0;border-right:0;border-top:1px solid rgba(238,243,239,.14)}.pk li:first-child{border-top:0}.pk b{font-size:18px}.pk i{margin:2px 0 0}.pk strong{grid-column:2;grid-row:1/3;text-align:right;font-size:24px}.pk strong span{display:block;white-space:nowrap}.pk strong s{display:none}header .lg{font-size:23px}}
 `;
 
-const GROUPS = [['AI Web+', '/#web'], ['AI Marketing+', '/#marketing'], ['AI Business+', '/#business']];
+const GROUPS = [['Websites+', '/#web'], ['AI Marketing+', '/#marketing'], ['AI Business+', '/#business']];
 // scéna s robotom pre každú službu: [súbor v sluzby/img, vodorovné zarovnanie výrezu, popis]
 const VIS = {
   insights: ['web', '82%', 'AI robot Yanify skladá web zo sklenených panelov s grafom'],
@@ -403,8 +403,8 @@ next = next.replace(/<!--geo-->[\s\S]*?<!--\/geo-->/, () => `<!--geo-->${homeLd}
 next = next.replace(/<!--sl-->[\s\S]*?<!--\/sl-->/g, '').replace(/\/\*sl\*\/[\s\S]*?\/\*\/sl\*\//g, '');
 const mob = `<details class="ms"><summary>Služby</summary>${GROUPS.map(([g]) => `<b>${g}</b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}`).join('')}</details>`;
 const must = (a, b) => { if (!next.includes(a)) throw new Error('index.html: chýba ' + a); next = next.replace(a, b); };
-must('<nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<nav><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${menu(true)}<!--/sl-->`);
-must('<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<div id="mm" hidden><a href="#web">AI Web+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${mob}<!--/sl-->`);
+must('<nav><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<nav><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${menu(true)}<!--/sl-->`);
+must('<div id="mm" hidden><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<div id="mm" hidden><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${mob}<!--/sl-->`);
 must('</body>', `<!--sl-->${menuJs}${loginJs}<!--/sl--></body>`);
 next = next.replace(/<\/style>(?=\s*<\/head>)/, `/*sl*/${menuCss}
 header nav{align-items:center}header.rl .dd summary{color:var(--k)}

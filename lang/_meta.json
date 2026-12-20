@@ -836,16 +836,16 @@
   "ctx": "p"
  },
  "odber.1": {
-  "ctx": "h2.d"
+  "ctx": "h2"
  },
  "odber.2": {
   "ctx": "p"
  },
  "odber.3": {
-  "ctx": "label.nl-hp"
+  "ctx": "label"
  },
  "odber.4": {
-  "ctx": "button.btn"
+  "ctx": "button"
  },
  "odber.5": {
   "ctx": "label"
