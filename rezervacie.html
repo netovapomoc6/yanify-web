@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Yanify</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/favicon.ico"/><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.mrLoadGa=function(){window['ga-disable-G-P94LMB7QLD']=false;gtag('consent','update',{analytics_storage:'granted'});if(window.mrGaLoaded)return;window.mrGaLoaded=true;
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-P94LMB7QLD';document.head.appendChild(s);
+gtag('js',new Date());gtag('config','G-P94LMB7QLD');
+var v=document.createElement('script');v.async=true;v.src='/web-vitals-5.3.0.js';v.onload=function(){var w=window.webVitals;if(!w)return;
+var f=function(m){window.mrTrack('cwv_'+m.name.toLowerCase()+'_'+({good:'dobre',poor:'zle'}[m.rating]||'stredne'),{value:m.delta,metric_id:m.id,metric_value:m.value,non_interaction:true})};
+w.onLCP(f);w.onINP(f);w.onCLS(f)};document.head.appendChild(v);};
+(function(){var K='mr.src',ok=function(){try{return localStorage.getItem('mr.consent')==='granted'}catch(e){return false}};
+var cut=function(x,n){return String(x||'').slice(0,n||80)},cur=null;
+try{var q=new URLSearchParams(location.search),g=function(k){return cut(q.get(k)).toLowerCase()},r='';
+try{r=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):''}catch(e){}
+if(r===location.hostname.replace(/^www\./,''))r='';
+var s=g('utm_source'),m=g('utm_medium');
+if(!s&&q.get('gclid')){s='google';m='cpc'}
+if(s||r)cur={s:s||r,m:m||(s?'':'referral'),c:g('utm_campaign'),o:g('utm_content'),r:cut(r),v:cut(location.pathname),t:new Date().toISOString().slice(0,10)};
+else cur={s:'direct',m:'',c:'',o:'',r:'',v:cut(location.pathname),t:new Date().toISOString().slice(0,10)};
+}catch(e){}
+window.mrSaveSource=function(){if(!cur||!ok())return;try{var o=JSON.parse(localStorage.getItem(K)||'null');
+if(!o||!o.first)o={first:cur,last:cur};else if(cur.s!=='direct')o.last=cur;localStorage.setItem(K,JSON.stringify(o))}catch(e){}};
+window.mrSource=function(){if(!ok())return null;try{return JSON.parse(localStorage.getItem(K)||'null')}catch(e){return null}};
+window.mrTrack=function(n,p){if(ok()&&window.mrGaLoaded)gtag('event',n,p||{})};
+window.mrSaveSource();})();
+try{if(localStorage.getItem('mr.consent')==='granted')window.mrLoadGa();}catch(e){}</script><script>(function(){
+var K='mr.consent';
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+var L=(function(){var l='';try{l=(JSON.parse(localStorage.getItem('aiwebplus.lang')||'""')||'')}catch(e){}
+if(!l){l=(navigator.languages&&navigator.languages[0])||navigator.language||'en'}l=String(l).slice(0,2).toLowerCase();
+return {sk:1,cs:1,de:1,en:1}[l]?l:'en'})();
+var T={
+sk:{t:'Súbory cookie',m:'Používame analytické cookies (Google Analytics), aby sme vedeli, ako sa web používa. Zapneme ich len s vaším súhlasom.',a:'Prijať',d:'Odmietnuť',p:'Ochrana osobných údajov',c:'Cookies',u:'/legal/privacy-sk'},
+cs:{t:'Soubory cookie',m:'Používáme analytické cookies (Google Analytics), abychom věděli, jak se web používá. Zapneme je jen s vaším souhlasem.',a:'Přijmout',d:'Odmítnout',p:'Ochrana osobních údajů',c:'Cookies',u:'/legal/privacy-sk'},
+de:{t:'Cookies',m:'Wir verwenden Analyse-Cookies (Google Analytics), um zu verstehen, wie die Website genutzt wird. Nur mit Ihrer Einwilligung.',a:'Akzeptieren',d:'Ablehnen',p:'Datenschutz',c:'Cookies',u:'/legal/privacy-en'},
+en:{t:'Cookies',m:'We use analytics cookies (Google Analytics) to understand how the site is used. They are only turned on with your consent.',a:'Accept',d:'Reject',p:'Privacy policy',c:'Cookies',u:'/legal/privacy-en'}}[L];
+var css='#mr-cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;background:#0B2A2D;color:#ECF4F1;border:1px solid #11393C;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:14px 16px;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}'
++'#mr-cc p{margin:0;flex:1 1 320px;min-width:0}#mr-cc b{color:#5EEAD4;margin-right:4px}#mr-cc a{color:#5EEAD4;text-decoration:underline}'
++'#mr-cc .mr-b{display:flex;gap:8px;flex:0 0 auto}#mr-cc button{font-family:inherit;font-weight:600;font-size:14px;line-height:1.1;min-width:110px;min-height:40px;padding:10px 16px;border-radius:999px;border:1.5px solid #5EEAD4;background:transparent;color:#ECF4F1;cursor:pointer}'
++'#mr-cc button:hover,#mr-cc button:focus-visible{background:#5EEAD4;color:#030B0C;outline:none}'
++'#mr-cc-r{position:fixed;left:10px;bottom:10px;z-index:2147483000;font:600 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:6px 10px;border-radius:999px;border:1px solid #11393C;background:#0B2A2D;color:#86A5A0;opacity:.75;cursor:pointer}#mr-cc-r:hover{opacity:1;color:#ECF4F1}'
++'@media (max-width:520px){#mr-cc{left:8px;right:8px;bottom:8px;padding:12px;font-size:13px}#mr-cc .mr-b{width:100%}#mr-cc button{flex:1 1 0;min-width:0}}';
+function el(tag,attrs,txt){var e=document.createElement(tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(txt)e.textContent=txt;return e}
+function clearGa(){try{document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n)){var h=location.hostname.split('.');for(var i=0;i<h.length;i++){var d=h.slice(i).join('.');document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+d;}document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}})}catch(e){}}
+function choose(v){set(v);if(v==='granted'){window.mrLoadGa&&window.mrLoadGa();window.mrSaveSource&&window.mrSaveSource()}else{try{localStorage.removeItem('mr.src')}catch(e){}if(window.mrGaLoaded){gtag('consent','update',{analytics_storage:'denied'});window['ga-disable-G-P94LMB7QLD']=true}clearGa()}hide();reopenBtn()}
+function hide(){var b=document.getElementById('mr-cc');if(b)b.parentNode.removeChild(b)}
+function reopenBtn(){if(document.getElementById('mr-cc-r'))return;var r=el('button',{id:'mr-cc-r',type:'button','aria-label':T.t},T.c);r.onclick=function(){r.parentNode.removeChild(r);show()};document.body.appendChild(r)}
+function show(){if(document.getElementById('mr-cc'))return;var b=el('div',{id:'mr-cc',role:'dialog','aria-live':'polite','aria-label':T.t});
+var p=el('p');p.appendChild(el('b',{},T.t));p.appendChild(document.createTextNode(T.m+' '));p.appendChild(el('a',{href:T.u},T.p));
+var bs=el('div',{'class':'mr-b'});var d=el('button',{type:'button','data-c':'denied'},T.d);var a=el('button',{type:'button','data-c':'granted'},T.a);
+d.onclick=function(){choose('denied')};a.onclick=function(){choose('granted')};bs.appendChild(d);bs.appendChild(a);b.appendChild(p);b.appendChild(bs);document.body.appendChild(b)}
+function init(){var s=el('style');s.textContent=css;document.head.appendChild(s);var v=get();if(v==='granted'||v==='denied')reopenBtn();else show()}
+window.mrCookieSettings=function(){var r=document.getElementById('mr-cc-r');if(r)r.parentNode.removeChild(r);show()};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script><meta name="description" content="Yanify – a website built by AI, and we take care of it for you."><style id="mr-fonts">@font-face{font-family:Anton_400Regular;src:url(/fonts/Anton_400Regular.woff2) format("woff2");font-display:swap}@font-face{font-family:Anton_400Regular;src:url(/fonts/Anton_400Regular.latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-024F,U+0259,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+25CF,U+FEFF,U+FFFD}@font-face{font-family:mrfb-Anton_400Regular;src:local("Impact"),local("Arial Narrow Bold"),local("Haettenschweiler"),local("Roboto Condensed Bold");size-adjust:99.73%;ascent-override:117.94%;descent-override:33%;line-gap-override:0%}@font-face{font-family:InstrumentSans_400Regular;src:url(/fonts/InstrumentSans_400Regular.woff2) format("woff2");font-display:swap}@font-face{font-family:InstrumentSans_400Regular;src:url(/fonts/InstrumentSans_400Regular.latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-024F,U+0259,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+25CF,U+FEFF,U+FFFD}@font-face{font-family:mrfb-InstrumentSans_400Regular;src:local("Arial"),local("Liberation Sans"),local("Helvetica"),local("Roboto");size-adjust:101.78%;ascent-override:95.3%;descent-override:24.56%;line-gap-override:0%}@font-face{font-family:InstrumentSans_500Medium;src:url(/fonts/InstrumentSans_500Medium.woff2) format("woff2");font-display:swap}@font-face{font-family:InstrumentSans_500Medium;src:url(/fonts/InstrumentSans_500Medium.latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-024F,U+0259,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+25CF,U+FEFF,U+FFFD}@font-face{font-family:mrfb-InstrumentSans_500Medium;src:local("Arial"),local("Liberation Sans"),local("Helvetica"),local("Roboto");size-adjust:103.24%;ascent-override:93.96%;descent-override:24.22%;line-gap-override:0%}@font-face{font-family:InstrumentSans_600SemiBold;src:url(/fonts/InstrumentSans_600SemiBold.woff2) format("woff2");font-display:swap}@font-face{font-family:InstrumentSans_600SemiBold;src:url(/fonts/InstrumentSans_600SemiBold.latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-024F,U+0259,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+25CF,U+FEFF,U+FFFD}@font-face{font-family:mrfb-InstrumentSans_600SemiBold;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold"),local("Roboto Bold");size-adjust:97.51%;ascent-override:99.48%;descent-override:25.64%;line-gap-override:0%}@font-face{font-family:InstrumentSans_700Bold;src:url(/fonts/InstrumentSans_700Bold.woff2) format("woff2");font-display:swap}@font-face{font-family:InstrumentSans_700Bold;src:url(/fonts/InstrumentSans_700Bold.latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-024F,U+0259,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+25CF,U+FEFF,U+FFFD}@font-face{font-family:mrfb-InstrumentSans_700Bold;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold"),local("Roboto Bold");size-adjust:98.87%;ascent-override:98.11%;descent-override:25.29%;line-gap-override:0%}</style><style id="mr-icons">@font-face{font-family:mr-icons;src:url(/fonts/mr-icons-5cccedf3.woff2) format("woff2");font-display:block}</style></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script id="mr-boot">(function mrBoot(C) {
+  var d = document, W = window, started = false, shown = false, swapped = false, pend = null, P = null, ST = null;
+  function go() {
+    if (started) return; started = true;
+    var s = d.createElement('script'); s.src = C.u; d.body.appendChild(s);
+    if (P) watch();
+  }
+  var img = null;
+  // cb až keď je hlavný obrázok vykreslený; bez obrázka hneď
+  function afterPoster(cb) {
+    var ran = false; function run() { if (!ran) { ran = true; cb(); } }
+    if (!img) return run();
+    var raf = function () { requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(run, 0); }); }); };
+    var types = (W.PerformanceObserver && PerformanceObserver.supportedEntryTypes) || [];
+    try {
+      if (types.indexOf('element') >= 0) {
+        new PerformanceObserver(function (l) { l.getEntries().forEach(function (e) { if (e.identifier === 'mr-poster') raf(); }); }).observe({ type: 'element', buffered: true });
+      } else if (types.indexOf('paint') >= 0) {
+        var fcp = false, ok = function () { if (fcp && img.complete) raf(); };
+        new PerformanceObserver(function (l) { l.getEntries().forEach(function (e) { if (e.name === 'first-contentful-paint') { fcp = true; ok(); } }); }).observe({ type: 'paint', buffered: true });
+        img.addEventListener('load', ok);
+      } else if (img.complete) raf(); else img.addEventListener('load', raf);
+    } catch (e) { raf(); }
+    img.addEventListener('error', run);
+    setTimeout(run, 3000);
+  }
+  var path = location.pathname.replace(/\.html$/, '').replace(/(.)\/$/, '$1'), R = C.r[path];
+  if (!R) return go();
+  // hlavný obrázok podstránky (LCP) sťahovať hneď, nie až po načítaní snímky
+  var pl = C.i[path];
+  if (pl) { var ln = d.createElement('link'); ln.rel = 'preload'; ln.as = 'image'; ln.href = pl[0]; if (pl[1]) { ln.setAttribute('imagesrcset', pl[1]); ln.setAttribute('imagesizes', '100vw'); } ln.setAttribute('fetchpriority', 'high'); d.head.appendChild(ln); }
+  var lang = null, tok = null;
+  try { lang = localStorage.getItem('aiwebplus.lang'); tok = localStorage.getItem('aiwebplus.token'); } catch (e) { /* bez úložiska */ }
+  if (!lang || !/^[a-z]{2}(-[a-z]{2,4})?$/.test(lang)) {
+    var l = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase().replace('_', '-').split('-')[0];
+    lang = /^[a-z]{2}$/.test(l) ? l : 'en';
+  }
+  var w = W.innerWidth, b = 0;
+  for (var i = 0; i < C.b.length; i++) if (w >= C.b[i][0] && w < C.b[i][1]) b = i;
+  if (tok || R[1].indexOf(lang) < 0 || !W.fetch) return afterPoster(go);
+  var data = null, ready = false;
+  fetch(C.p + R[0] + '-' + lang + '-' + b + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (j) { data = j; show(); }, function () { afterPoster(go); });
+  afterPoster(function () { ready = true; show(); });
+  function show() {
+    if (!data || !ready || shown || started) return; shown = true;
+    W.__mrPre = true;
+    // AI preklad (cs/de) z času zostavenia → cache appky, aby po načítaní nebliklo anglické znenie
+    try { for (var k in data.c || {}) if (!localStorage.getItem(k)) localStorage.setItem(k, data.c[k]); } catch (e) { /* bez úložiska */ }
+    ST = d.createElement('style'); ST.id = 'mr-pre-css';
+    ST.textContent = data.css + '\n#mr-pre{position:fixed;inset:0;z-index:6;display:flex}';
+    d.head.appendChild(ST);
+    P = d.createElement('div'); P.id = 'mr-pre'; P.innerHTML = data.html;
+    d.body.appendChild(P);
+    if (data.t) d.title = data.t;
+    var m = d.querySelector('meta[name="description"]');
+    if (data.d) { if (!m) { m = d.createElement('meta'); m.setAttribute('name', 'description'); d.head.appendChild(m); } m.setAttribute('content', data.d); }
+    var ev = ['pointerdown', 'touchstart', 'keydown', 'wheel', 'mousemove'];
+    function on() { ev.forEach(function (e) { W.removeEventListener(e, on, true); }); go(); }
+    ev.forEach(function (e) { W.addEventListener(e, on, { capture: true, passive: true }); });
+    W.addEventListener('resize', function () { if (W.innerWidth < C.b[b][0] || W.innerWidth >= C.b[b][1]) go(); });
+    // klik pred načítaním appky: zapamätať (cesta v strome) a zopakovať po výmene
+    P.addEventListener('click', function (e) {
+      if (swapped) return;
+      if (e.target.closest && e.target.closest('a[href]')) return;
+      e.preventDefault(); e.stopPropagation();
+      var path = [], n = e.target;
+      while (n && n !== P) { path.unshift(Array.prototype.indexOf.call(n.parentNode.children, n)); n = n.parentNode; }
+      pend = path; go();
+    }, true);
+    // prihlásenie: tlačidlo Google v snímke nie je, preto appku načítať hneď, nie až po prvom dotyku
+    if (path === '/signin') go();
+  }
+  function scroller(el) {
+    var all = el.querySelectorAll('div');
+    for (var i = 0; i < all.length; i++) { var oy = getComputedStyle(all[i]).overflowY; if ((oy === 'auto' || oy === 'scroll') && all[i].scrollHeight > all[i].clientHeight) return all[i]; }
+    return null;
+  }
+  function watch() {
+    var root = d.getElementById('root');
+    var h1 = P.querySelector('h1'), want = h1 ? h1.textContent : '', t0 = 0;
+    var mo = new MutationObserver(check); mo.observe(root, { childList: true, subtree: true }); check();
+    function check() {
+      if (swapped || !root.querySelector('h1')) return;
+      // počkať, kým appka ukáže rovnaký text (preklad z cache), najviac 1,5 s
+      var rh = root.querySelector('h1');
+      if (!t0) t0 = Date.now();
+      if (want && (!rh || rh.textContent !== want) && Date.now() - t0 < 1500) { setTimeout(check, 50); return; }
+      swapped = true; mo.disconnect();
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        var a = scroller(P), z = scroller(root);
+        if (a && z) z.scrollTop = a.scrollTop;
+        // rozpísané polia (napr. e-mail v prihlásení) preniesť do appky
+        var pi = P.querySelectorAll('input,textarea'), ri = root.querySelectorAll('input,textarea'), act = d.activeElement;
+        for (var j = 0; j < pi.length && j < ri.length; j++) {
+          if (pi[j].value) {
+            var proto = ri[j].tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+            Object.getOwnPropertyDescriptor(proto, 'value').set.call(ri[j], pi[j].value);
+            ri[j].dispatchEvent(new Event('input', { bubbles: true }));
+          }
+          if (pi[j] === act) ri[j].focus();
+        }
+        // snímku odstrániť
+        P.parentNode.removeChild(P); if (ST && ST.parentNode) ST.parentNode.removeChild(ST);
+        if (pend) {
+          var n = root;
+          for (var i = 0; i < pend.length && n; i++) n = n.children[pend[i]];
+          var t = n && n.closest ? n.closest('button,[role="button"],[role="link"],a,[tabindex]') : null;
+          if (t && t.click) t.click();
+        }
+      }); });
+    }
+  }
+})({"u":"/_expo/static/js/web/entry-5cccedf3ea57c39791597ae47fecd5b7.js","p":"/pre/5cccedf3/","r":{"/welcome":["welcome",["en","sk","cs","de"]],"/signin":["signin",["en","sk","cs","de"]],"/legal/terms-sk":["terms-sk",["en","sk","cs","de"]],"/legal/terms-en":["terms-en",["en","sk","cs","de"]],"/legal/privacy-sk":["privacy-sk",["en","sk","cs","de"]],"/legal/privacy-en":["privacy-en",["en","sk","cs","de"]]},"i":{"/welcome":["/brand/yanify-welcome.webp","/brand/yanify-welcome-1100.webp 1100w, /brand/yanify-welcome.webp 1600w"]},"b":[[0,350],[350,420],[420,560],[560,600],[600,620],[620,820],[820,900],[900,1000],[1000,1140],[1140,1000000]]});</script>
+</body>
+</html>
