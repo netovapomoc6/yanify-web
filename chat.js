@@ -10,16 +10,20 @@
   var T = {
     sk: { open: 'Napíšte nám', title: 'Chat', hello: 'Dobrý deň, s čím vám môžeme pomôcť?', note: 'Odpovedá AI. Neposielajte citlivé údaje.', ph: 'Vaša otázka…', send: 'Odoslať', close: 'Zavrieť', err: 'Chat teraz neodpovedá. Skúste to neskôr alebo nás kontaktujte priamo.',
       book: 'Rezervovať termín', bTitle: 'Žiadosť o rezerváciu', fName: 'Meno', fMail: 'E-mail', fPhone: 'Telefón (nepovinné)', fDate: 'Dátum', fTime: 'Čas', fNote: 'Poznámka (nepovinné)', bSend: 'Odoslať žiadosť', back: 'Späť na chat',
-      bHint: 'Termín platí, až keď ho firma potvrdí. Údaje použijeme len na vybavenie žiadosti.', bOk: 'Ďakujeme, žiadosť sme odoslali. Na váš e-mail by mala prísť správa, že sme ju prijali (nie je to zaručené). Termín platí, až keď ho firma potvrdí.', bErr: 'Žiadosť sa nepodarilo odoslať. Skontrolujte údaje a skúste to znova alebo nás kontaktujte priamo.' },
+      bHint: 'Termín platí, až keď ho firma potvrdí. Údaje použijeme len na vybavenie žiadosti.', bOk: 'Ďakujeme, žiadosť sme odoslali. Na váš e-mail by mala prísť správa, že sme ju prijali (nie je to zaručené). Termín platí, až keď ho firma potvrdí.', bErr: 'Žiadosť sa nepodarilo odoslať. Skontrolujte údaje a skúste to znova alebo nás kontaktujte priamo.',
+      lim: "Chat teraz nemôže odpovedať. Nechajte nám kontakt a správu, ozveme sa vám.", lWho: "E-mail alebo telefón", lMsg: "Správa", lSend: "Odoslať kontakt", lOk: "Ďakujeme, správu sme odovzdali firme.", lErr: "Nepodarilo sa odoslať. Skontrolujte e-mail alebo telefón a skúste to znova." },
     cs: { open: 'Napište nám', title: 'Chat', hello: 'Dobrý den, s čím vám můžeme pomoci?', note: 'Odpovídá AI. Neposílejte citlivé údaje.', ph: 'Vaše otázka…', send: 'Odeslat', close: 'Zavřít', err: 'Chat teď neodpovídá. Zkuste to později nebo nás kontaktujte přímo.',
       book: 'Rezervovat termín', bTitle: 'Žádost o rezervaci', fName: 'Jméno', fMail: 'E-mail', fPhone: 'Telefon (nepovinné)', fDate: 'Datum', fTime: 'Čas', fNote: 'Poznámka (nepovinné)', bSend: 'Odeslat žádost', back: 'Zpět na chat',
-      bHint: 'Termín platí, až když ho firma potvrdí. Údaje použijeme jen k vyřízení žádosti.', bOk: 'Děkujeme, žádost jsme odeslali. Na váš e-mail by měla přijít zpráva, že jsme ji přijali (není to zaručeno). Termín platí, až když ho firma potvrdí.', bErr: 'Žádost se nepodařilo odeslat. Zkontrolujte údaje a zkuste to znovu nebo nás kontaktujte přímo.' },
+      bHint: 'Termín platí, až když ho firma potvrdí. Údaje použijeme jen k vyřízení žádosti.', bOk: 'Děkujeme, žádost jsme odeslali. Na váš e-mail by měla přijít zpráva, že jsme ji přijali (není to zaručeno). Termín platí, až když ho firma potvrdí.', bErr: 'Žádost se nepodařilo odeslat. Zkontrolujte údaje a zkuste to znovu nebo nás kontaktujte přímo.',
+      lim: "Chat teď nemůže odpovědět. Nechte nám kontakt a zprávu, ozveme se vám.", lWho: "E-mail nebo telefon", lMsg: "Zpráva", lSend: "Odeslat kontakt", lOk: "Děkujeme, zprávu jsme předali firmě.", lErr: "Odeslání se nepodařilo. Zkontrolujte e-mail nebo telefon a zkuste to znovu." },
     de: { open: 'Schreiben Sie uns', title: 'Chat', hello: 'Guten Tag, wie können wir helfen?', note: 'Es antwortet eine KI. Bitte keine sensiblen Daten senden.', ph: 'Ihre Frage…', send: 'Senden', close: 'Schließen', err: 'Der Chat antwortet gerade nicht. Bitte versuchen Sie es später oder kontaktieren Sie uns direkt.',
       book: 'Termin anfragen', bTitle: 'Reservierungsanfrage', fName: 'Name', fMail: 'E-Mail', fPhone: 'Telefon (optional)', fDate: 'Datum', fTime: 'Uhrzeit', fNote: 'Anmerkung (optional)', bSend: 'Anfrage senden', back: 'Zurück zum Chat',
-      bHint: 'Der Termin gilt erst, wenn das Unternehmen ihn bestätigt. Ihre Daten verwenden wir nur zur Bearbeitung der Anfrage.', bOk: 'Danke, wir haben Ihre Anfrage gesendet. Sie sollten eine E-Mail erhalten, dass sie bei uns eingegangen ist (garantiert ist das nicht). Der Termin gilt erst, wenn das Unternehmen ihn bestätigt.', bErr: 'Die Anfrage konnte nicht gesendet werden. Bitte prüfen Sie die Angaben und versuchen Sie es erneut oder kontaktieren Sie uns direkt.' },
+      bHint: 'Der Termin gilt erst, wenn das Unternehmen ihn bestätigt. Ihre Daten verwenden wir nur zur Bearbeitung der Anfrage.', bOk: 'Danke, wir haben Ihre Anfrage gesendet. Sie sollten eine E-Mail erhalten, dass sie bei uns eingegangen ist (garantiert ist das nicht). Der Termin gilt erst, wenn das Unternehmen ihn bestätigt.', bErr: 'Die Anfrage konnte nicht gesendet werden. Bitte prüfen Sie die Angaben und versuchen Sie es erneut oder kontaktieren Sie uns direkt.',
+      lim: "Der Chat kann gerade nicht antworten. Hinterlassen Sie Kontakt und Nachricht, wir melden uns.", lWho: "E-Mail oder Telefon", lMsg: "Nachricht", lSend: "Kontakt senden", lOk: "Danke, wir haben Ihre Nachricht weitergeleitet.", lErr: "Senden fehlgeschlagen. Bitte prüfen Sie E-Mail oder Telefon und versuchen Sie es erneut." },
     en: { open: 'Chat with us', title: 'Chat', hello: 'Hello, how can we help?', note: 'Answered by AI. Please do not send sensitive data.', ph: 'Your question…', send: 'Send', close: 'Close', err: 'The chat is not responding. Please try later or contact us directly.',
       book: 'Request a booking', bTitle: 'Booking request', fName: 'Name', fMail: 'E-mail', fPhone: 'Phone (optional)', fDate: 'Date', fTime: 'Time', fNote: 'Note (optional)', bSend: 'Send request', back: 'Back to chat',
-      bHint: 'The date only counts once the business confirms it. We use your details only to handle the request.', bOk: 'Thank you, your request has been sent. You should get an e-mail saying we received it (this is not guaranteed). The date only counts once the business confirms it.', bErr: 'The request could not be sent. Please check the details and try again or contact us directly.' }
+      bHint: 'The date only counts once the business confirms it. We use your details only to handle the request.', bOk: 'Thank you, your request has been sent. You should get an e-mail saying we received it (this is not guaranteed). The date only counts once the business confirms it.', bErr: 'The request could not be sent. Please check the details and try again or contact us directly.',
+      lim: "The chat cannot answer right now. Leave your contact and message and we will get back to you.", lWho: "E-mail or phone", lMsg: "Message", lSend: "Send contact", lOk: "Thank you, your message has been passed to the business.", lErr: "Sending failed. Please check the e-mail or phone and try again." }
   };
   var lang = (s.getAttribute('data-lang') || document.documentElement.lang || 'en').slice(0, 2);
   if (!T[lang]) lang = 'en';
@@ -54,6 +58,7 @@
     '.rf textarea{resize:vertical;min-height:54px}.rf .row{display:flex;gap:8px}.rf .row label{flex:1;min-width:0}' +
     '.rf .hint{font-size:12px;color:#5b6b66}.rf .msg{padding:9px 12px;border-radius:12px;background:#F1F4F2}.rf .bad{background:#fde8e8}' +
     '.rf .alt{background:transparent;color:#102A25;text-decoration:underline;padding:6px}' +
+    '.lf{display:flex;flex-direction:column;gap:6px;flex-shrink:0}.lf input,.lf textarea{border:1px solid #cfd8d4;border-radius:10px;padding:8px 10px;font-size:16px;color:#102A25;background:#fff;width:100%}.lf textarea{resize:vertical;min-height:54px}' +
     '.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}' +
     '</style>';
   function el(tag, cls, text) {
@@ -183,6 +188,40 @@
       .catch(function () { note(t.bErr, true); })
       .then(function () { rSend.disabled = false; });
   };
+  // Kontaktný formulár, keď chat nemôže odpovedať (vyčerpaný limit alebo porucha): správa príde majiteľovi.
+  var leadShown = false;
+  function leadForm(question) {
+    if (leadShown) return;
+    leadShown = true;
+    var lf = el('form', 'lf');
+    lf.setAttribute('novalidate', '');
+    var n = field(t.fName, 'text', 'meno', { maxLength: 80, autocomplete: 'name' });
+    var c = field(t.lWho, 'text', 'kontakt', { maxLength: 120 });
+    var m = field(t.lMsg, 'textarea', 'sprava', { maxLength: 600, value: question });
+    var msg = el('div', 'm');
+    msg.style.display = 'none';
+    var b = el('button', '', t.lSend);
+    b.type = 'submit';
+    [n.l, c.l, m.l, msg, b].forEach(function (x) { lf.appendChild(x); });
+    log.appendChild(lf);
+    log.scrollTop = log.scrollHeight;
+    lf.onsubmit = function (ev) {
+      ev.preventDefault();
+      if (b.disabled) return;
+      var fail = function () { msg.textContent = t.lErr; msg.style.display = ''; b.disabled = false; };
+      var text = m.i.value.trim(), who = c.i.value.trim();
+      if (text.length < 2 || who.length < 5) { fail(); return; }
+      b.disabled = true;
+      fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ key: key, conversation: conv, message: text, lead: { name: n.i.value.trim(), contact: who } }) })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (!d || !d.ok) { fail(); return; }
+          lf.textContent = '';
+          lf.appendChild(el('div', 'm', t.lOk));
+        })
+        .catch(fail);
+    };
+  }
   form.onsubmit = function (ev) {
     ev.preventDefault();
     var q = input.value.trim();
@@ -194,7 +233,11 @@
     // text/plain = bez preflight požiadavky, server si JSON rozoberie sám.
     fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ key: key, conversation: conv, message: q }) })
       .then(function (r) { return r.json(); })
-      .then(function (d) { wait.textContent = d && d.ok ? d.answer : t.err; })
+      .then(function (d) {
+        if (d && d.ok) { wait.textContent = d.answer; return; }
+        if (d && ['monthly_limit', 'conversation_limit', 'rate_limited', 'unavailable'].indexOf(d.error) >= 0) { wait.textContent = t.lim; leadForm(q); return; }
+        wait.textContent = t.err;
+      })
       .catch(function () { wait.textContent = t.err; })
       .then(function () { send.disabled = false; log.scrollTop = log.scrollHeight; });
   };
