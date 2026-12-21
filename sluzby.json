@@ -206,9 +206,9 @@
    "row": "Technické SEO a rýchlosť",
    "name": "Technické SEO a rýchlosť",
    "short": "Online kontrola rýchlosti a kľúčové slová z Google Search Console.",
-   "lead": "Web online kontrolujeme tak, aby skóre v PageSpeed Insights a Core Web Vitals (oficiálne nástroje Google) neklesalo pod 95. Až na technicky pripravenej stránke sa naplno prejavia blogy a texty. Do textov webu zapracujeme kľúčové slová z Google Search Console, teda len slová, ktoré vaši zákazníci vo vašej lokalite práve hľadajú.",
+   "lead": "Web online kontrolujeme tak, aby skóre v PageSpeed Insights a Core Web Vitals (oficiálne nástroje Google) neklesalo pod 95 (medián 3 meraní). Až na technicky pripravenej stránke sa naplno prejavia blogy a texty. Do textov webu zapracujeme kľúčové slová z Google Search Console, teda len slová, ktoré vaši zákazníci vo vašej lokalite práve hľadajú.",
    "ai": [
-    "Online kontroluje PageSpeed Insights a Core Web Vitals na mobile aj počítači, aby skóre neklesalo pod 95.",
+    "Online kontroluje PageSpeed Insights a Core Web Vitals na mobile aj počítači, aby skóre neklesalo pod 95 (medián 3 meraní).",
     "Z Google Search Console zistí, aké slová hľadajú vaši zákazníci vo vašej lokalite, a zapracuje ich do textov webu.",
     "Skontroluje indexáciu a urobí dávku technických opráv so zálohou."
    ],
@@ -216,7 +216,7 @@
    "benefits": [
     [
      "Rýchly web udrží návštevníka",
-     "Rýchlosť kontrolujeme online na mobile aj počítači a držíme ju nad 95 bodmi. Podľa Googlu rýchlo načítané stránky lepšie udržia návštevníkov.",
+     "Rýchlosť kontrolujeme online na mobile aj počítači a držíme ju nad 95 bodmi (medián 3 meraní). Podľa Googlu rýchlo načítané stránky lepšie udržia návštevníkov.",
      "web.dev (Google)",
      "https://web.dev/learn/performance/why-speed-matters"
     ],
