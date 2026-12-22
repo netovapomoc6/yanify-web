@@ -25,12 +25,14 @@
     </style>
   <link rel="icon" href="/favicon.ico"/><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
-window.mrLoadGa=function(){window['ga-disable-G-P94LMB7QLD']=false;gtag('consent','update',{analytics_storage:'granted'});if(window.mrGaLoaded)return;window.mrGaLoaded=true;
+window.mrLoadGa=function(){window['ga-disable-G-P94LMB7QLD']=false;gtag('consent','update',{analytics_storage:'granted'});window.clarity&&window.clarity('consent');if(window.mrGaLoaded)return;window.mrGaLoaded=true;
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-P94LMB7QLD';document.head.appendChild(s);
 gtag('js',new Date());gtag('config','G-P94LMB7QLD');
 var v=document.createElement('script');v.async=true;v.src='/web-vitals-5.3.0.js';v.onload=function(){var w=window.webVitals;if(!w)return;
 var f=function(m){window.mrTrack('cwv_'+m.name.toLowerCase()+'_'+({good:'dobre',poor:'zle'}[m.rating]||'stredne'),{value:m.delta,metric_id:m.id,metric_value:m.value,non_interaction:true})};
-w.onLCP(f);w.onINP(f);w.onCLS(f)};document.head.appendChild(v);};
+w.onLCP(f);w.onINP(f);w.onCLS(f)};document.head.appendChild(v);
+if(!window.mrClarityLoaded){window.mrClarityLoaded=true;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script','zwyxdhypa1')}
+window.clarity&&window.clarity('consent');};
 (function(){var K='mr.src',ok=function(){try{return localStorage.getItem('mr.consent')==='granted'}catch(e){return false}};
 var cut=function(x,n){return String(x||'').slice(0,n||80)},cur=null;
 try{var q=new URLSearchParams(location.search),g=function(k){return cut(q.get(k)).toLowerCase()},r='';
@@ -54,10 +56,10 @@ var L=(function(){var l='';try{l=(JSON.parse(localStorage.getItem('aiwebplus.lan
 if(!l){l=(navigator.languages&&navigator.languages[0])||navigator.language||'en'}l=String(l).slice(0,2).toLowerCase();
 return {sk:1,cs:1,de:1,en:1}[l]?l:'en'})();
 var T={
-sk:{t:'Súbory cookie',m:'Používame analytické cookies (Google Analytics), aby sme vedeli, ako sa web používa. Zapneme ich len s vaším súhlasom.',a:'Prijať',d:'Odmietnuť',p:'Ochrana osobných údajov',c:'Cookies',u:'/legal/privacy-sk'},
-cs:{t:'Soubory cookie',m:'Používáme analytické cookies (Google Analytics), abychom věděli, jak se web používá. Zapneme je jen s vaším souhlasem.',a:'Přijmout',d:'Odmítnout',p:'Ochrana osobních údajů',c:'Cookies',u:'/legal/privacy-sk'},
-de:{t:'Cookies',m:'Wir verwenden Analyse-Cookies (Google Analytics), um zu verstehen, wie die Website genutzt wird. Nur mit Ihrer Einwilligung.',a:'Akzeptieren',d:'Ablehnen',p:'Datenschutz',c:'Cookies',u:'/legal/privacy-en'},
-en:{t:'Cookies',m:'We use analytics cookies (Google Analytics) to understand how the site is used. They are only turned on with your consent.',a:'Accept',d:'Reject',p:'Privacy policy',c:'Cookies',u:'/legal/privacy-en'}}[L];
+sk:{t:'Súbory cookie',m:'Používame analytické cookies (Google Analytics) a Microsoft Clarity (záznam správania návštevníkov, anonymizovaný), aby sme vedeli, ako sa web používa. Zapneme ich len s vaším súhlasom.',a:'Prijať',d:'Odmietnuť',p:'Ochrana osobných údajov',c:'Cookies',u:'/legal/privacy-sk'},
+cs:{t:'Soubory cookie',m:'Používáme analytické cookies (Google Analytics) a Microsoft Clarity (záznam chování návštěvníků, anonymizovaný), abychom věděli, jak se web používá. Zapneme je jen s vaším souhlasem.',a:'Přijmout',d:'Odmítnout',p:'Ochrana osobních údajů',c:'Cookies',u:'/legal/privacy-sk'},
+de:{t:'Cookies',m:'Wir verwenden Analyse-Cookies (Google Analytics) und Microsoft Clarity (Aufzeichnung des Besucherverhaltens, anonymisiert), um zu verstehen, wie die Website genutzt wird. Nur mit Ihrer Einwilligung.',a:'Akzeptieren',d:'Ablehnen',p:'Datenschutz',c:'Cookies',u:'/legal/privacy-en'},
+en:{t:'Cookies',m:'We use analytics cookies (Google Analytics) and Microsoft Clarity (visitor behaviour recording, anonymised) to understand how the site is used. They are only turned on with your consent.',a:'Accept',d:'Reject',p:'Privacy policy',c:'Cookies',u:'/legal/privacy-en'}}[L];
 var css='#mr-cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;background:#0B2A2D;color:#ECF4F1;border:1px solid #11393C;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:14px 16px;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}'
 +'#mr-cc p{margin:0;flex:1 1 320px;min-width:0}#mr-cc b{color:#5EEAD4;margin-right:4px}#mr-cc a{color:#5EEAD4;text-decoration:underline}'
 +'#mr-cc .mr-b{display:flex;gap:8px;flex:0 0 auto}#mr-cc button{font-family:inherit;font-weight:600;font-size:14px;line-height:1.1;min-width:110px;min-height:40px;padding:10px 16px;border-radius:999px;border:1.5px solid #5EEAD4;background:transparent;color:#ECF4F1;cursor:pointer}'
@@ -66,7 +68,7 @@ var css='#mr-cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:21474830
 +'@media (max-width:520px){#mr-cc{left:8px;right:8px;bottom:8px;padding:12px;font-size:13px}#mr-cc .mr-b{width:100%}#mr-cc button{flex:1 1 0;min-width:0}}';
 function el(tag,attrs,txt){var e=document.createElement(tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(txt)e.textContent=txt;return e}
 function clearGa(){try{document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n)){var h=location.hostname.split('.');for(var i=0;i<h.length;i++){var d=h.slice(i).join('.');document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+d;}document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}})}catch(e){}}
-function choose(v){set(v);if(v==='granted'){window.mrLoadGa&&window.mrLoadGa();window.mrSaveSource&&window.mrSaveSource()}else{try{localStorage.removeItem('mr.src')}catch(e){}if(window.mrGaLoaded){gtag('consent','update',{analytics_storage:'denied'});window['ga-disable-G-P94LMB7QLD']=true}clearGa()}hide();reopenBtn()}
+function choose(v){set(v);if(v==='granted'){window.mrLoadGa&&window.mrLoadGa();window.mrSaveSource&&window.mrSaveSource()}else{try{localStorage.removeItem('mr.src')}catch(e){}if(window.clarity)window.clarity('consent',false);if(window.mrGaLoaded){gtag('consent','update',{analytics_storage:'denied'});window['ga-disable-G-P94LMB7QLD']=true}clearGa()}hide();reopenBtn()}
 function hide(){var b=document.getElementById('mr-cc');if(b)b.parentNode.removeChild(b)}
 function reopenBtn(){if(document.getElementById('mr-cc-r'))return;var r=el('button',{id:'mr-cc-r',type:'button','aria-label':T.t},T.c);r.onclick=function(){r.parentNode.removeChild(r);show()};document.body.appendChild(r)}
 function show(){if(document.getElementById('mr-cc'))return;var b=el('div',{id:'mr-cc',role:'dialog','aria-live':'polite','aria-label':T.t});
