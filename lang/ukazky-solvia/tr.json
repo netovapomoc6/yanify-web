@@ -157,9 +157,9 @@
  "t156": "Keşif ve tasarım ücretsizdir. Bir iş günü içinde size dönüş yaparız.",
  "t157": "Keşif ayarla",
  "t158": "(Hakkımızda)",
- "t159": "Ekip,",
- "t160": "güneşi",
- "t161": "<span class=\"hl\">sever.</span>",
+ "t159": "Güneşi",
+ "t160": "seven",
+ "t161": "<span class=\"hl\">bir ekip.</span>",
  "t162": "Biz elektrikçi, projeci ve montajcıyız. Tek bir iş yapıyoruz: eviniz kendi enerjisini üretsin, siz de bunu düşünmek zorunda kalmayın.",
  "t163": "(Örnek firma)",
  "t164": "(Neden yapıyoruz)",
@@ -266,7 +266,7 @@
  "t265": "Tasarrufu hesapla",
  "meta.title": "Solvia | Yanify'den web sitesi örneği",
  "meta.desc": "Solvia: fotovoltaik, bataryalar, ısı pompaları, klimalar ve anahtar teslim teşvikler. Yanify'den web sitesi örneği.",
- "x01": "TASARRUFUNU HESAPLA · TASARRUFUNU HESAPLA ·",
+ "x01": "TASARRUFUNU HESAPLA · TASARRUFUNU HESAPLA · ",
  "x02": "Fotovoltaik|Bataryalar|Isı Pompaları|Klimalar|Teşvikler|Servis",
  "x03": "Ankara|İzmir|Bursa|Antalya|Adana|İstanbul"
 }
