@@ -915,5 +915,14 @@
  },
  "ftr.10": {
   "ctx": "p"
+ },
+ "ukazky.17": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.18": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.19": {
+  "ctx": "a"
  }
 }

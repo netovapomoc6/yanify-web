@@ -24,8 +24,8 @@ let body = html.slice(html.indexOf('<body'));
 const guard = [];
 body = body.replace(/<(script|style|svg|noscript)\b[\s\S]*?<\/\1>/g, (m) => { guard.push(m); return '\u0001' + (guard.length - 1) + '\u0002'; });
 
-// 1) listové prvky: text, prípadne s <em>/<br>
-const LEAF = /<(a|span|h1|h2|h3|h4|h5|h6|p|b|strong|small|li|label|button|div|td|th|summary|figcaption|option|dt|dd|em|i|cite|blockquote)(\s[^>]*)?>((?:[^<]|<(?:em|strong|b|i)>[^<]*<\/(?:em|strong|b|i)>|<br\s*\/?>)+)<\/\1>/g;
+// 1) listové prvky: text, prípadne s <em>/<br> alebo zvýrazneným slovom <span class="hl">
+const LEAF = /<(a|span|h1|h2|h3|h4|h5|h6|p|b|strong|small|li|label|button|div|td|th|summary|figcaption|option|dt|dd|em|i|cite|blockquote)(\s[^>]*)?>((?:[^<]|<(?:em|strong|b|i)>[^<]*<\/(?:em|strong|b|i)>|<span class="hl">[^<]*<\/span>|<br\s*\/?>)+)<\/\1>/g;
 body = body.replace(LEAF, (m, tag, attrs = '', inner) => {
   const text = inner.trim();
   if (!/\p{L}{2,}/u.test(text.replace(/<[^>]*>/g, ''))) return m; // čísla, „01“
