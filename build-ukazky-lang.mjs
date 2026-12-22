@@ -18,6 +18,7 @@ const PAGES = [
   { set: 'ukazky-makler', dir: 'makler', file: 'index.html' },
   { set: 'ukazky-ubytovanie', dir: 'ubytovanie', file: 'index.html' },
   { set: 'ukazky-atelier', dir: 'atelier', file: 'index.html' },
+  { set: 'ukazky-solvia', dir: 'solvia', file: 'index.html' },
   ...['sluzby', 'cennik', 'kontakt', 'o-nas', 'realizacie', 'rekonstrukcie'].map((p) => ({ set: 'ukazky-atelier-' + p, dir: 'atelier', file: p + '.html' })),
 ];
 const OGL = { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', pl: 'pl_PL', hu: 'hu_HU', uk: 'uk_UA', es: 'es_ES', pt: 'pt_PT', fr: 'fr_FR', it: 'it_IT', nl: 'nl_NL', ro: 'ro_RO', hr: 'hr_HR', sl: 'sl_SI', sv: 'sv_SE', da: 'da_DK', fi: 'fi_FI', no: 'nb_NO', el: 'el_GR', tr: 'tr_TR', bg: 'bg_BG', ar: 'ar_AR', ja: 'ja_JP', zh: 'zh_CN' };

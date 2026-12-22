@@ -6,6 +6,7 @@
 Ukážkové weby s vymyslenými firmami, ktoré ukazujú, ako môže vyzerať web vytvorený v Yanify.
 
 - [Lipa Atelier – stavby, interiéry a záhrady (viacstránkový web)](https://yanify.com/ukazky/atelier/): úvod, služby, rekonštrukcie, cenník s kalkulačkou, realizácie, o nás, kontakt
+- [Solvia – fotovoltika, batérie a tepelné čerpadlá](https://yanify.com/ukazky/solvia/): služby, kalkulačka úspory, o nás, kontakt
 - [Alvern Reality – realitný maklér](https://yanify.com/ukazky/makler/): predaj a kúpa nehnuteľností
 - [Vila Borievka – ubytovanie v horách](https://yanify.com/ukazky/ubytovanie/): izby, galéria, rezervácia
 - [Meridian Geodézia – geodetické služby](https://yanify.com/ukazky/geodezia/): zememeračské práce a katastrálne konanie

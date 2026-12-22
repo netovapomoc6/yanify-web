@@ -1,0 +1,855 @@
+{
+ "t01": {
+  "ctx": "text sekcie"
+ },
+ "t02": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t03": {
+  "ctx": "text sekcie"
+ },
+ "t04": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t05": {
+  "ctx": "text sekcie"
+ },
+ "t06": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t07": {
+  "ctx": "text sekcie"
+ },
+ "t08": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t09": {
+  "ctx": "text sekcie"
+ },
+ "t10": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t11": {
+  "ctx": "popisok alebo štítok",
+  "note": "Label in a counter \"(Services) 01 / 05\"."
+ },
+ "t12": {
+  "ctx": "popisok alebo štítok",
+  "note": "Unit after a number in the calculator: \"payback in 6 years\" (used for 5 and more)."
+ },
+ "t13": {
+  "ctx": "popisok alebo štítok",
+  "note": "Unit after a decimal number in the calculator: \"payback in 4.2 years\" (used below 5)."
+ },
+ "t14": {
+  "ctx": "odkaz v menu",
+  "keep": [
+   "Solvia"
+  ]
+ },
+ "t15": {
+  "ctx": "odkaz v menu"
+ },
+ "t16": {
+  "ctx": "odkaz v menu"
+ },
+ "t17": {
+  "ctx": "odkaz v menu"
+ },
+ "t18": {
+  "ctx": "odkaz v menu"
+ },
+ "t19": {
+  "ctx": "odkaz v menu"
+ },
+ "t20": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t21": {
+  "ctx": "text sekcie",
+  "keep": [
+   "Solvia"
+  ]
+ },
+ "t22": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 1 of the hero headline \"Slnko pracuje. Vy cestujete.\" (The sun works. You travel.)"
+ },
+ "t23": {
+  "ctx": "popisok alebo štítok",
+  "note": "Second line of the hero headline: the pronoun \"You\" followed by a rotating verb (travel / dance / save / live). In languages that drop the pronoun still give a short natural lead-in word; capitalised."
+ },
+ "t24": {
+  "ctx": "popisok alebo štítok",
+  "note": "One rotating verb that completes the hero headline line \"Vy ___\" (You travel. / You dance. / You save. / You live.), second person formal/plural, ends with a full stop, lower-case unless the language requires otherwise."
+ },
+ "t25": {
+  "ctx": "popisok alebo štítok",
+  "note": "One rotating verb that completes the hero headline line \"Vy ___\" (You travel. / You dance. / You save. / You live.), second person formal/plural, ends with a full stop, lower-case unless the language requires otherwise."
+ },
+ "t26": {
+  "ctx": "popisok alebo štítok",
+  "note": "One rotating verb that completes the hero headline line \"Vy ___\" (You travel. / You dance. / You save. / You live.), second person formal/plural, ends with a full stop, lower-case unless the language requires otherwise."
+ },
+ "t27": {
+  "ctx": "popisok alebo štítok",
+  "note": "One rotating verb that completes the hero headline line \"Vy ___\" (You travel. / You dance. / You save. / You live.), second person formal/plural, ends with a full stop, lower-case unless the language requires otherwise."
+ },
+ "t28": {
+  "ctx": "text sekcie"
+ },
+ "t29": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t30": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t31": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t32": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t33": {
+  "ctx": "text sekcie"
+ },
+ "t34": {
+  "ctx": "text sekcie"
+ },
+ "t35": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t36": {
+  "ctx": "text sekcie"
+ },
+ "t37": {
+  "ctx": "text sekcie"
+ },
+ "t38": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t39": {
+  "ctx": "text sekcie"
+ },
+ "t40": {
+  "ctx": "text sekcie"
+ },
+ "t41": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t42": {
+  "ctx": "text sekcie"
+ },
+ "t43": {
+  "ctx": "text sekcie"
+ },
+ "t44": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t45": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t46": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t47": {
+  "ctx": "text sekcie"
+ },
+ "t48": {
+  "ctx": "text sekcie"
+ },
+ "t49": {
+  "ctx": "text sekcie"
+ },
+ "t50": {
+  "ctx": "text sekcie"
+ },
+ "t51": {
+  "ctx": "text sekcie"
+ },
+ "t52": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t53": {
+  "ctx": "text sekcie"
+ },
+ "t54": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t55": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t56": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t57": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t58": {
+  "ctx": "text sekcie"
+ },
+ "t59": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t60": {
+  "ctx": "päta stránky"
+ },
+ "t61": {
+  "ctx": "text sekcie"
+ },
+ "t62": {
+  "ctx": "text sekcie"
+ },
+ "t63": {
+  "ctx": "text sekcie"
+ },
+ "t64": {
+  "ctx": "text sekcie"
+ },
+ "t65": {
+  "ctx": "text sekcie"
+ },
+ "t66": {
+  "ctx": "text sekcie"
+ },
+ "t67": {
+  "ctx": "text sekcie"
+ },
+ "t68": {
+  "ctx": "text sekcie"
+ },
+ "t69": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t70": {
+  "ctx": "text sekcie"
+ },
+ "t71": {
+  "ctx": "text sekcie"
+ },
+ "t72": {
+  "ctx": "text sekcie"
+ },
+ "t73": {
+  "ctx": "text sekcie"
+ },
+ "t74": {
+  "ctx": "text sekcie"
+ },
+ "t75": {
+  "ctx": "text sekcie"
+ },
+ "t76": {
+  "ctx": "text sekcie"
+ },
+ "t77": {
+  "ctx": "text sekcie"
+ },
+ "t78": {
+  "ctx": "text sekcie"
+ },
+ "t79": {
+  "ctx": "text sekcie"
+ },
+ "t80": {
+  "ctx": "text sekcie"
+ },
+ "t81": {
+  "ctx": "text sekcie"
+ },
+ "t82": {
+  "ctx": "text sekcie"
+ },
+ "t83": {
+  "ctx": "text sekcie"
+ },
+ "t84": {
+  "ctx": "text sekcie"
+ },
+ "t85": {
+  "ctx": "text sekcie"
+ },
+ "t86": {
+  "ctx": "text sekcie"
+ },
+ "t87": {
+  "ctx": "text sekcie"
+ },
+ "t88": {
+  "ctx": "text sekcie"
+ },
+ "t89": {
+  "ctx": "text sekcie"
+ },
+ "t90": {
+  "ctx": "text sekcie"
+ },
+ "t91": {
+  "ctx": "text sekcie"
+ },
+ "t92": {
+  "ctx": "text sekcie"
+ },
+ "t93": {
+  "ctx": "text sekcie"
+ },
+ "t94": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t95": {
+  "ctx": "päta stránky"
+ },
+ "t96": {
+  "ctx": "text sekcie"
+ },
+ "t97": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 1 of the two-line heading \"Elektráreň / na streche.\" (A power plant / on your roof.). Translate the whole heading naturally and return only line 1."
+ },
+ "t98": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 2 of the two-line heading \"Elektráreň / na streche.\" (A power plant / on your roof.). Return only line 2."
+ },
+ "t99": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t100": {
+  "ctx": "text sekcie"
+ },
+ "t101": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t102": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t103": {
+  "ctx": "text sekcie"
+ },
+ "t104": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t105": {
+  "ctx": "text sekcie"
+ },
+ "t106": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t107": {
+  "ctx": "text sekcie"
+ },
+ "t108": {
+  "ctx": "text sekcie"
+ },
+ "t109": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t110": {
+  "ctx": "text sekcie"
+ },
+ "t111": {
+  "ctx": "text sekcie"
+ },
+ "t112": {
+  "ctx": "text sekcie"
+ },
+ "t113": {
+  "ctx": "text sekcie"
+ },
+ "t114": {
+  "ctx": "text sekcie"
+ },
+ "t115": {
+  "ctx": "text sekcie"
+ },
+ "t116": {
+  "ctx": "text sekcie"
+ },
+ "t117": {
+  "ctx": "text sekcie"
+ },
+ "t118": {
+  "ctx": "text sekcie"
+ },
+ "t119": {
+  "ctx": "text sekcie"
+ },
+ "t120": {
+  "ctx": "text sekcie"
+ },
+ "t121": {
+  "ctx": "text sekcie"
+ },
+ "t122": {
+  "ctx": "text sekcie"
+ },
+ "t123": {
+  "ctx": "text sekcie"
+ },
+ "t124": {
+  "ctx": "text sekcie"
+ },
+ "t125": {
+  "ctx": "text sekcie"
+ },
+ "t126": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t127": {
+  "ctx": "text sekcie"
+ },
+ "t128": {
+  "ctx": "text sekcie"
+ },
+ "t129": {
+  "ctx": "text sekcie"
+ },
+ "t130": {
+  "ctx": "text sekcie"
+ },
+ "t131": {
+  "ctx": "text sekcie"
+ },
+ "t132": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t133": {
+  "ctx": "text sekcie"
+ },
+ "t134": {
+  "ctx": "text sekcie"
+ },
+ "t135": {
+  "ctx": "text sekcie"
+ },
+ "t136": {
+  "ctx": "text sekcie"
+ },
+ "t137": {
+  "ctx": "text sekcie"
+ },
+ "t138": {
+  "ctx": "text sekcie"
+ },
+ "t139": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t140": {
+  "ctx": "text sekcie"
+ },
+ "t141": {
+  "ctx": "text sekcie"
+ },
+ "t142": {
+  "ctx": "text sekcie"
+ },
+ "t143": {
+  "ctx": "text sekcie"
+ },
+ "t144": {
+  "ctx": "text sekcie"
+ },
+ "t145": {
+  "ctx": "text sekcie"
+ },
+ "t146": {
+  "ctx": "text sekcie"
+ },
+ "t147": {
+  "ctx": "text sekcie"
+ },
+ "t148": {
+  "ctx": "text sekcie"
+ },
+ "t149": {
+  "ctx": "text sekcie"
+ },
+ "t150": {
+  "ctx": "text sekcie"
+ },
+ "t151": {
+  "ctx": "text sekcie"
+ },
+ "t152": {
+  "ctx": "text sekcie"
+ },
+ "t153": {
+  "ctx": "text sekcie"
+ },
+ "t154": {
+  "ctx": "text sekcie"
+ },
+ "t155": {
+  "ctx": "text sekcie"
+ },
+ "t156": {
+  "ctx": "text sekcie"
+ },
+ "t157": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t158": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t159": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 1 of the three-line heading \"Partia, ktorá / má slnko / rada.\" (A crew that / loves / the sun.). Translate the whole heading naturally, split it into three short lines and return only line 1."
+ },
+ "t160": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 2 of the three-line heading \"Partia, ktorá / má slnko / rada.\" (A crew that / loves / the sun.). Return only line 2."
+ },
+ "t161": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 3 (highlighted last words) of the three-line heading \"Partia, ktorá / má slnko / rada.\" (A crew that / loves / the sun.). Return only line 3, ends with a full stop."
+ },
+ "t162": {
+  "ctx": "text sekcie"
+ },
+ "t163": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t164": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t165": {
+  "ctx": "text sekcie"
+ },
+ "t166": {
+  "ctx": "text sekcie"
+ },
+ "t167": {
+  "ctx": "text sekcie"
+ },
+ "t168": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t169": {
+  "ctx": "text sekcie"
+ },
+ "t170": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t171": {
+  "ctx": "text sekcie"
+ },
+ "t172": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t173": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t174": {
+  "ctx": "text sekcie"
+ },
+ "t175": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t176": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t177": {
+  "ctx": "text sekcie"
+ },
+ "t178": {
+  "ctx": "text sekcie"
+ },
+ "t179": {
+  "ctx": "text sekcie"
+ },
+ "t180": {
+  "ctx": "text sekcie"
+ },
+ "t181": {
+  "ctx": "text sekcie"
+ },
+ "t182": {
+  "ctx": "text sekcie"
+ },
+ "t183": {
+  "ctx": "text sekcie"
+ },
+ "t184": {
+  "ctx": "text sekcie"
+ },
+ "t185": {
+  "ctx": "text sekcie"
+ },
+ "t186": {
+  "ctx": "text sekcie"
+ },
+ "t187": {
+  "ctx": "text sekcie"
+ },
+ "t188": {
+  "ctx": "text sekcie"
+ },
+ "t189": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t190": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t191": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 1 of the two-line heading \"Ozvite / sa.\" (Get in / touch.). Return only line 1."
+ },
+ "t192": {
+  "ctx": "popisok alebo štítok",
+  "note": "Line 2 (highlighted) of the two-line heading \"Ozvite / sa.\" (Get in / touch.). Return only line 2, ends with a full stop."
+ },
+ "t193": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t194": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t195": {
+  "ctx": "text sekcie"
+ },
+ "t196": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t197": {
+  "ctx": "text sekcie"
+ },
+ "t198": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t199": {
+  "ctx": "text sekcie"
+ },
+ "t200": {
+  "ctx": "päta stránky"
+ },
+ "t201": {
+  "ctx": "text sekcie"
+ },
+ "t202": {
+  "ctx": "text sekcie"
+ },
+ "t203": {
+  "ctx": "text sekcie"
+ },
+ "t204": {
+  "ctx": "text sekcie"
+ },
+ "t205": {
+  "ctx": "text sekcie"
+ },
+ "t206": {
+  "ctx": "text sekcie"
+ },
+ "t207": {
+  "ctx": "text sekcie"
+ },
+ "t208": {
+  "ctx": "text sekcie"
+ },
+ "t209": {
+  "ctx": "text sekcie"
+ },
+ "t210": {
+  "ctx": "text sekcie"
+ },
+ "t211": {
+  "ctx": "text sekcie"
+ },
+ "t212": {
+  "ctx": "text sekcie"
+ },
+ "t213": {
+  "ctx": "text sekcie"
+ },
+ "t214": {
+  "ctx": "text sekcie"
+ },
+ "t215": {
+  "ctx": "text sekcie"
+ },
+ "t216": {
+  "ctx": "text sekcie"
+ },
+ "t217": {
+  "ctx": "text sekcie"
+ },
+ "t218": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t219": {
+  "ctx": "päta stránky"
+ },
+ "t220": {
+  "ctx": "text sekcie"
+ },
+ "t221": {
+  "ctx": "päta stránky",
+  "keep": [
+   "Solvia"
+  ]
+ },
+ "t222": {
+  "ctx": "odkaz v menu"
+ },
+ "t223": {
+  "ctx": "odkaz v menu"
+ },
+ "t224": {
+  "ctx": "odkaz v menu"
+ },
+ "t225": {
+  "ctx": "odkaz v menu"
+ },
+ "t226": {
+  "ctx": "popisok alebo štítok"
+ },
+ "t227": {
+  "ctx": "popisok alebo štítok",
+  "keep": [
+   "Solvia"
+  ]
+ },
+ "t228": {
+  "ctx": "alt text fotografie"
+ },
+ "t229": {
+  "ctx": "alt text fotografie"
+ },
+ "t230": {
+  "ctx": "alt text fotografie"
+ },
+ "t231": {
+  "ctx": "alt text fotografie"
+ },
+ "t232": {
+  "ctx": "alt text fotografie"
+ },
+ "t233": {
+  "ctx": "alt text fotografie"
+ },
+ "t234": {
+  "ctx": "alt text fotografie"
+ },
+ "t235": {
+  "ctx": "alt text fotografie"
+ },
+ "t236": {
+  "ctx": "alt text fotografie"
+ },
+ "t237": {
+  "ctx": "alt text fotografie"
+ },
+ "t238": {
+  "ctx": "alt text fotografie"
+ },
+ "t239": {
+  "ctx": "alt text fotografie"
+ },
+ "t240": {
+  "ctx": "alt text fotografie"
+ },
+ "t241": {
+  "ctx": "alt text fotografie"
+ },
+ "t242": {
+  "ctx": "alt text fotografie"
+ },
+ "t243": {
+  "ctx": "alt text fotografie"
+ },
+ "t244": {
+  "ctx": "alt text fotografie"
+ },
+ "t245": {
+  "ctx": "alt text fotografie"
+ },
+ "t246": {
+  "ctx": "alt text fotografie"
+ },
+ "t247": {
+  "ctx": "alt text fotografie"
+ },
+ "t248": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t249": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t250": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t251": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t252": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t253": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t254": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "note": "Part 1 of 3 of ONE sentence split by small inline photos: \"Navrhneme systém presne na vašu strechu, | vybavíme povolenia aj dotáciu a namontujeme ho v dohodnutom termíne. Vy už len | sledujete, ako faktúry klesajú.\" Return only part 1; the three parts must read as one fluent sentence."
+ },
+ "t255": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "note": "Part 2 of 3 of ONE sentence split by small inline photos: \"Navrhneme systém presne na vašu strechu, | vybavíme povolenia aj dotáciu a namontujeme ho v dohodnutom termíne. Vy už len | sledujete, ako faktúry klesajú.\" Return only part 2; the three parts must read as one fluent sentence."
+ },
+ "t256": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "note": "Part 3 of 3 of ONE sentence split by small inline photos: \"Navrhneme systém presne na vašu strechu, | vybavíme povolenia aj dotáciu a namontujeme ho v dohodnutom termíne. Vy už len | sledujete, ako faktúry klesajú.\" Return only part 3; the three parts must read as one fluent sentence."
+ },
+ "t257": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t258": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t259": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t260": {
+  "ctx": "text vedľa ikony alebo poľa"
+ },
+ "t261": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "note": "Part 1 of 3 of ONE text split by small inline photos: \"Začínali sme s jedným rebríkom | a presvedčením, že elektrina zo strechy má byť bežná vec, nie veda. Dnes robíme to isté, len s väčšou partiou | a s klientmi, ktorí nás posielajú k susedom.\" Return only part 1; the parts must read fluently one after another."
+ },
+ "t262": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "note": "Part 2 of 3 of ONE text split by small inline photos: \"Začínali sme s jedným rebríkom | a presvedčením, že elektrina zo strechy má byť bežná vec, nie veda. Dnes robíme to isté, len s väčšou partiou | a s klientmi, ktorí nás posielajú k susedom.\" Return only part 2; the parts must read fluently one after another."
+ },
+ "t263": {
+  "ctx": "text vedľa ikony alebo poľa",
+  "note": "Part 3 of 3 of ONE text split by small inline photos: \"Začínali sme s jedným rebríkom | a presvedčením, že elektrina zo strechy má byť bežná vec, nie veda. Dnes robíme to isté, len s väčšou partiou | a s klientmi, ktorí nás posielajú k susedom.\" Return only part 3; the parts must read fluently one after another."
+ },
+ "t264": {
+  "ctx": "aria-label"
+ },
+ "t265": {
+  "ctx": "aria-label"
+ },
+ "meta.title": {
+  "ctx": "titulok stránky v prehliadači",
+  "keep": [
+   "Solvia"
+  ]
+ },
+ "meta.desc": {
+  "ctx": "popis stránky pre vyhľadávače",
+  "keep": [
+   "Solvia"
+  ]
+ },
+ "x01": {
+  "ctx": "kruhový text okolo šípky",
+  "note": "Text running around a small circle: a short call \"Calculate your savings\" written TWICE, each followed by \" · \" (space, middle dot, space). UPPERCASE where the script has case. The whole string must not exceed 48 characters, so shorten the phrase if needed (e.g. \"YOUR SAVINGS\")."
+ },
+ "x02": {
+  "ctx": "bežiaci pás s heslami",
+  "note": "Items of a scrolling ticker separated by the character | . Translate each item (1-3 words), keep exactly the same number of items and the | separators, no spaces around |."
+ },
+ "x03": {
+  "ctx": "bežiaci pás s heslami",
+  "note": "Items of a scrolling ticker separated by the character | . Translate each item (1-3 words), keep exactly the same number of items and the | separators, no spaces around |."
+ }
+}
