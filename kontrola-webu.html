@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bezplatná kontrola webu | Yanify</title>
+<meta name="description" content="Zadajte adresu webu a za pár sekúnd uvidíte rýchlosť, prístupnosť a 3 najdôležitejšie nálezy po slovensky.">
+<meta name="robots" content="noindex,nofollow"><!-- ako úvod: zmazať až pri spustení pre zákazníkov -->
+<link rel="icon" href="/favicon.ico">
+<style>*{box-sizing:border-box}body{margin:0;background:#ECF3E8;color:#0A1607;font:16px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif;padding:20px 16px 48px}main{max-width:720px;margin:0 auto}header{background:#102A25;border-radius:12px;padding:14px 20px;margin-bottom:18px}header a{color:#96DB3E;font-weight:800;font-size:20px;text-decoration:none}h1{font-size:28px;line-height:1.2;margin:.4em 0}h2{font-size:20px;margin:1.4em 0 .4em}p,li{color:#3E4A3C}.card{background:#fff;border:1px solid #D3E2CB;border-radius:12px;padding:16px 18px;margin:14px 0}iframe{width:100%;height:340px;border:1px solid #D3E2CB;border-radius:12px;background:#fff}.cta{display:block;text-align:center;margin:22px 0;padding:14px;background:#96DB3E;color:#0A1607;border-radius:10px;font-weight:700;text-decoration:none}input,select,button{font:inherit;width:100%;padding:12px;margin:6px 0;border:1px solid #9bb;border-radius:8px}button{background:#102A25;color:#fff;border:0;cursor:pointer}a{color:#0C7A38}.sk{display:flex;gap:12px;flex-wrap:wrap}.sk div{flex:1 1 140px;background:#fff;border:1px solid #D3E2CB;border-radius:8px;padding:12px;text-align:center}small{color:#6F7D6E}#out{word-break:break-all;background:#EFF8E6;padding:12px;border-radius:8px;margin-top:14px;display:none}footer{margin-top:28px;font-size:14px}</style></head>
+<body><main><header><a href="/">Yanify</a></header>
+<h1>Bezplatná kontrola webu</h1>
+<p>Zadajte adresu webu. Ukážeme rýchlosť, prístupnosť a 3 najdôležitejšie nálezy laicky.</p>
+<form id="f" class="card"><input id="u" type="url" required placeholder="https://vasweb.sk" aria-label="Adresa webu">
+<label><input id="c" type="checkbox" style="width:auto"> Chcem poslať výsledok e-mailom (súhlas so spracovaním, <a href="/legal/privacy-sk.html">zásady ochrany údajov</a>)</label>
+<input id="e" type="email" placeholder="E-mail (nepovinné)" hidden aria-label="E-mail">
+<button>Skontrolovať</button></form>
+<div id="r" aria-live="polite"></div>
+<a class="cta" href="/welcome">Chcete takýto web rýchlo? Vyskúšajte Yanify</a>
+<footer><a href="/">Yanify</a> · <a href="/legal/privacy-sk.html">Zásady ochrany údajov</a></footer>
+</main><script>
+const WEBHOOK_URL="https://netovapomoc.app.n8n.cloud/webhook/mr-kontrola-webu",WEBHOOK_KEY="578493e3faab63702f7b767b9d561a2e";
+document.getElementById('c').onchange=e=>document.getElementById('e').hidden=!e.target.checked;
+document.getElementById('f').onsubmit=async ev=>{ev.preventDefault();const r=document.getElementById('r');
+ r.textContent='Kontrolujem…';
+ try{const x=await fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','x-api-key':WEBHOOK_KEY},body:JSON.stringify({url:u.value,email:c.checked?e.value:''})});
+ if(x.status===429){r.textContent='Dosiahli ste limit 5 kontrol za hodinu, skúste neskôr.';return}
+ if(!x.ok){r.textContent='Kontrola sa nepodarila, skúste neskôr.';return}
+ const d=await x.json();r.textContent='';
+ const g=document.createElement('div');g.className='sk';
+ [['Rýchlosť mobil',d.perf],['Prístupnosť',d.a11y]].forEach(p=>{const b=document.createElement('div');b.append(p[0],document.createElement('br'));const s=document.createElement('b');s.textContent=String(Number(p[1])||0);b.append(s);g.append(b)});
+ const ol=document.createElement('ol');(d.findings||[]).slice(0,3).forEach(t=>{const li=document.createElement('li');li.textContent=String(t);ol.append(li)});
+ r.append(g,ol)}catch(_){r.textContent='Kontrola sa nepodarila, skúste neskôr.'}};
+</script></body></html>
