@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Označené odkazy pre sociálne siete a newslettery | Yanify</title>
+<meta name="description" content="Zadarmo vytvorte označený odkaz, aby ste vo svojich štatistikách videli, odkiaľ návštevník prišiel.">
+<meta name="robots" content="noindex,nofollow"><!-- ako úvod: zmazať až pri spustení pre zákazníkov -->
+<link rel="icon" href="/favicon.ico">
+<style>*{box-sizing:border-box}body{margin:0;background:#ECF3E8;color:#0A1607;font:16px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif;padding:20px 16px 48px}main{max-width:720px;margin:0 auto}header{background:#102A25;border-radius:12px;padding:14px 20px;margin-bottom:18px}header a{color:#96DB3E;font-weight:800;font-size:20px;text-decoration:none}h1{font-size:28px;line-height:1.2;margin:.4em 0}h2{font-size:20px;margin:1.4em 0 .4em}p,li{color:#3E4A3C}.card{background:#fff;border:1px solid #D3E2CB;border-radius:12px;padding:16px 18px;margin:14px 0}iframe{width:100%;height:340px;border:1px solid #D3E2CB;border-radius:12px;background:#fff}.cta{display:block;text-align:center;margin:22px 0;padding:14px;background:#96DB3E;color:#0A1607;border-radius:10px;font-weight:700;text-decoration:none}input,select,button{font:inherit;width:100%;padding:12px;margin:6px 0;border:1px solid #9bb;border-radius:8px}button{background:#102A25;color:#fff;border:0;cursor:pointer}a{color:#0C7A38}.sk{display:flex;gap:12px;flex-wrap:wrap}.sk div{flex:1 1 140px;background:#fff;border:1px solid #D3E2CB;border-radius:8px;padding:12px;text-align:center}small{color:#6F7D6E}#out{word-break:break-all;background:#EFF8E6;padding:12px;border-radius:8px;margin-top:14px;display:none}footer{margin-top:28px;font-size:14px}</style></head>
+<body><main><header><a href="/">Yanify</a></header>
+<h1>Označený odkaz</h1>
+<p>Odkaz, ktorý dáte do príspevku alebo newslettra, sa takto označí a v štatistikách uvidíte presne, odkiaľ návštevník prišiel. Bez označenia sa časť návštev zobrazí ako „neznámy zdroj“.</p>
+<div class="card"><label for="u">Adresa stránky</label><input id="u" type="url" placeholder="https://vasa-stranka.sk/ponuka">
+<label for="s">Kde odkaz zverejníte</label>
+<select id="s"><option value="instagram|social">Instagram</option><option value="facebook|social">Facebook</option><option value="linkedin|social">LinkedIn</option><option value="tiktok|social">TikTok</option><option value="youtube|social">YouTube</option><option value="newsletter|email">Newsletter / e-mail</option><option value="whatsapp|social">WhatsApp / správa</option><option value="iny|referral">Iné</option></select>
+<label for="c">Názov kampane</label><input id="c" placeholder="napr. jarna-akcia">
+<small>Malé písmená, bez diakritiky a medzier (upraví sa automaticky).</small>
+<button id="b" type="button">Vytvoriť odkaz</button></div>
+<div id="out" role="status"></div>
+<p><small>Zdroj pravidiel: Google Analytics Help, „URL builders“ (utm_source, utm_medium a utm_campaign sa majú používať vždy; hodnoty rozlišujú veľké a malé písmená). Nič sa neukladá ani neodosiela.</small></p>
+<a class="cta" href="/welcome">Yanify: marketing, o ktorý sa stará AI</a>
+<footer><a href="/">Yanify</a> · <a href="/legal/privacy-sk.html">Zásady ochrany údajov</a></footer>
+</main><script>
+function slug(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+document.getElementById("b").onclick=function(){var o=document.getElementById("out"),u,p=document.getElementById("s").value.split("|"),c=slug(document.getElementById("c").value);
+try{u=new URL(document.getElementById("u").value.trim());if(!/^https?:$/.test(u.protocol))throw 0}catch(e){o.style.display="block";o.textContent="Zadajte celú adresu stránky vrátane https://";return}
+if(!c){o.style.display="block";o.textContent="Doplňte názov kampane.";return}
+u.searchParams.set("utm_source",p[0]);u.searchParams.set("utm_medium",p[1]);u.searchParams.set("utm_campaign",c);
+o.style.display="block";o.textContent=u.toString()};
+</script></body></html>
