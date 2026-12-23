@@ -287,6 +287,22 @@
  "appka.25": {
   "ctx": "p"
  },
+ "appka.26": {
+  "ctx": "p",
+  "note": "veta pri tlačidlách obchodov: mobilná appka ešte nie je v obchodoch, zatiaľ sa používa v prehliadači. Názvy „Google Play“ a „App Store“ ponechaj presne v latinke"
+ },
+ "appka.27": {
+  "ctx": "small",
+  "note": "malý štítok nad názvom obchodu (Google Play, App Store) = Coming soon; čo najkratšie, najviac 2 slová"
+ },
+ "appka.28": {
+  "ctx": "b",
+  "note": "názov obchodu, NEPREKLADAŤ, vráť presne „Google Play“"
+ },
+ "appka.29": {
+  "ctx": "b",
+  "note": "názov obchodu, NEPREKLADAŤ, vráť presne „App Store“"
+ },
  "ukazky.1": {
   "ctx": "h2"
  },
@@ -327,6 +343,15 @@
   "ctx": "img [alt]"
  },
  "ukazky.16": {
+  "ctx": "a"
+ },
+ "ukazky.17": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.18": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.19": {
   "ctx": "a"
  },
  "ukazky.12": {
@@ -915,14 +940,5 @@
  },
  "ftr.10": {
   "ctx": "p"
- },
- "ukazky.17": {
-  "ctx": "a [aria-label]"
- },
- "ukazky.18": {
-  "ctx": "img [alt]"
- },
- "ukazky.19": {
-  "ctx": "a"
  }
 }

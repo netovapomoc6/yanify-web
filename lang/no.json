@@ -94,6 +94,10 @@
  "appka.23": "Ferdig. Se forhåndsvisningen.",
  "appka.24": "Skriv hva du vil endre. Du ser resultatet i forhåndsvisningen.",
  "appka.25": "Skjermbildene er illustrative.",
+ "appka.26": "Snart også i Google Play og App Store. Foreløpig åpner du alt i nettleseren, på mobil og PC.",
+ "appka.27": "Kommer snart",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Slik kan<br>din nettside se ut.",
  "ukazky.2": "Eksempler på nettsteder etter bransje. Dette er ikke nettsteder fra virkelige kunder, de er kun for å gi en idé.",
  "ukazky.3": "Eksempel: Landmåling",
@@ -108,6 +112,9 @@
  "ukazky.14": "Eksempel: Bygg og interiør",
  "ukazky.15": "Eksempel på et flersiders nettsted for et byggestudio",
  "ukazky.16": "Bygg og interiør <span>Eksempel</span>",
+ "ukazky.17": "Eksempel: Solcelleanlegg og energi",
+ "ukazky.18": "Eksempel på nettsted for firma innen solcelleanlegg og varmepumper",
+ "ukazky.19": "Solcelleanlegg og energi <span>Eksempel</span>",
  "ukazky.12": "Flytt eksempler til venstre",
  "ukazky.13": "Flytt eksempler til høyre",
  "mq.label": "Forhåndsvisning på noen minutter, fra 4,99 € per måned, 14 dager gratis",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Pristilbud",
  "m:Žiadosti o recenzie na Googli": "Forespørsler om Google-anmeldelser",
  "m:Uvítanie nového klienta": "Velkomst til ny kunde",
- "m:Denný prehľad: komu sa ozvať": "Daglig oversikt: hvem du bør kontakte",
- "ukazky.17": "Eksempel: Solcelleanlegg og energi",
- "ukazky.18": "Eksempel på nettsted for firma innen solcelleanlegg og varmepumper",
- "ukazky.19": "Solcelleanlegg og energi <span>Eksempel</span>"
+ "m:Denný prehľad: komu sa ozvať": "Daglig oversikt: hvem du bør kontakte"
 }

@@ -94,6 +94,10 @@
  "appka.23": "Done. View the preview.",
  "appka.24": "Write what you want to change. You'll see the result in the preview.",
  "appka.25": "Screens are for illustration only.",
+ "appka.26": "Coming soon to Google Play and the App Store. For now, open everything in your browser, on mobile and desktop.",
+ "appka.27": "Coming soon",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "This is how<br>yours can look.",
  "ukazky.2": "Website examples by trade. These are not real customer websites; they are for illustration.",
  "ukazky.3": "Example: Surveying",
@@ -108,6 +112,9 @@
  "ukazky.14": "Example: Buildings and interiors",
  "ukazky.15": "Sample of a multi-page website for a construction studio",
  "ukazky.16": "Buildings and interiors <span>Example</span>",
+ "ukazky.17": "Sample: Photovoltaics and energy",
+ "ukazky.18": "Sample website for a photovoltaics and heat pump company",
+ "ukazky.19": "Photovoltaics and energy <span>Sample</span>",
  "ukazky.12": "Scroll examples left",
  "ukazky.13": "Scroll examples right",
  "mq.label": "Preview in a few minutes, from 4,99 € per month, 14 days free",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Price quotes",
  "m:Žiadosti o recenzie na Googli": "Google review requests",
  "m:Uvítanie nového klienta": "New client welcome",
- "m:Denný prehľad: komu sa ozvať": "Daily overview: who to contact",
- "ukazky.17": "Sample: Photovoltaics and energy",
- "ukazky.18": "Sample website for a photovoltaics and heat pump company",
- "ukazky.19": "Photovoltaics and energy <span>Sample</span>"
+ "m:Denný prehľad: komu sa ozvať": "Daily overview: who to contact"
 }

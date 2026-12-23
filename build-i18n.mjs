@@ -110,6 +110,10 @@ const NOTES = {
   'hero.r': 'pravá polovica veľkého nadpisu, nadväzuje na hero.l. Dva riadky oddelené <br>, druhý riadok je v <span>, každý riadok najviac 9 znakov (veľké písmo), ak sa to dá',
   'words': 'odsek, ktorého slová sa postupne rozsvecujú pri rolovaní; <b> označuje zvýraznené slová, ponechaj <b> okolo zodpovedajúcej časti',
   'mq': 'bežiaci pás veľkým písmom, krátky slogan bez pomlčiek (musí sa zmestiť na šírku)',
+  'appka.26': 'veta pri tlačidlách obchodov: mobilná appka ešte nie je v obchodoch, zatiaľ sa používa v prehliadači. Názvy „Google Play“ a „App Store“ ponechaj presne v latinke',
+  'appka.27': 'malý štítok nad názvom obchodu (Google Play, App Store) = Coming soon; čo najkratšie, najviac 2 slová',
+  'appka.28': 'názov obchodu, NEPREKLADAŤ, vráť presne „Google Play“',
+  'appka.29': 'názov obchodu, NEPREKLADAŤ, vráť presne „App Store“',
   'mq.label': 'aria-label bežiaceho pásu (ten istý obsah ako pás, čítačka obrazovky)',
 };
 for (const [k, [t, ctx]] of Object.entries(EXTRA)) { vals[k] = t; meta[k] = { ctx }; keys.set(t, k); used.add(k); }

@@ -94,6 +94,10 @@
  "appka.23": "Gotovo. Pogledajte pretpregled.",
  "appka.24": "Napišete što želite promijeniti. Rezultat ćete vidjeti u pretpregledu.",
  "appka.25": "Zasloni su ilustrativni.",
+ "appka.26": "Uskoro i na Google Play i App Store. Zasad sve otvarate u pregledniku, na mobitelu i računalu.",
+ "appka.27": "Uskoro",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Ovako može<br>izgledati vaš.",
  "ukazky.2": "Primjeri webova prema obrtu. Nisu to webovi stvarnih klijenata, služe za predodžbu.",
  "ukazky.3": "Primjer: Geodezija",
@@ -108,6 +112,9 @@
  "ukazky.14": "Primjer: Građevine i interijeri",
  "ukazky.15": "Primjer višestranične web stranice građevinskog ateljea",
  "ukazky.16": "Građevine i interijeri <span>Primjer</span>",
+ "ukazky.17": "Primjer: Fotonaponika i energetika",
+ "ukazky.18": "Primjer web stranice tvrtke za fotonaponiku i dizalice topline",
+ "ukazky.19": "Fotonaponika i energetika <span>Primjer</span>",
  "ukazky.12": "Pomaknite primjere ulijevo",
  "ukazky.13": "Pomaknite primjere udesno",
  "mq.label": "Pretpregled za nekoliko minuta, od 4,99 € mjesečno, 14 dana besplatno",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Cjenovne ponude",
  "m:Žiadosti o recenzie na Googli": "Zahtjevi za recenzije na Googleu",
  "m:Uvítanie nového klienta": "Dobrodošlica novom klijentu",
- "m:Denný prehľad: komu sa ozvať": "Dnevni pregled: kome se javiti",
- "ukazky.17": "Primjer: Fotonaponika i energetika",
- "ukazky.18": "Primjer web stranice tvrtke za fotonaponiku i dizalice topline",
- "ukazky.19": "Fotonaponika i energetika <span>Primjer</span>"
+ "m:Denný prehľad: komu sa ozvať": "Dnevni pregled: kome se javiti"
 }

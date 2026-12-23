@@ -94,6 +94,10 @@
  "appka.23": "完成。请查看预览。",
  "appka.24": "写下您想改什么，结果会在预览中显示。",
  "appka.25": "屏幕仅为示意。",
+ "appka.26": "Google Play 和 App Store 也即将上线。目前所有内容均可在手机和电脑的浏览器中打开。",
+ "appka.27": "即将上线",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "您的网站也能<br>长这样。",
  "ukazky.2": "按行业分类的网站示例。它们不是真实客户的网站，仅供您参考。",
  "ukazky.3": "示例：测绘",
@@ -108,6 +112,9 @@
  "ukazky.14": "示例：建筑与室内",
  "ukazky.15": "建筑工作室多页网站示例",
  "ukazky.16": "建筑与室内 <span>示例</span>",
+ "ukazky.17": "示例：光伏与能源",
+ "ukazky.18": "光伏和热泵公司网站示例",
+ "ukazky.19": "光伏与能源 <span>示例</span>",
  "ukazky.12": "向左滚动示例",
  "ukazky.13": "向右滚动示例",
  "mq.label": "几分钟即可预览，每月 4,99 € 起，14 天免费",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "报价",
  "m:Žiadosti o recenzie na Googli": "Google 评价请求",
  "m:Uvítanie nového klienta": "新客户欢迎",
- "m:Denný prehľad: komu sa ozvať": "每日概览：该联系谁",
- "ukazky.17": "示例：光伏与能源",
- "ukazky.18": "光伏和热泵公司网站示例",
- "ukazky.19": "光伏与能源 <span>示例</span>"
+ "m:Denný prehľad: komu sa ozvať": "每日概览：该联系谁"
 }

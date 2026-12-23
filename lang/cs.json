@@ -94,6 +94,10 @@
  "appka.23": "Hotovo. Podívejte se na náhled.",
  "appka.24": "Napíšete, co chcete změnit. Výsledek uvidíte v náhledu.",
  "appka.25": "Obrazovky jsou ilustrační.",
+ "appka.26": "Brzy také v Google Play a App Store. Zatím si všechno otevřete v prohlížeči, na mobilu i na počítači.",
+ "appka.27": "Již brzy",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Takto může<br>vypadat váš.",
  "ukazky.2": "Ukázky webů podle řemesla. Nejsou to weby skutečných zákazníků, slouží pro představu.",
  "ukazky.3": "Ukázka: Geodézie",
@@ -108,6 +112,9 @@
  "ukazky.14": "Ukázka: Stavby a interiéry",
  "ukazky.15": "Ukázka vícestránkového webu stavebního ateliéru",
  "ukazky.16": "Stavby a interiéry <span>Ukázka</span>",
+ "ukazky.17": "Ukázka: Fotovoltaika a energie",
+ "ukazky.18": "Ukázka webu firmy na fotovoltaiku a tepelná čerpadla",
+ "ukazky.19": "Fotovoltaika a energie <span>Ukázka</span>",
  "ukazky.12": "Posunout ukázky doleva",
  "ukazky.13": "Posunout ukázky doprava",
  "mq.label": "Náhled za pár minut, od 4,99 € měsíčně, 14 dní zdarma",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Cenové nabídky",
  "m:Žiadosti o recenzie na Googli": "Žádosti o recenze na Googlu",
  "m:Uvítanie nového klienta": "Uvítání nového klienta",
- "m:Denný prehľad: komu sa ozvať": "Denní přehled: komu se ozvat",
- "ukazky.17": "Ukázka: Fotovoltaika a energie",
- "ukazky.18": "Ukázka webu firmy na fotovoltaiku a tepelná čerpadla",
- "ukazky.19": "Fotovoltaika a energie <span>Ukázka</span>"
+ "m:Denný prehľad: komu sa ozvať": "Denní přehled: komu se ozvat"
 }
