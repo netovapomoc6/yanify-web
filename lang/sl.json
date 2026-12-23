@@ -94,6 +94,10 @@
  "appka.23": "Končano. Poglejte si predogled.",
  "appka.24": "Napišite, kaj želite spremeniti. Rezultat boste videli v predogledu.",
  "appka.25": "Zasloni so ilustrativni.",
+ "appka.26": "Kmalu tudi v Google Play in App Store. Za zdaj si vse odprete v brskalniku, na mobilnem telefonu in računalniku.",
+ "appka.27": "Kmalu",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Tako je lahko videti<br>vaš.",
  "ukazky.2": "Primeri spletnih strani po obrti. To niso spletne strani resničnih strank, služijo za predstavo.",
  "ukazky.3": "Primer: Geodezija",
@@ -108,6 +112,9 @@
  "ukazky.14": "Primer: Gradnje in interieri",
  "ukazky.15": "Primer večstranske spletne strani gradbenega ateljeja",
  "ukazky.16": "Gradnje in interieri <span>Primer</span>",
+ "ukazky.17": "Primer: Fotovoltaika in energija",
+ "ukazky.18": "Primer spletne strani podjetja za fotovoltaiko in toplotne črpalke",
+ "ukazky.19": "Fotovoltaika in energija <span>Primer</span>",
  "ukazky.12": "Premakni primere v levo",
  "ukazky.13": "Premakni primere v desno",
  "mq.label": "Predogled v nekaj minutah, od 4,99 € mesečno, 14 dni brezplačno",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Cenovne ponudbe",
  "m:Žiadosti o recenzie na Googli": "Zahteve za recenzije na Googlu",
  "m:Uvítanie nového klienta": "Dobrodošlica novega odjemalca",
- "m:Denný prehľad: komu sa ozvať": "Dnevni pregled: koga kontaktirati",
- "ukazky.17": "Primer: Fotovoltaika in energija",
- "ukazky.18": "Primer spletne strani podjetja za fotovoltaiko in toplotne črpalke",
- "ukazky.19": "Fotovoltaika in energija <span>Primer</span>"
+ "m:Denný prehľad: komu sa ozvať": "Dnevni pregled: koga kontaktirati"
 }

@@ -94,6 +94,10 @@
  "appka.23": "Gata. Vedeți previzualizarea.",
  "appka.24": "Scrieți ce doriți să schimbați. Rezultatul îl vedeți în previzualizare.",
  "appka.25": "Ecranele sunt ilustrative.",
+ "appka.26": "În curând și în Google Play și App Store. Deocamdată puteți deschide totul în browser, pe mobil și pe computer.",
+ "appka.27": "În curând",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Așa poate<br>arăta al dumneavoastră.",
  "ukazky.2": "Exemple de site-uri după meserie. Nu sunt site-uri ale unor clienți reali, servesc pentru a vă face o idee.",
  "ukazky.3": "Exemplu: Geodezie",
@@ -108,6 +112,9 @@
  "ukazky.14": "Exemplu: Construcții și interioare",
  "ukazky.15": "Mostră de site web cu mai multe pagini al unui atelier de construcții",
  "ukazky.16": "Construcții și interioare <span>Exemplu</span>",
+ "ukazky.17": "Exemplu: Fotovoltaică și energie",
+ "ukazky.18": "Exemplu de site pentru o firmă de fotovoltaică și pompe de căldură",
+ "ukazky.19": "Fotovoltaică și energie <span>Exemplu</span>",
  "ukazky.12": "Derulați exemplele la stânga",
  "ukazky.13": "Derulați exemplele la dreapta",
  "mq.label": "Previzualizare în câteva minute, de la 4,99 € pe lună, 14 zile gratuit",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Oferte de preț",
  "m:Žiadosti o recenzie na Googli": "Cereri de recenzii pe Google",
  "m:Uvítanie nového klienta": "Bun venit clientului nou",
- "m:Denný prehľad: komu sa ozvať": "Rezumat zilnic: cui să vă adresați",
- "ukazky.17": "Exemplu: Fotovoltaică și energie",
- "ukazky.18": "Exemplu de site pentru o firmă de fotovoltaică și pompe de căldură",
- "ukazky.19": "Fotovoltaică și energie <span>Exemplu</span>"
+ "m:Denný prehľad: komu sa ozvať": "Rezumat zilnic: cui să vă adresați"
 }

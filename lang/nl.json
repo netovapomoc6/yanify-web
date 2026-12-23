@@ -94,6 +94,10 @@
  "appka.23": "Klaar. Bekijk de preview.",
  "appka.24": "U schrijft wat u wilt wijzigen. Het resultaat ziet u in de preview.",
  "appka.25": "Schermen zijn illustratief.",
+ "appka.26": "Binnenkort ook in Google Play en App Store. Voorlopig opent u alles in de browser, op mobiel en op de computer.",
+ "appka.27": "Binnenkort",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Zo kan<br>die van u eruitzien.",
  "ukazky.2": "Voorbeelden van websites per beroep. Het zijn geen websites van echte klanten, ze dienen ter illustratie.",
  "ukazky.3": "Voorbeeld: Geodesie",
@@ -108,6 +112,9 @@
  "ukazky.14": "Voorbeeld: Bouw en interieurs",
  "ukazky.15": "Voorbeeld van een meerpaginawebsite van een bouwstudio",
  "ukazky.16": "Bouw en interieurs <span>Voorbeeld</span>",
+ "ukazky.17": "Voorbeeld: fotovoltaïca en energie",
+ "ukazky.18": "Voorbeeldwebsite van een bedrijf voor fotovoltaïca en warmtepompen",
+ "ukazky.19": "Fotovoltaïca en energie <span>Voorbeeld</span>",
  "ukazky.12": "Voorbeelden naar links schuiven",
  "ukazky.13": "Voorbeelden naar rechts schuiven",
  "mq.label": "Preview binnen enkele minuten, vanaf 4,99 € per maand, 14 dagen gratis",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Prijsopgaven",
  "m:Žiadosti o recenzie na Googli": "Reviewverzoeken op Google",
  "m:Uvítanie nového klienta": "Verwelkoming nieuwe klant",
- "m:Denný prehľad: komu sa ozvať": "Dagelijks overzicht: wie te contacteren",
- "ukazky.17": "Voorbeeld: fotovoltaïca en energie",
- "ukazky.18": "Voorbeeldwebsite van een bedrijf voor fotovoltaïca en warmtepompen",
- "ukazky.19": "Fotovoltaïca en energie <span>Voorbeeld</span>"
+ "m:Denný prehľad: komu sa ozvať": "Dagelijks overzicht: wie te contacteren"
 }

@@ -94,6 +94,10 @@
  "appka.23": "Fertig. Sehen Sie sich die Vorschau an.",
  "appka.24": "Sie schreiben, was Sie ändern möchten. Das Ergebnis sehen Sie in der Vorschau.",
  "appka.25": "Die Bildschirme sind illustrativ.",
+ "appka.26": "Bald auch bei Google Play und im App Store. Bis dahin öffnen Sie alles im Browser, auf dem Handy und am Computer.",
+ "appka.27": "Demnächst",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "So kann<br>Ihre Website aussehen.",
  "ukazky.2": "Website-Beispiele nach Branche. Es sind keine Websites echter Kunden, sie dienen zur Veranschaulichung.",
  "ukazky.3": "Beispiel: Geodäsie",
@@ -108,6 +112,9 @@
  "ukazky.14": "Beispiel: Bauten und Innenräume",
  "ukazky.15": "Beispiel für eine mehrseitige Website eines Bauateliers",
  "ukazky.16": "Bauten und Innenräume <span>Beispiel</span>",
+ "ukazky.17": "Beispiel: Photovoltaik und Energie",
+ "ukazky.18": "Beispiel-Website eines Unternehmens für Photovoltaik und Wärmepumpen",
+ "ukazky.19": "Photovoltaik und Energie <span>Beispiel</span>",
  "ukazky.12": "Beispiele nach links verschieben",
  "ukazky.13": "Beispiele nach rechts verschieben",
  "mq.label": "Vorschau in wenigen Minuten, ab 4,99 € monatlich, 14 Tage kostenlos",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Preisangebote",
  "m:Žiadosti o recenzie na Googli": "Bewertungsanfragen bei Google",
  "m:Uvítanie nového klienta": "Begrüßung neuer Kunden",
- "m:Denný prehľad: komu sa ozvať": "Tägliche Übersicht: Wen ansprechen",
- "ukazky.17": "Beispiel: Photovoltaik und Energie",
- "ukazky.18": "Beispiel-Website eines Unternehmens für Photovoltaik und Wärmepumpen",
- "ukazky.19": "Photovoltaik und Energie <span>Beispiel</span>"
+ "m:Denný prehľad: komu sa ozvať": "Tägliche Übersicht: Wen ansprechen"
 }

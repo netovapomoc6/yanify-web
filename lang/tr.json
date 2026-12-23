@@ -94,6 +94,10 @@
  "appka.23": "Tamam. Önizlemeye bakın.",
  "appka.24": "Değiştirmek istediğinizi yazın. Sonucu önizlemede görürsünüz.",
  "appka.25": "Ekranlar örnek amaçlıdır.",
+ "appka.26": "Yakında Google Play ve App Store'da da. Şimdilik her şeyi tarayıcıda, mobilde ve bilgisayarda açabilirsiniz.",
+ "appka.27": "Yakında",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Sizinki<br>böyle görünebilir.",
  "ukazky.2": "Mesleğe göre web örnekleri. Gerçek müşteri siteleri değildir, örnek amaçlıdır.",
  "ukazky.3": "Örnek: Jeodezi",
@@ -108,6 +112,9 @@
  "ukazky.14": "Örnek: Yapılar ve İç Mekanlar",
  "ukazky.15": "Çok sayfalı bir yapı stüdyosu web sitesi örneği",
  "ukazky.16": "Yapılar ve İç Mekanlar <span>Örnek</span>",
+ "ukazky.17": "Örnek: Fotovoltaik ve enerji",
+ "ukazky.18": "Fotovoltaik ve ısı pompaları firmasının web sitesi örneği",
+ "ukazky.19": "Fotovoltaik ve enerji <span>Örnek</span>",
  "ukazky.12": "Örnekleri sola kaydırın",
  "ukazky.13": "Örnekleri sağa kaydırın",
  "mq.label": "Birkaç dakikada önizleme, ayda 4,99 €'dan itibaren, 14 gün ücretsiz",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Fiyat teklifleri",
  "m:Žiadosti o recenzie na Googli": "Google'da yorum istekleri",
  "m:Uvítanie nového klienta": "Yeni müşteriyi karşılama",
- "m:Denný prehľad: komu sa ozvať": "Günlük özet: kime ulaşmalı",
- "ukazky.17": "Örnek: Fotovoltaik ve enerji",
- "ukazky.18": "Fotovoltaik ve ısı pompaları firmasının web sitesi örneği",
- "ukazky.19": "Fotovoltaik ve enerji <span>Örnek</span>"
+ "m:Denný prehľad: komu sa ozvať": "Günlük özet: kime ulaşmalı"
 }

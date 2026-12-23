@@ -94,6 +94,10 @@
  "appka.23": "Valmis. Katsokaa esikatselu.",
  "appka.24": "Kirjoitatte, mitä haluatte muuttaa. Näette tuloksen esikatselussa.",
  "appka.25": "Näytöt ovat havainnollistavia.",
+ "appka.26": "Pian myös Google Playssa ja App Storessa. Toistaiseksi avaat kaiken selaimessa, niin mobiilissa kuin tietokoneellakin.",
+ "appka.27": "Tulossa pian",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Tällainen voi<br>olla teidän.",
  "ukazky.2": "Esimerkkejä verkkosivustoista ammattialan mukaan. Ne eivät ole todellisten asiakkaiden sivustoja, vaan havainnollistavat.",
  "ukazky.3": "Esimerkki: Geodesia",
@@ -108,6 +112,9 @@
  "ukazky.14": "Esimerkki: Rakennukset ja sisätilat",
  "ukazky.15": "Näyte rakennusateljeen monisivuisesta verkkosivustosta",
  "ukazky.16": "Rakennukset ja sisätilat <span>Esimerkki</span>",
+ "ukazky.17": "Näyte: Aurinkosähkö ja energia",
+ "ukazky.18": "Näyte aurinkosähkö- ja lämpöpumppuyrityksen verkkosivustosta",
+ "ukazky.19": "Aurinkosähkö ja energia <span>Näyte</span>",
  "ukazky.12": "Siirrä esimerkit vasemmalle",
  "ukazky.13": "Siirrä esimerkit oikealle",
  "mq.label": "Esikatselu muutamassa minuutissa, alkaen 4,99 € kuukaudessa, 14 päivää ilmaiseksi",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Hintatarjoukset",
  "m:Žiadosti o recenzie na Googli": "Arvostelupyynnöt Googleen",
  "m:Uvítanie nového klienta": "Uuden asiakkaan tervetulotoivotus",
- "m:Denný prehľad: komu sa ozvať": "Päiväkatsaus: keihin ottaa yhteyttä",
- "ukazky.17": "Näyte: Aurinkosähkö ja energia",
- "ukazky.18": "Näyte aurinkosähkö- ja lämpöpumppuyrityksen verkkosivustosta",
- "ukazky.19": "Aurinkosähkö ja energia <span>Näyte</span>"
+ "m:Denný prehľad: komu sa ozvať": "Päiväkatsaus: keihin ottaa yhteyttä"
 }

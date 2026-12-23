@@ -94,6 +94,10 @@
  "appka.23": "Concluído. Veja a pré-visualização.",
  "appka.24": "Escreva o que quer alterar. Verá o resultado na pré-visualização.",
  "appka.25": "Os ecrãs são ilustrativos.",
+ "appka.26": "Em breve também na Google Play e na App Store. Entretanto, pode abrir tudo no navegador, no telemóvel e no computador.",
+ "appka.27": "Em breve",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Assim pode<br>ficar o seu.",
  "ukazky.2": "Exemplos de sites por profissão. Não são sites de clientes reais, servem para dar uma ideia.",
  "ukazky.3": "Exemplo: Geodesia",
@@ -108,6 +112,9 @@
  "ukazky.14": "Exemplo: Construção e interiores",
  "ukazky.15": "Exemplo de site com várias páginas de um atelier de construção",
  "ukazky.16": "Construção e interiores <span>Exemplo</span>",
+ "ukazky.17": "Exemplo: Fotovoltaica e energia",
+ "ukazky.18": "Exemplo de site de empresa de fotovoltaica e bombas de calor",
+ "ukazky.19": "Fotovoltaica e energia <span>Exemplo</span>",
  "ukazky.12": "Mover exemplos para a esquerda",
  "ukazky.13": "Mover exemplos para a direita",
  "mq.label": "Pré-visualização em poucos minutos, desde 4,99 € por mês, 14 dias grátis",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Orçamentos",
  "m:Žiadosti o recenzie na Googli": "Pedidos de avaliações no Google",
  "m:Uvítanie nového klienta": "Boas-vindas ao novo cliente",
- "m:Denný prehľad: komu sa ozvať": "Resumo diário: a quem contactar",
- "ukazky.17": "Exemplo: Fotovoltaica e energia",
- "ukazky.18": "Exemplo de site de empresa de fotovoltaica e bombas de calor",
- "ukazky.19": "Fotovoltaica e energia <span>Exemplo</span>"
+ "m:Denný prehľad: komu sa ozvať": "Resumo diário: a quem contactar"
 }

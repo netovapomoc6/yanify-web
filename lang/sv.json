@@ -94,6 +94,10 @@
  "appka.23": "Klart. Se förhandsvisningen.",
  "appka.24": "Skriv vad du vill ändra. Du ser resultatet i förhandsvisningen.",
  "appka.25": "Skärmarna är illustrativa.",
+ "appka.26": "Snart även i Google Play och App Store. Under tiden öppnar du allt i webbläsaren, på mobil och dator.",
+ "appka.27": "Kommer snart",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Så här kan<br>din webb se ut.",
  "ukazky.2": "Exempel på webbplatser efter bransch. Det är inte riktiga kunders webbplatser, de är till för att ge en idé.",
  "ukazky.3": "Exempel: Geodesi",
@@ -108,6 +112,9 @@
  "ukazky.14": "Exempel: Byggnader och interiörer",
  "ukazky.15": "Exempel på en flersidig webbplats för en byggnadsstudio",
  "ukazky.16": "Byggnader och interiörer <span>Exempel</span>",
+ "ukazky.17": "Exempel: Solceller och energi",
+ "ukazky.18": "Exempel på webbplats för företag inom solceller och värmepumpar",
+ "ukazky.19": "Solceller och energi <span>Exempel</span>",
  "ukazky.12": "Flytta exempel åt vänster",
  "ukazky.13": "Flytta exempel åt höger",
  "mq.label": "Förhandsvisning på några minuter, från 4,99 € per månad, 14 dagar gratis",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Prisoffertar",
  "m:Žiadosti o recenzie na Googli": "Recensionsförfrågningar på Google",
  "m:Uvítanie nového klienta": "Välkomst för ny kund",
- "m:Denný prehľad: komu sa ozvať": "Daglig översikt: vem du ska kontakta",
- "ukazky.17": "Exempel: Solceller och energi",
- "ukazky.18": "Exempel på webbplats för företag inom solceller och värmepumpar",
- "ukazky.19": "Solceller och energi <span>Exempel</span>"
+ "m:Denný prehľad: komu sa ozvať": "Daglig översikt: vem du ska kontakta"
 }

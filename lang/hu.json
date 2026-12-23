@@ -94,6 +94,10 @@
  "appka.23": "Kész. Nézze meg az előnézetet.",
  "appka.24": "Írja le, mit szeretne módosítani. Az eredményt az előnézetben látja.",
  "appka.25": "A képernyők csak illusztrációk.",
+ "appka.26": "Hamarosan a Google Playen és az App Store-ban is. Addig mindent a böngészőben nyithat meg, mobilon és számítógépen is.",
+ "appka.27": "Hamarosan",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Így nézhet ki<br>az Öné.",
  "ukazky.2": "Weboldal-példák szakmák szerint. Nem valós ügyfelek weboldalai, csak a szemléltetést szolgálják.",
  "ukazky.3": "Példa: Geodézia",
@@ -108,6 +112,9 @@
  "ukazky.14": "Példa: Épületek és enteriőrök",
  "ukazky.15": "Egy építészeti műhely többoldalas weboldalának bemutatója",
  "ukazky.16": "Épületek és enteriőrök <span>Példa</span>",
+ "ukazky.17": "Minta: Fotovoltaika és energia",
+ "ukazky.18": "Minta: Fotovoltaikával és hőszivattyúkkal foglalkozó cég weboldala",
+ "ukazky.19": "Fotovoltaika és energia <span>Minta</span>",
  "ukazky.12": "Példák léptetése balra",
  "ukazky.13": "Példák léptetése jobbra",
  "mq.label": "Előnézet néhány perc alatt, 4,99 €-tól havonta, 14 nap ingyen",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Árajánlatok",
  "m:Žiadosti o recenzie na Googli": "Értékelési kérések a Google-on",
  "m:Uvítanie nového klienta": "Új ügyfél köszöntése",
- "m:Denný prehľad: komu sa ozvať": "Napi áttekintés: kinek érdemes írni",
- "ukazky.17": "Minta: Fotovoltaika és energia",
- "ukazky.18": "Minta: Fotovoltaikával és hőszivattyúkkal foglalkozó cég weboldala",
- "ukazky.19": "Fotovoltaika és energia <span>Minta</span>"
+ "m:Denný prehľad: komu sa ozvať": "Napi áttekintés: kinek érdemes írni"
 }

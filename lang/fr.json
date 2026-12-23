@@ -94,6 +94,10 @@
  "appka.23": "Terminé. Consultez l’aperçu.",
  "appka.24": "Écrivez ce que vous voulez changer. Vous verrez le résultat dans l’aperçu.",
  "appka.25": "Les écrans sont illustratifs.",
+ "appka.26": "Bientôt aussi sur Google Play et l'App Store. Pour l'instant, vous ouvrez tout dans le navigateur, sur mobile comme sur ordinateur.",
+ "appka.27": "Bientôt",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Voici à quoi<br>peut ressembler le vôtre.",
  "ukazky.2": "Exemples de sites par métier. Ce ne sont pas des sites de vrais clients, ils servent d’illustration.",
  "ukazky.3": "Exemple : Géodésie",
@@ -108,6 +112,9 @@
  "ukazky.14": "Exemple : Bâtiments et intérieurs",
  "ukazky.15": "Exemple de site multipage d'un atelier d'architecture",
  "ukazky.16": "Bâtiments et intérieurs <span>Exemple</span>",
+ "ukazky.17": "Aperçu : Photovoltaïque et énergies",
+ "ukazky.18": "Aperçu du site d'une entreprise de photovoltaïque et de pompes à chaleur",
+ "ukazky.19": "Photovoltaïque et énergies <span>Aperçu</span>",
  "ukazky.12": "Faire défiler les exemples vers la gauche",
  "ukazky.13": "Faire défiler les exemples vers la droite",
  "mq.label": "Aperçu en quelques minutes, à partir de 4,99 € par mois, 14 jours gratuits",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Devis",
  "m:Žiadosti o recenzie na Googli": "Demandes d'avis sur Google",
  "m:Uvítanie nového klienta": "Accueil du nouveau client",
- "m:Denný prehľad: komu sa ozvať": "Aperçu quotidien : qui contacter",
- "ukazky.17": "Aperçu : Photovoltaïque et énergies",
- "ukazky.18": "Aperçu du site d'une entreprise de photovoltaïque et de pompes à chaleur",
- "ukazky.19": "Photovoltaïque et énergies <span>Aperçu</span>"
+ "m:Denný prehľad: komu sa ozvať": "Aperçu quotidien : qui contacter"
 }

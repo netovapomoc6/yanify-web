@@ -94,6 +94,10 @@
  "appka.23": "Gotowe. Proszę zobaczyć podgląd.",
  "appka.24": "Napiszą Państwo, co chcą zmienić. Wynik zobaczą Państwo w podglądzie.",
  "appka.25": "Ekrany są poglądowe.",
+ "appka.26": "Wkrótce także w Google Play i App Store. Na razie wszystko otworzysz w przeglądarce, na telefonie i komputerze.",
+ "appka.27": "Wkrótce",
+ "appka.28": "Google Play",
+ "appka.29": "App Store",
  "ukazky.1": "Tak może<br>wyglądać Państwa strona.",
  "ukazky.2": "Przykłady stron według branży. Nie są to strony prawdziwych klientów, mają dać wyobrażenie.",
  "ukazky.3": "Przykład: Geodezja",
@@ -108,6 +112,9 @@
  "ukazky.14": "Przykład: Budynki i wnętrza",
  "ukazky.15": "Przykład wielostronicowej strony internetowej studia budowlanego",
  "ukazky.16": "Budynki i wnętrza <span>Przykład</span>",
+ "ukazky.17": "Przykład: Fotowoltaika i energetyka",
+ "ukazky.18": "Przykład strony firmy zajmującej się fotowoltaiką i pompami ciepła",
+ "ukazky.19": "Fotowoltaika i energetyka <span>Przykład</span>",
  "ukazky.12": "Przesuń przykłady w lewo",
  "ukazky.13": "Przesuń przykłady w prawo",
  "mq.label": "Podgląd w kilka minut, od 4,99 € miesięcznie, 14 dni za darmo",
@@ -323,8 +330,5 @@
  "m:Cenové ponuky": "Oferty cenowe",
  "m:Žiadosti o recenzie na Googli": "Prośby o opinie w Google",
  "m:Uvítanie nového klienta": "Powitanie nowego klienta",
- "m:Denný prehľad: komu sa ozvať": "Dzienny przegląd: do kogo się odezwać",
- "ukazky.17": "Przykład: Fotowoltaika i energetyka",
- "ukazky.18": "Przykład strony firmy zajmującej się fotowoltaiką i pompami ciepła",
- "ukazky.19": "Fotowoltaika i energetyka <span>Przykład</span>"
+ "m:Denný prehľad: komu sa ozvať": "Dzienny przegląd: do kogo się odezwać"
 }
