@@ -33,7 +33,7 @@ const hash = (t) => createHash('sha1').update(t).digest('hex').slice(0, 10);
 const tagSeq = (s) => [...s.matchAll(/<\/?([a-z0-9]+)((?:\s+[a-z-]+(?:="[^"]*")?)*)\s*\/?>/gi)]
   .filter((m) => m[1].toLowerCase() !== 'br').map((m) => m[0].replace(/\s+/g, ' ').toLowerCase()).join('|');
 const digits = (s) => (s.replace(/&[a-z#0-9]+;/gi, ' ').replace(/<[^>]*>/g, ' ').match(/\d+/g) || []).sort().join(',');
-const BR = /(?<![A-Za-z])(Yanify|Websites\+|AI Marketing\+|AI Business\+|Appka|Start|Pro|Max)(?![A-Za-z])/g;
+const BR = /(?<![A-Za-z])(Yanify|Websites\+|AI Marketing\+|AI Business\+|Start|Pro|Max)(?![A-Za-z])/g;
 const count = (re, s) => (s.match(re) || []).length;
 function problem(key, src, tr, CODE) {
   for (const w of meta[key]?.keep || []) if (typeof tr === 'string' && !tr.includes(w)) return 'chýba nepreložený názov „' + w + '“';
@@ -86,7 +86,7 @@ The site: Yanify, a service that builds a small business a website in minutes, a
 Input is a JSON array of objects {"k": key, "t": Slovak text, "c": context hint, "n": optional special note}. Output ONLY one JSON object mapping every k to its translation (no markdown, no comments).
 Rules:
 1. Keep HTML tags exactly as in the source (same tags, attributes and order), translate only the text between them. <br> may be moved to a natural place. Keep entities such as &nbsp; and &amp; unchanged.
-2. Never translate or change product/brand names: Yanify, Websites+, AI Marketing+, AI Business+, Appka, Start, Pro, Max; also not the invented business names Salón Lea, Elektro Hronec, Kaviareň Pod vežou, Fyzio Brod. Keep "AI" as "AI".
+2. Never translate or change product/brand names: Yanify, Websites+, AI Marketing+, AI Business+, Start, Pro, Max; also not the invented business names Salón Lea, Elektro Hronec, Kaviareň Pod vežou, Fyzio Brod. Keep "AI" as "AI".
 3. Keep every number, price and currency exactly as in the source (e.g. "4,99 €", "14,99 €", "24/7", "73,65 €", "15."). Use Western digits 0-9 even in Arabic. Do not turn spelled-out numbers into digits.
 4. Tone: short, human, friendly, professional; address the reader politely (formal "you" where the language has it). UI space is tight: keep each translation about as long as the source, buttons and labels very short. Do not add or drop information.
 5. In the legal/operator paragraph keep the company name, address, registration and tax numbers exactly; translate only the descriptive words.

@@ -383,7 +383,7 @@ ${langRuntime}
 </section>
 </main>
 <footer>
-  <nav><a href="/"${di('c.f.home', 'Úvod', 'odkaz v päte')}>Úvod</a><a href="/legal/terms-sk"${di('c.f.terms', 'Obchodné podmienky', 'odkaz v päte')}>Obchodné podmienky</a><a href="/legal/privacy-sk"${di('c.f.priv', 'Ochrana údajov', 'odkaz v päte')}>Ochrana údajov</a><a href="/legal/cookies-sk">Cookies</a><a href="mailto:nikol@netovapomoc.sk"${di('c.f.contact', 'Kontakt', 'odkaz v päte (e-mail)')}>Kontakt</a></nav>
+  <nav><a href="/"${di('c.f.home', 'Úvod', 'odkaz v päte')}>Úvod</a><a href="/legal/terms-sk"${di('c.f.terms', 'Obchodné podmienky', 'odkaz v päte')}>Obchodné podmienky</a><a href="/legal/privacy-sk"${di('c.f.priv', 'Ochrana údajov', 'odkaz v päte')}>Ochrana údajov</a><a href="/legal/cookies-sk"${di('c.f.cookies', 'Cookies', 'odkaz v päte')}>Cookies</a><a href="mailto:nikol@netovapomoc.sk"${di('c.f.contact', 'Kontakt', 'odkaz v päte (e-mail)')}>Kontakt</a></nav>
   ${footer}
 </footer>
 ${menuJs}${loginJs}${langJs}${vidJs}${ANIM.has(id) ? animJs : ''}

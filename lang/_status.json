@@ -353,7 +353,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "cs": {
   "js.yes": "14e444bfa5",
@@ -709,7 +711,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "en": {
   "js.yes": "14e444bfa5",
@@ -1065,7 +1069,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "de": {
   "js.yes": "14e444bfa5",
@@ -1421,7 +1427,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "hu": {
   "js.yes": "14e444bfa5",
@@ -1777,7 +1785,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "uk": {
   "js.yes": "14e444bfa5",
@@ -2133,7 +2143,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "es": {
   "js.yes": "14e444bfa5",
@@ -2489,7 +2501,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "pt": {
   "js.yes": "14e444bfa5",
@@ -2845,7 +2859,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "fr": {
   "js.yes": "14e444bfa5",
@@ -3201,7 +3217,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "it": {
   "js.yes": "14e444bfa5",
@@ -3557,7 +3575,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "nl": {
   "js.yes": "14e444bfa5",
@@ -3913,7 +3933,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "ro": {
   "js.yes": "14e444bfa5",
@@ -4269,7 +4291,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "hr": {
   "js.yes": "14e444bfa5",
@@ -4625,7 +4649,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "sl": {
   "js.yes": "14e444bfa5",
@@ -4981,7 +5007,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "sv": {
   "js.yes": "14e444bfa5",
@@ -5337,7 +5365,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "da": {
   "js.yes": "14e444bfa5",
@@ -5693,7 +5723,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "fi": {
   "js.yes": "14e444bfa5",
@@ -6049,7 +6081,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "no": {
   "js.yes": "14e444bfa5",
@@ -6405,7 +6439,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "el": {
   "js.yes": "14e444bfa5",
@@ -6761,7 +6797,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "tr": {
   "js.yes": "14e444bfa5",
@@ -7117,7 +7155,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "bg": {
   "js.yes": "14e444bfa5",
@@ -7473,7 +7513,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "ar": {
   "js.yes": "14e444bfa5",
@@ -7829,7 +7871,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "ja": {
   "js.yes": "14e444bfa5",
@@ -8185,7 +8229,9 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  },
  "zh": {
   "js.yes": "14e444bfa5",
@@ -8541,6 +8587,8 @@
   "appka.26": "8fbed032e0",
   "appka.27": "3b84f3aab6",
   "appka.28": "da68b612ec",
-  "appka.29": "c3e0734239"
+  "appka.29": "c3e0734239",
+  "hdr.8": "ad41675aa5",
+  "ftr.11": "524cf50b5d"
  }
 }
