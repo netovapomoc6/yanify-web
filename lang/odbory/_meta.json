@@ -1,0 +1,312 @@
+{
+ "kad.title": {
+  "ctx": "stránka odbor-kadernictvo.html: titulok stránky"
+ },
+ "c.eyebrow": {
+  "ctx": "stránka odbor-treneri.html: prvok <small>"
+ },
+ "kad.h1": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <h1>"
+ },
+ "kad.lead": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <p>"
+ },
+ "kad.h2": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <h2>"
+ },
+ "kad.li0": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <li>"
+ },
+ "kad.li1": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <li>"
+ },
+ "kad.li2": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <li>"
+ },
+ "kad.li3": {
+  "ctx": "stránka odbor-kadernictvo.html: prvok <li>"
+ },
+ "c.demo": {
+  "ctx": "stránka odbor-treneri.html: prvok <h2>"
+ },
+ "c.note": {
+  "ctx": "stránka odbor-treneri.html: prvok <small>"
+ },
+ "c.cta": {
+  "ctx": "stránka odbor-treneri.html: prvok <a>"
+ },
+ "c.after": {
+  "ctx": "stránka odbor-treneri.html: prvok <p>"
+ },
+ "c.priv": {
+  "ctx": "stránka kontrola-webu.html: prvok <a>"
+ },
+ "kad.desc": {
+  "ctx": "stránka odbor-kadernictvo.html: atribút content"
+ },
+ "c.lang": {
+  "ctx": "stránka kontrola-webu.html: atribút aria-label"
+ },
+ "kad.iframe": {
+  "ctx": "stránka odbor-kadernictvo.html: atribút title"
+ },
+ "kad.demo0": {
+  "ctx": "stránka odbor-kadernictvo.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kad.demo1": {
+  "ctx": "stránka odbor-kadernictvo.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kad.demo2": {
+  "ctx": "stránka odbor-kadernictvo.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kad.demo3": {
+  "ctx": "stránka odbor-kadernictvo.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kad.demo4": {
+  "ctx": "stránka odbor-kadernictvo.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kad.demo5": {
+  "ctx": "stránka odbor-kadernictvo.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kav.title": {
+  "ctx": "stránka odbor-kaviarne.html: titulok stránky"
+ },
+ "kav.h1": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <h1>"
+ },
+ "kav.lead": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <p>"
+ },
+ "kav.h2": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <h2>"
+ },
+ "kav.li0": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <li>"
+ },
+ "kav.li1": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <li>"
+ },
+ "kav.li2": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <li>"
+ },
+ "kav.li3": {
+  "ctx": "stránka odbor-kaviarne.html: prvok <li>"
+ },
+ "kav.desc": {
+  "ctx": "stránka odbor-kaviarne.html: atribút content"
+ },
+ "kav.iframe": {
+  "ctx": "stránka odbor-kaviarne.html: atribút title"
+ },
+ "kav.demo0": {
+  "ctx": "stránka odbor-kaviarne.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kav.demo1": {
+  "ctx": "stránka odbor-kaviarne.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kav.demo2": {
+  "ctx": "stránka odbor-kaviarne.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kav.demo3": {
+  "ctx": "stránka odbor-kaviarne.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kav.demo4": {
+  "ctx": "stránka odbor-kaviarne.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kav.demo5": {
+  "ctx": "stránka odbor-kaviarne.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "koz.title": {
+  "ctx": "stránka odbor-kozmetika.html: titulok stránky"
+ },
+ "koz.h1": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <h1>"
+ },
+ "koz.lead": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <p>"
+ },
+ "koz.h2": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <h2>"
+ },
+ "koz.li0": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <li>"
+ },
+ "koz.li1": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <li>"
+ },
+ "koz.li2": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <li>"
+ },
+ "koz.li3": {
+  "ctx": "stránka odbor-kozmetika.html: prvok <li>"
+ },
+ "koz.desc": {
+  "ctx": "stránka odbor-kozmetika.html: atribút content"
+ },
+ "koz.iframe": {
+  "ctx": "stránka odbor-kozmetika.html: atribút title"
+ },
+ "koz.demo0": {
+  "ctx": "stránka odbor-kozmetika.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "koz.demo1": {
+  "ctx": "stránka odbor-kozmetika.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "koz.demo2": {
+  "ctx": "stránka odbor-kozmetika.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "koz.demo3": {
+  "ctx": "stránka odbor-kozmetika.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "koz.demo4": {
+  "ctx": "stránka odbor-kozmetika.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "koz.demo5": {
+  "ctx": "stránka odbor-kozmetika.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "rem.title": {
+  "ctx": "stránka odbor-remeselnici.html: titulok stránky"
+ },
+ "rem.h1": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <h1>"
+ },
+ "rem.lead": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <p>"
+ },
+ "rem.h2": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <h2>"
+ },
+ "rem.li0": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <li>"
+ },
+ "rem.li1": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <li>"
+ },
+ "rem.li2": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <li>"
+ },
+ "rem.li3": {
+  "ctx": "stránka odbor-remeselnici.html: prvok <li>"
+ },
+ "rem.desc": {
+  "ctx": "stránka odbor-remeselnici.html: atribút content"
+ },
+ "rem.iframe": {
+  "ctx": "stránka odbor-remeselnici.html: atribút title"
+ },
+ "rem.demo0": {
+  "ctx": "stránka odbor-remeselnici.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "rem.demo1": {
+  "ctx": "stránka odbor-remeselnici.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "rem.demo2": {
+  "ctx": "stránka odbor-remeselnici.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "rem.demo3": {
+  "ctx": "stránka odbor-remeselnici.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "rem.demo4": {
+  "ctx": "stránka odbor-remeselnici.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "rem.demo5": {
+  "ctx": "stránka odbor-remeselnici.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "tre.title": {
+  "ctx": "stránka odbor-treneri.html: titulok stránky"
+ },
+ "tre.h1": {
+  "ctx": "stránka odbor-treneri.html: prvok <h1>"
+ },
+ "tre.lead": {
+  "ctx": "stránka odbor-treneri.html: prvok <p>"
+ },
+ "tre.h2": {
+  "ctx": "stránka odbor-treneri.html: prvok <h2>"
+ },
+ "tre.li0": {
+  "ctx": "stránka odbor-treneri.html: prvok <li>"
+ },
+ "tre.li1": {
+  "ctx": "stránka odbor-treneri.html: prvok <li>"
+ },
+ "tre.li2": {
+  "ctx": "stránka odbor-treneri.html: prvok <li>"
+ },
+ "tre.li3": {
+  "ctx": "stránka odbor-treneri.html: prvok <li>"
+ },
+ "tre.desc": {
+  "ctx": "stránka odbor-treneri.html: atribút content"
+ },
+ "tre.iframe": {
+  "ctx": "stránka odbor-treneri.html: atribút title"
+ },
+ "tre.demo0": {
+  "ctx": "stránka odbor-treneri.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "tre.demo1": {
+  "ctx": "stránka odbor-treneri.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "tre.demo2": {
+  "ctx": "stránka odbor-treneri.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "tre.demo3": {
+  "ctx": "stránka odbor-treneri.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "tre.demo4": {
+  "ctx": "stránka odbor-treneri.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "tre.demo5": {
+  "ctx": "stránka odbor-treneri.html: text v ukážkovom webe vymyslenej firmy (názov firmy, služby, tlačidlo)"
+ },
+ "kw.title": {
+  "ctx": "stránka kontrola-webu.html: titulok stránky"
+ },
+ "kw.h1": {
+  "ctx": "stránka kontrola-webu.html: prvok <h1>"
+ },
+ "kw.lead": {
+  "ctx": "stránka kontrola-webu.html: prvok <p>"
+ },
+ "kw.consent": {
+  "ctx": "stránka kontrola-webu.html: prvok <span>"
+ },
+ "kw.btn": {
+  "ctx": "stránka kontrola-webu.html: prvok <button>"
+ },
+ "kw.cta": {
+  "ctx": "stránka kontrola-webu.html: prvok <a>"
+ },
+ "kw.desc": {
+  "ctx": "stránka kontrola-webu.html: atribút content",
+  "note": "The findings are written in Slovak: \"po slovensky\" must be translated as \"in Slovak\", never as the target language."
+ },
+ "kw.url.ph": {
+  "ctx": "stránka kontrola-webu.html: atribút placeholder"
+ },
+ "kw.url": {
+  "ctx": "stránka kontrola-webu.html: atribút aria-label"
+ },
+ "kw.mail.ph": {
+  "ctx": "stránka kontrola-webu.html: atribút placeholder"
+ },
+ "kw.mail": {
+  "ctx": "stránka kontrola-webu.html: atribút aria-label"
+ },
+ "kw.js.loading": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.js.limit": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.js.fail": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.js.perf": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.js.a11y": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ }
+}
