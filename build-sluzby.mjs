@@ -60,6 +60,7 @@ const homeLd = ldScript([ORG,
   { '@type': 'WebSite', '@id': 'https://yanify.com/#website', url: 'https://yanify.com/', name: 'Yanify', inLanguage: 'sk', publisher: { '@id': 'https://yanify.com/#organization' } },
   { '@type': 'Service', '@id': 'https://yanify.com/#service', name: 'Yanify', serviceType: 'Firemný web a marketing s AI', provider: { '@id': 'https://yanify.com/#organization' }, url: 'https://yanify.com/',
     description: 'Firemný web za pár minút a AI, ktorá pripravuje príspevky, články, výzvy na úhradu, pripomienky a odpovede na e-maily. Vy ich len schválite. 14 dní zadarmo.', offers: offers() },
+  { '@type': 'SoftwareApplication', '@id': 'https://yanify.com/#app', name: 'Yanify', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: 'https://yanify.com/', description: 'Firemný web za pár minút a AI, ktorá pripravuje príspevky, články, výzvy na úhradu, pripomienky a odpovede na e-maily. Vy ich len schválite. 14 dní zadarmo.', publisher: { '@id': 'https://yanify.com/#organization' }, offers: offers() },
   faqLd(indexFaq)]);
 
 /** Riadok tabuľky podľa názvu služby: hodnoty pre 3 balíky a stav. */
@@ -317,6 +318,7 @@ for (const id of ids) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title${di(`${id}.title`, `${s.name} – Yanify`, 'titulok stránky: názov služby – Yanify')}>${esc(s.name)} – Yanify</title><meta name="description" content="${esc(s.short)}"${da('content', `${id}.short`, s.short, 'meta popis stránky služby (vyhľadávače)')}>
 <link rel="canonical" href="https://yanify.com/sluzby/${id}/">
+<meta property="og:title" content="${esc(s.name)} – Yanify"><meta property="og:description" content="${esc(s.short)}"><meta property="og:type" content="website"><meta property="og:url" content="https://yanify.com/sluzby/${id}/"><meta property="og:image" content="https://yanify.com/c1.webp"><meta name="twitter:card" content="summary_large_image">
 ${ld}
 <link rel="icon" href="/mark.webp">
 ${langRuntime}

@@ -12,11 +12,32 @@ Ukážkové weby s vymyslenými firmami, ktoré ukazujú, ako môže vyzerať we
 - [Meridian Geodézia – geodetické služby](https://yanify.com/ukazky/geodezia/): zememeračské práce a katastrálne konanie
 
 ## Služby
-- [Prehľad služieb Yanify](https://yanify.com/)
-- [SEO](https://yanify.com/sluzby/seo/)
-- [GEO – viditeľnosť v odpovediach AI](https://yanify.com/sluzby/geo/)
-- [Blog](https://yanify.com/sluzby/blog/)
-- [Newsletter](https://yanify.com/sluzby/newsletter/)
+- [Prehľad služieb a cenník Yanify](https://yanify.com/)
+- [Prehľad návštevnosti a dopytov](https://yanify.com/sluzby/insights/): Návštevnosť, rýchlosť a dopyty v appke.
+- [Príspevky na sociálne siete](https://yanify.com/sluzby/social-posts/): Grafika aj text vo farbách vašej značky, rovno aj zverejnené.
+- [Články na blog](https://yanify.com/sluzby/blog/): Články písané pre Google aj AI vyhľadávače.
+- [Technické SEO a rýchlosť](https://yanify.com/sluzby/seo/): Online kontrola rýchlosti a kľúčové slová z Google Search Console.
+- [Viditeľnosť v AI vyhľadávačoch](https://yanify.com/sluzby/geo/): Aby vás odporúčal ChatGPT, Gemini aj Perplexity.
+- [E-mail marketing zákazníkom](https://yanify.com/sluzby/newsletter/): E-mail marketing zákazníkom aj s návrhom textu stránky.
+- [Novinky na Google profile](https://yanify.com/sluzby/google-profile/): Príspevky na váš profil na Mapách.
+- [Upozornenia z webu](https://yanify.com/sluzby/push/): Akcia príde návštevníkom rovno na obrazovku.
+- [Výzvy na úhradu](https://yanify.com/sluzby/invoicing/): AI pripraví text výzvy na platbu, vy ju skontrolujete a odošlete; od balíka Pro idú upomienky samy.
+- [Pripomienky a upomienky](https://yanify.com/sluzby/reminders/): Potvrdenia a upomienky pripravené za vás.
+- [Chat na webe 24/7](https://yanify.com/sluzby/web-chat/): Odpovedá zákazníkom aj v noci a cez víkend.
+- [E-maily so zákazníkmi](https://yanify.com/sluzby/email-replies/): Odpovede zákazníkom pripravené na jedno kliknutie.
+- [Týždenný prehľad majiteľa](https://yanify.com/sluzby/owner-report/): Čísla o webe a správach raz týždenne.
+- [Cenové ponuky](https://yanify.com/sluzby/quotes/): Vložíte dopyt, AI pripraví ponuku na kontrolu.
+- [Žiadosti o recenzie na Googli](https://yanify.com/sluzby/reviews/): Zadáte zákazníka, AI pripraví žiadosť o recenziu.
+- [Uvítanie nového klienta](https://yanify.com/sluzby/onboarding/): Zadáte nového zákazníka, AI pripraví uvítaciu správu.
+- [Denný prehľad: komu sa ozvať](https://yanify.com/sluzby/daily-brief/): Ráno e-mail s neuhradenými výzvami a novými dopytmi.
+
+## Časté otázky
+- Čo je Yanify? Yanify je služba pre malé a stredné firmy. Postaví vám web za pár minút a potom sa o marketing, výzvy na úhradu a komunikáciu so zákazníkmi stará AI. Vy len schvaľujete, čo pripravila.
+- Koľko Yanify stojí? Balík Start stojí 4,99 € mesačne bez DPH v prvom roku (prvý rok 73,65 € s DPH, potom 97,90 € ročne). Balík Pro stojí 14,99 € mesačne bez DPH (221,25 € s DPH ročne) a balík Max 29,99 € mesačne bez DPH (442,65 € s DPH ročne). Ceny platia pri ročnej platbe, DPH sa pri pokladni upraví podľa vašej krajiny.
+- Čo je v cene každého balíka? V každom balíku je rýchly hosting, SSL, denné zálohy, vlastná doména, denná kontrola webu, ochrana pred AI útokmi, úpravy webu jednou vetou, prehľad návštev a dopytov a zrušenie online.
+- Môžem Yanify vyskúšať zadarmo? Áno. Yanify si môžete vyskúšať 14 dní zadarmo a predplatné zrušíte online kedykoľvek.
+- Aké služby Yanify obsahuje? Služby sú v troch skupinách. Websites+ je web a prehľad návštevnosti a dopytov. AI Marketing+ sú príspevky na sociálne siete, články na blog, technické SEO a rýchlosť, viditeľnosť v AI vyhľadávačoch, e-mail marketing, novinky na Google profile a upozornenia z webu. AI Business+ sú výzvy na úhradu, pripomienky, chat na webe 24/7, e-maily so zákazníkmi, cenové ponuky, žiadosti o recenzie a prehľady pre majiteľa.
+- Kto Yanify prevádzkuje? Yanify prevádzkuje spoločnosť Netova pomoc s. r. o. so sídlom na Karpatskom námestí 7770/10A v Bratislave. Podpora je dostupná e-mailom.
 
 ## Poznámka
 Firmy, mená a kontakty v ukážkach sú vymyslené a slúžia len ako vzor vzhľadu.
