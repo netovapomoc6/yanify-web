@@ -2,6 +2,7 @@
 //   node translate-i18n.mjs                 preloží len chýbajúce a zmenené kľúče vo všetkých jazykoch
 //   node translate-i18n.mjs pl de           len vybrané jazyky
 //   node translate-i18n.mjs --check         overí všetky jazykové súbory (počet kľúčov, prázdne, značky, čísla, ceny, značky produktov)
+//   node translate-i18n.mjs --set odbory             stránky podľa odboru a kontrola webu (zdroj lang/odbory/sk.json z build-odbory.mjs)
 //   node translate-i18n.mjs --set sluzby [pl de] [--check]   to isté pre podstránky služieb (lang/sluzby/<kód>.json, zdroj lang/sluzby/sk.json z build-sluzby.mjs)
 // Prekladá lacný model cez OpenRouter (skript ~/.claude/bin/openrouter.py), posiela sa len text stránky.
 import { readFileSync, writeFileSync, existsSync, mkdtempSync } from 'node:fs';
@@ -76,9 +77,11 @@ if (process.argv.includes('--check')) {
 // ---------- preklad ----------
 const SET_RULES = SET === 'sluzby' ? `
 Context of this batch: sub-pages of the site, each describes ONE AI service of Yanify (benefits, how it works, which plan includes it, FAQ, a sample output card) plus the shared header menu, buttons and footer. Texts with the same Slovak wording must get the same translation. Names of third-party products and companies (Google, Google Analytics, Search Console, Google Business Profile, Facebook, Instagram, etc.) stay in Latin letters as in the source. A "keep" hint in "n" names a word that must appear unchanged. Plan cell values like "4 mesačne" or "v balíku" are very short labels (e.g. "4 per month", "included"): keep them short.` : '';
+const OD_RULES = SET === 'odbory' ? `
+Context of this batch: small landing pages of the site "a website for <trade>" (hairdresser, café, beauty salon, craftsman, trainer) with a tiny sample website of an invented business, plus a free website check tool (form, messages). The sample business names (e.g. "Kaderníctvo U Kláry", "Majster Novák") are invented: translate the descriptive word and keep the personal name. "kw.url.ph" is an example web address placeholder: localize only the word, keep it a URL starting with https://.` : '';
 const UK_RULES = SET.startsWith('ukazky-') ? `
 Context of this batch: ONE sample website of an invented small business (name, logo and contacts are fictional), shown as a demo of what Yanify builds. Translate it as a natural, polished website of a local business for the target market. Keep the invented firm name unchanged. Keep section labels short.` : '';
-const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.${SET_RULES}${UK_RULES}
+const RULES = (lang) => `You are a professional website localizer. Translate texts of a Slovak marketing website from Slovak into ${lang}.${SET_RULES}${OD_RULES}${UK_RULES}
 The site: Yanify, a service that builds a small business a website in minutes, after which AI prepares marketing posts, articles, e-mails, payment requests and reminders, a website chat and price quotes; the owner only approves. Customers are small firms and sole traders.
 Input is a JSON array of objects {"k": key, "t": Slovak text, "c": context hint, "n": optional special note}. Output ONLY one JSON object mapping every k to its translation (no markdown, no comments).
 Rules:
@@ -104,6 +107,7 @@ function ask(lang, items, extra = '') {
 }
 const pack = (k) => ({ k, t: sk[k], c: meta[k]?.ctx, ...(meta[k]?.note || meta[k]?.keep ? { n: [meta[k].note, meta[k].keep ? 'keep unchanged: ' + meta[k].keep.join(', ') : ''].filter(Boolean).join('; ') } : {}) });
 
+let errors = 0;
 async function doLang(code) {
   const f = `${DIR}/${code}.json`;
   const have = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {};
@@ -132,7 +136,13 @@ Slovak -> local: ${JSON.stringify(gl)}` : '';
     for (const ch of chunks) {
       let res;
       try { res = await ask(lang, ch.map(pack), GL + (round > 1 ? '\nThe previous answer for these keys broke the rules (tags, numbers, brand names or length); follow rules 1-3 strictly.' : '')); }
-      catch (e) { console.log(`${code}: chyba volania (${e.message.slice(0, 80)}), kolo ${round}`); failed.push(...ch); continue; }
+      catch (e) {
+        console.log(`${code}: chyba volania (${e.message.slice(-200).trim()}), kolo ${round}`);
+        // volania idú cez firemný n8n: po preťažení počkať, po 3 chybách skončiť
+        if (++errors >= 3) { console.log('3 chyby volania, končím'); process.exit(1); }
+        if (/\b(429|502|503)\b/.test(e.message)) await new Promise((r) => setTimeout(r, 65000));
+        failed.push(...ch); continue;
+      }
       for (const k of ch) {
         const tr = res[k], pr = problem(k, sk[k], tr, code);
         if (pr) { failed.push(k); if (round === 4) console.log(`${code}: ${k}: ${pr}`); }
@@ -151,5 +161,5 @@ Slovak -> local: ${JSON.stringify(gl)}` : '';
 const want = process.argv.slice(2).filter((a) => LANGS[a]);
 const list = want.length ? want : Object.keys(LANGS);
 const queue = [...list];
-const workers = Array.from({ length: 6 }, async () => { while (queue.length) { const c = queue.shift(); await doLang(c); writeFileSync(statusFile, JSON.stringify(status, null, 1) + '\n'); } });
+const workers = Array.from({ length: 1 }, async () => { while (queue.length) { const c = queue.shift(); await doLang(c); writeFileSync(statusFile, JSON.stringify(status, null, 1) + '\n'); } });
 await Promise.all(workers);
