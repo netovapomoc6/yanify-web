@@ -105,7 +105,7 @@
  "kw.f.viewport": "A weboldal mobilos megjelenítése nincs megfelelően beállítva.",
  "kw.f.title": "Az oldalnak nincs címe (title), amelyet az emberek és a Google is lát.",
  "kw.f.desc": "Hiányzik az oldal rövid leírása (meta description) a Google számára.",
- "kw.f.https": "A weboldal nem biztonságos HTTPS-en működik.",
+ "kw.f.https": "A weboldal nem használ biztonságos HTTPS-kapcsolatot.",
  "kw.f.lcp": "A fő tartalom lassan töltődik be ({t}).",
  "kw.f.alt": "A képeknek nincs leírása (alt), ami rontja az akadálymentességet.",
  "kw.f.contrast": "Egyes szövegek kontrasztja gyenge, és nehezen olvashatók.",
