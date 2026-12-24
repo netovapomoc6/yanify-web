@@ -88,11 +88,11 @@
  "tre.demo5": "Første time gratis",
  "kw.title": "Gratis webkontrol | Yanify",
  "kw.h1": "Gratis webkontrol",
- "kw.lead": "Indtast webadressen. Vi viser hastighed, tilgængelighed og de 3 vigtigste fund forklaret enkelt. Resultaterne er på slovakisk.",
+ "kw.lead": "Indtast webadressen. Vi viser hastighed, tilgængelighed og de 3 vigtigste fund forklaret enkelt.",
  "kw.consent": "Jeg vil gerne sende resultatet via e-mail (samtykke til behandling, <a href=\"/legal/privacy-sk\">privatlivspolitik</a>)",
  "kw.btn": "Kontroller",
  "kw.cta": "Vil du have et web som dette hurtigt? Prøv Yanify",
- "kw.desc": "Indtast webadressen, og om få sekunder ser du hastighed, tilgængelighed og de 3 vigtigste fund på slovakisk.",
+ "kw.desc": "Indtast webadressen. Vi viser hastighed, tilgængelighed og de 3 vigtigste fund forklaret enkelt.",
  "kw.url.ph": "https://ditweb.dk",
  "kw.url": "Webadresse",
  "kw.mail.ph": "E-mail (valgfrit)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Du har nået grænsen på 5 kontroller i timen, prøv igen senere.",
  "kw.js.fail": "Kontrollen mislykkedes, prøv igen senere.",
  "kw.js.perf": "Mobilhastighed",
- "kw.js.a11y": "Tilgængelighed"
+ "kw.js.a11y": "Tilgængelighed",
+ "kw.f.viewport": "Hjemmesiden er ikke sat rigtigt op til visning på mobil.",
+ "kw.f.title": "Siden mangler en titel (title), som både mennesker og Google ser.",
+ "kw.f.desc": "Der mangler en kort sidebeskrivelse (meta description) til Google.",
+ "kw.f.https": "Hjemmesiden kører ikke på sikker HTTPS.",
+ "kw.f.lcp": "Hovedindholdet indlæses langsomt ({t}).",
+ "kw.f.alt": "Billederne har ingen beskrivelse (alt), hvilket forringer tilgængeligheden.",
+ "kw.f.contrast": "Nogle tekster har svag kontrast og er svære at læse.",
+ "kw.f.ok": "Det grundlæggende er i orden; vi kan lave en mere detaljeret analyse på forespørgsel."
 }

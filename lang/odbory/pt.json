@@ -88,11 +88,11 @@
  "tre.demo5": "Primeira aula grátis",
  "kw.title": "Verificação gratuita do site | Yanify",
  "kw.h1": "Verificação gratuita do site",
- "kw.lead": "Introduza o endereço do site. Mostramos a velocidade, a acessibilidade e os 3 resultados mais importantes de forma simples. As conclusões são apresentadas em eslovaco.",
+ "kw.lead": "Introduza o endereço do site. Mostramos a velocidade, a acessibilidade e os 3 resultados mais importantes de forma simples.",
  "kw.consent": "Quero receber o resultado por e-mail (consinto o tratamento, <a href=\"/legal/privacy-sk\">política de privacidade</a>)",
  "kw.btn": "Verificar",
  "kw.cta": "Quer um site assim, rápido? Experimente o Yanify",
- "kw.desc": "Introduza o endereço do site e, em poucos segundos, verá a velocidade, a acessibilidade e as 3 constatações mais importantes em eslovaco.",
+ "kw.desc": "Introduza o endereço do site. Mostramos a velocidade, a acessibilidade e os 3 resultados mais importantes de forma simples.",
  "kw.url.ph": "https://oseusite.pt",
  "kw.url": "Endereço do site",
  "kw.mail.ph": "E-mail (opcional)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Atingiu o limite de 5 verificações por hora, tente mais tarde.",
  "kw.js.fail": "A verificação falhou, tente mais tarde.",
  "kw.js.perf": "Velocidade móvel",
- "kw.js.a11y": "Acessibilidade"
+ "kw.js.a11y": "Acessibilidade",
+ "kw.f.viewport": "O site não está bem configurado para apresentação no telemóvel.",
+ "kw.f.title": "Falta à página o título (title), que as pessoas e o Google veem.",
+ "kw.f.desc": "Falta uma breve descrição da página (meta description) para o Google.",
+ "kw.f.https": "O site não funciona em HTTPS seguro.",
+ "kw.f.lcp": "O conteúdo principal carrega lentamente ({t}).",
+ "kw.f.alt": "As imagens não têm descrição (alt), o que prejudica a acessibilidade.",
+ "kw.f.contrast": "Alguns textos têm pouco contraste e são difíceis de ler.",
+ "kw.f.ok": "O essencial está em ordem; podemos fazer uma análise mais detalhada a pedido."
 }

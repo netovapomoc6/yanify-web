@@ -88,11 +88,11 @@
  "tre.demo5": "Pierwsza godzina za darmo",
  "kw.title": "Bezpłatna kontrola strony | Yanify",
  "kw.h1": "Bezpłatna kontrola strony",
- "kw.lead": "Proszę podać adres strony. Pokażemy szybkość, dostępność i 3 najważniejsze wnioski prostym językiem. Wyniki są w języku słowackim.",
+ "kw.lead": "Proszę podać adres strony. Pokażemy szybkość, dostępność i 3 najważniejsze wnioski prostym językiem.",
  "kw.consent": "Chcę otrzymać wynik e-mailem (zgoda na przetwarzanie, <a href=\"/legal/privacy-sk\">zasady ochrony danych</a>)",
  "kw.btn": "Sprawdź",
  "kw.cta": "Chcą Państwo szybko taką stronę? Proszę wypróbować Yanify",
- "kw.desc": "Podaj adres strony internetowej, a w kilka sekund zobaczysz szybkość, dostępność i 3 najważniejsze ustalenia po słowacku.",
+ "kw.desc": "Proszę podać adres strony. Pokażemy szybkość, dostępność i 3 najważniejsze wnioski prostym językiem.",
  "kw.url.ph": "https://twojastrona.pl",
  "kw.url": "Adres strony",
  "kw.mail.ph": "E-mail (opcjonalnie)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Osiągnięto limit 5 kontroli na godzinę, proszę spróbować później.",
  "kw.js.fail": "Kontrola nie powiodła się, proszę spróbować później.",
  "kw.js.perf": "Szybkość mobilna",
- "kw.js.a11y": "Dostępność"
+ "kw.js.a11y": "Dostępność",
+ "kw.f.viewport": "Strona nie jest poprawnie dostosowana do wyświetlania na telefonie.",
+ "kw.f.title": "Stronie brakuje tytułu (title), który widzą ludzie i Google.",
+ "kw.f.desc": "Brakuje krótkiego opisu strony (meta description) dla Google.",
+ "kw.f.https": "Strona nie działa na bezpiecznym HTTPS.",
+ "kw.f.lcp": "Główna treść ładuje się powoli ({t}).",
+ "kw.f.alt": "Obrazy nie mają opisu (alt), co pogarsza dostępność.",
+ "kw.f.contrast": "Niektóre teksty mają słaby kontrast i trudno się je czyta.",
+ "kw.f.ok": "Podstawy są w porządku; dokładniejszą analizę możemy wykonać na życzenie."
 }

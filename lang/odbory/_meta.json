@@ -279,8 +279,7 @@
   "ctx": "stránka kontrola-webu.html: prvok <a>"
  },
  "kw.desc": {
-  "ctx": "stránka kontrola-webu.html: atribút content",
-  "note": "The findings are written in Slovak: \"po slovensky\" must be translated as \"in Slovak\", never as the target language."
+  "ctx": "stránka kontrola-webu.html: atribút content"
  },
  "kw.url.ph": {
   "ctx": "stránka kontrola-webu.html: atribút placeholder"
@@ -293,6 +292,30 @@
  },
  "kw.mail": {
   "ctx": "stránka kontrola-webu.html: atribút aria-label"
+ },
+ "kw.f.viewport": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.title": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.desc": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.https": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.lcp": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.alt": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.contrast": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
+ },
+ "kw.f.ok": {
+  "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"
  },
  "kw.js.loading": {
   "ctx": "stránka kontrola-webu.html: hláška alebo popisok vypísaný skriptom"

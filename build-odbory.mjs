@@ -62,8 +62,6 @@ for (const file of PAGES) {
   for (const m of page.matchAll(/data-i18n(?:-attr)?="([^"]+)"/g)) for (const k of m[1].split(',').map((x) => x.split(':').pop())) if (SK[k] === undefined) problems.push(`${file}: kľúč ${k} bez zdrojového textu`);
 }
 
-// nálezy vracia server po slovensky: preklad popisu nesmie sľubovať nálezy v jazyku návštevníka
-META['kw.desc'].note = 'The findings are written in Slovak: "po slovensky" must be translated as "in Slovak", never as the target language.';
 const json = (o) => JSON.stringify(o, null, 1) + '\n';
 out.set('lang/odbory/sk.json', json(SK));
 out.set('lang/odbory/_meta.json', json(META));

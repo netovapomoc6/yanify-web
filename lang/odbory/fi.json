@@ -88,11 +88,11 @@
  "tre.demo5": "Ensimmäinen tunti ilmaiseksi",
  "kw.title": "Ilmainen verkkosivuston tarkistus | Yanify",
  "kw.h1": "Ilmainen verkkosivuston tarkistus",
- "kw.lead": "Syöttäkää verkkosivuston osoite. Näytämme nopeuden, saavutettavuuden ja 3 tärkeintä havaintoa kansantajuisesti. Havainnot ovat slovakiksi.",
+ "kw.lead": "Syöttäkää verkkosivuston osoite. Näytämme nopeuden, saavutettavuuden ja 3 tärkeintä havaintoa kansantajuisesti.",
  "kw.consent": "Haluan lähettää tuloksen sähköpostilla (suostumus käsittelyyn, <a href=\"/legal/privacy-sk\">tietosuojakäytännöt</a>)",
  "kw.btn": "Tarkista",
  "kw.cta": "Haluatteko tällaisen verkkosivuston nopeasti? Kokeilkaa Yanifyä",
- "kw.desc": "Syöttäkää verkkosivuston osoite ja näette muutamassa sekunnissa nopeuden, saavutettavuuden ja 3 tärkeintä havaintoa slovakiksi.",
+ "kw.desc": "Syöttäkää verkkosivuston osoite. Näytämme nopeuden, saavutettavuuden ja 3 tärkeintä havaintoa kansantajuisesti.",
  "kw.url.ph": "https://teidanweb.sk",
  "kw.url": "Verkkosivuston osoite",
  "kw.mail.ph": "Sähköposti (valinnainen)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Olette saavuttaneet 5 tarkistuksen rajan tunnissa, yrittäkää myöhemmin.",
  "kw.js.fail": "Tarkistus epäonnistui, yrittäkää myöhemmin.",
  "kw.js.perf": "Mobiilinopeus",
- "kw.js.a11y": "Saavutettavuus"
+ "kw.js.a11y": "Saavutettavuus",
+ "kw.f.viewport": "Sivustoa ei ole määritetty näkymään oikein mobiililaitteessa.",
+ "kw.f.title": "Sivulta puuttuu otsikko (title), jonka sekä ihmiset että Google näkevät.",
+ "kw.f.desc": "Lyhyt sivun kuvaus (meta description) Googlea varten puuttuu.",
+ "kw.f.https": "Sivusto ei käytä suojattua HTTPS-yhteyttä.",
+ "kw.f.lcp": "Pääsisältö latautuu hitaasti ({t}).",
+ "kw.f.alt": "Kuvilta puuttuu kuvaus (alt), mikä heikentää saavutettavuutta.",
+ "kw.f.contrast": "Joidenkin tekstien kontrasti on heikko ja niitä on vaikea lukea.",
+ "kw.f.ok": "Perusasiat ovat kunnossa; voimme tehdä pyynnöstä tarkemman analyysin."
 }

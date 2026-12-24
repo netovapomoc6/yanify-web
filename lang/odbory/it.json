@@ -88,11 +88,11 @@
  "tre.demo5": "Prima lezione gratis",
  "kw.title": "Controllo gratuito del sito web | Yanify",
  "kw.h1": "Controllo gratuito del sito web",
- "kw.lead": "Inserisca l'indirizzo del sito. Le mostriamo velocità, accessibilità e i 3 risultati più importanti in modo semplice. I rilievi sono in slovacco.",
+ "kw.lead": "Inserisca l'indirizzo del sito. Le mostriamo velocità, accessibilità e i 3 risultati più importanti in modo semplice.",
  "kw.consent": "Voglio ricevere il risultato via e-mail (consenso al trattamento, <a href=\"/legal/privacy-sk\">informativa sulla privacy</a>)",
  "kw.btn": "Controlla",
  "kw.cta": "Vuole un sito così in fretta? Provi Yanify",
- "kw.desc": "Inserisca l'indirizzo del sito e in pochi secondi vedrà velocità, accessibilità e i 3 risultati più importanti in slovacco.",
+ "kw.desc": "Inserisca l'indirizzo del sito. Le mostriamo velocità, accessibilità e i 3 risultati più importanti in modo semplice.",
  "kw.url.ph": "https://tuosito.it",
  "kw.url": "Indirizzo del sito",
  "kw.mail.ph": "E-mail (facoltativo)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Ha raggiunto il limite di 5 controlli all'ora, riprovi più tardi.",
  "kw.js.fail": "Controllo non riuscito, riprovi più tardi.",
  "kw.js.perf": "Velocità mobile",
- "kw.js.a11y": "Accessibilità"
+ "kw.js.a11y": "Accessibilità",
+ "kw.f.viewport": "Il sito non è impostato correttamente per la visualizzazione su cellulare.",
+ "kw.f.title": "Alla pagina manca il titolo (title), che vedono sia le persone sia Google.",
+ "kw.f.desc": "Manca una breve descrizione della pagina (meta description) per Google.",
+ "kw.f.https": "Il sito non funziona su HTTPS sicuro.",
+ "kw.f.lcp": "Il contenuto principale si carica lentamente ({t}).",
+ "kw.f.alt": "Le immagini non hanno una descrizione (alt), il che peggiora l’accessibilità.",
+ "kw.f.contrast": "Alcuni testi hanno poco contrasto e si leggono male.",
+ "kw.f.ok": "Le basi sono a posto; su richiesta possiamo fare un’analisi più dettagliata."
 }

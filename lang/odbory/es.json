@@ -88,11 +88,11 @@
  "tre.demo5": "Primera clase gratis",
  "kw.title": "Comprobación web gratuita | Yanify",
  "kw.h1": "Comprobación web gratuita",
- "kw.lead": "Introduzca la dirección web. Le mostraremos la velocidad, la accesibilidad y los 3 hallazgos más importantes en lenguaje sencillo. Los resultados están en eslovaco.",
+ "kw.lead": "Introduzca la dirección web. Le mostraremos la velocidad, la accesibilidad y los 3 hallazgos más importantes en lenguaje sencillo.",
  "kw.consent": "Quiero recibir el resultado por email (consentimiento para el tratamiento, <a href=\"/legal/privacy-sk\">política de protección de datos</a>)",
  "kw.btn": "Comprobar",
  "kw.cta": "¿Quiere una web así en poco tiempo? Pruebe Yanify",
- "kw.desc": "Introduzca la dirección del sitio web y, en unos segundos, verá la velocidad, la accesibilidad y los 3 hallazgos más importantes en eslovaco.",
+ "kw.desc": "Introduzca la dirección web. Le mostraremos la velocidad, la accesibilidad y los 3 hallazgos más importantes en lenguaje sencillo.",
  "kw.url.ph": "https://tuweb.es",
  "kw.url": "Dirección web",
  "kw.mail.ph": "Email (opcional)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Ha alcanzado el límite de 5 comprobaciones por hora, inténtelo más tarde.",
  "kw.js.fail": "La comprobación ha fallado, inténtelo más tarde.",
  "kw.js.perf": "Velocidad móvil",
- "kw.js.a11y": "Accesibilidad"
+ "kw.js.a11y": "Accesibilidad",
+ "kw.f.viewport": "El sitio no está bien configurado para verse en el móvil.",
+ "kw.f.title": "A la página le falta el título (title), que ven las personas y Google.",
+ "kw.f.desc": "Falta una breve descripción de la página (meta description) para Google.",
+ "kw.f.https": "El sitio no funciona con HTTPS seguro.",
+ "kw.f.lcp": "El contenido principal carga lentamente ({t}).",
+ "kw.f.alt": "Las imágenes no tienen descripción (alt), lo que empeora la accesibilidad.",
+ "kw.f.contrast": "Algunos textos tienen poco contraste y se leen mal.",
+ "kw.f.ok": "Lo básico está en orden; podemos hacer un análisis más detallado a petición."
 }
