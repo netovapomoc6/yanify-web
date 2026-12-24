@@ -50,6 +50,9 @@
  "meta.description": {
   "ctx": "meta description"
  },
+ "hdr.8": {
+  "ctx": "a"
+ },
  "hdr.3": {
   "ctx": "a"
  },
@@ -936,6 +939,9 @@
   "ctx": "nav [aria-label]"
  },
  "ftr.8": {
+  "ctx": "a"
+ },
+ "ftr.11": {
   "ctx": "a"
  },
  "ftr.10": {
