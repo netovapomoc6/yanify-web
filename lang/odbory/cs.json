@@ -88,11 +88,11 @@
  "tre.demo5": "První hodina zdarma",
  "kw.title": "Bezplatná kontrola webu | Yanify",
  "kw.h1": "Bezplatná kontrola webu",
- "kw.lead": "Zadejte adresu webu. Ukážeme rychlost, přístupnost a 3 nejdůležitější nálezy laicky. Nálezy jsou ve slovenštině.",
+ "kw.lead": "Zadejte adresu webu. Ukážeme rychlost, přístupnost a 3 nejdůležitější nálezy laicky.",
  "kw.consent": "Chci poslat výsledek e-mailem (souhlas se zpracováním, <a href=\"/legal/privacy-sk\">zásady ochrany údajů</a>)",
  "kw.btn": "Zkontrolovat",
  "kw.cta": "Chcete takový web rychle? Vyzkoušejte Yanify",
- "kw.desc": "Zadejte adresu webu a během pár sekund uvidíte rychlost, přístupnost a 3 nejdůležitější nálezy ve slovenštině.",
+ "kw.desc": "Zadejte adresu webu. Ukážeme rychlost, přístupnost a 3 nejdůležitější nálezy laicky.",
  "kw.url.ph": "https://vasweb.cz",
  "kw.url": "Adresa webu",
  "kw.mail.ph": "E-mail (nepovinné)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Dosáhli jste limit 5 kontrol za hodinu, zkuste to později.",
  "kw.js.fail": "Kontrola se nepodařila, zkuste to později.",
  "kw.js.perf": "Rychlost mobil",
- "kw.js.a11y": "Přístupnost"
+ "kw.js.a11y": "Přístupnost",
+ "kw.f.viewport": "Web nemá správně nastavené zobrazení na mobilu.",
+ "kw.f.title": "Stránce chybí nadpis (title), který vidí lidé i Google.",
+ "kw.f.desc": "Chybí krátký popis stránky (meta description) pro Google.",
+ "kw.f.https": "Web neběží na zabezpečeném HTTPS.",
+ "kw.f.lcp": "Hlavní obsah se načítá pomalu ({t}).",
+ "kw.f.alt": "Obrázky nemají popis (alt), což zhoršuje přístupnost.",
+ "kw.f.contrast": "Některé texty mají slabý kontrast a špatně se čtou.",
+ "kw.f.ok": "Základní věci jsou v pořádku, podrobnější analýzu umíme udělat na požádání."
 }

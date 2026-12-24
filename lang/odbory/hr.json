@@ -88,11 +88,11 @@
  "tre.demo5": "Prvi sat besplatno",
  "kw.title": "Besplatna provjera weba | Yanify",
  "kw.h1": "Besplatna provjera weba",
- "kw.lead": "Unesite adresu weba. Pokazat ćemo brzinu, pristupačnost i 3 najvažnija nalaza laički. Nalazi su na slovačkom.",
+ "kw.lead": "Unesite adresu weba. Pokazat ćemo brzinu, pristupačnost i 3 najvažnija nalaza laički.",
  "kw.consent": "Želim poslati rezultat e-mailom (suglasnost s obradom, <a href=\"/legal/privacy-sk\">pravila zaštite podataka</a>)",
  "kw.btn": "Provjeri",
  "kw.cta": "Želite ovakav web brzo? Isprobajte Yanify",
- "kw.desc": "Unesite adresu weba i za nekoliko sekundi vidjet ćete brzinu, pristupačnost i 3 najvažnija nalaza na slovačkom.",
+ "kw.desc": "Unesite adresu weba. Pokazat ćemo brzinu, pristupačnost i 3 najvažnija nalaza laički.",
  "kw.url.ph": "https://vasweb.sk",
  "kw.url": "Adresa weba",
  "kw.mail.ph": "E-mail (neobavezno)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Dosegnuli ste limit od 5 provjera na sat, pokušajte kasnije.",
  "kw.js.fail": "Provjera nije uspjela, pokušajte kasnije.",
  "kw.js.perf": "Brzina mobitela",
- "kw.js.a11y": "Pristupačnost"
+ "kw.js.a11y": "Pristupačnost",
+ "kw.f.viewport": "Web nije ispravno prilagođen za prikaz na mobitelu.",
+ "kw.f.title": "Stranici nedostaje naslov (title), koji vide i ljudi i Google.",
+ "kw.f.desc": "Nedostaje kratak opis stranice (meta description) za Google.",
+ "kw.f.https": "Web ne radi na sigurnom HTTPS-u.",
+ "kw.f.lcp": "Glavni sadržaj učitava se sporo ({t}).",
+ "kw.f.alt": "Slike nemaju opis (alt), što otežava pristupačnost.",
+ "kw.f.contrast": "Neki tekstovi imaju slab kontrast i teško se čitaju.",
+ "kw.f.ok": "Osnovne stvari su u redu; detaljniju analizu možemo napraviti na zahtjev."
 }

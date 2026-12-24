@@ -88,11 +88,11 @@
  "tre.demo5": "Première séance gratuite",
  "kw.title": "Vérification de site gratuite | Yanify",
  "kw.h1": "Vérification de site gratuite",
- "kw.lead": "Saisissez l'adresse du site. Nous vous montrons la vitesse, l'accessibilité et les 3 constats les plus importants en termes simples. Les constats sont rédigés en slovaque.",
+ "kw.lead": "Saisissez l'adresse du site. Nous vous montrons la vitesse, l'accessibilité et les 3 constats les plus importants en termes simples.",
  "kw.consent": "Je souhaite recevoir le résultat par e-mail (consentement au traitement, <a href=\"/legal/privacy-sk\">politique de confidentialité</a>)",
  "kw.btn": "Vérifier",
  "kw.cta": "Vous voulez un site comme celui-ci rapidement ? Essayez Yanify",
- "kw.desc": "Saisissez l'adresse du site et en quelques secondes, vous verrez sa vitesse, son accessibilité et les 3 constats les plus importants en slovaque.",
+ "kw.desc": "Saisissez l'adresse du site. Nous vous montrons la vitesse, l'accessibilité et les 3 constats les plus importants en termes simples.",
  "kw.url.ph": "https://votresite.sk",
  "kw.url": "Adresse du site",
  "kw.mail.ph": "E-mail (facultatif)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Vous avez atteint la limite de 5 vérifications par heure, réessayez plus tard.",
  "kw.js.fail": "La vérification a échoué, réessayez plus tard.",
  "kw.js.perf": "Vitesse mobile",
- "kw.js.a11y": "Accessibilité"
+ "kw.js.a11y": "Accessibilité",
+ "kw.f.viewport": "Le site n’est pas correctement réglé pour l’affichage sur mobile.",
+ "kw.f.title": "La page n’a pas de titre (title), visible par les internautes et par Google.",
+ "kw.f.desc": "Il manque une courte description de la page (meta description) pour Google.",
+ "kw.f.https": "Le site ne fonctionne pas en HTTPS sécurisé.",
+ "kw.f.lcp": "Le contenu principal se charge lentement ({t}).",
+ "kw.f.alt": "Les images n’ont pas de description (alt), ce qui nuit à l’accessibilité.",
+ "kw.f.contrast": "Certains textes manquent de contraste et se lisent mal.",
+ "kw.f.ok": "L’essentiel est en ordre ; nous pouvons faire une analyse plus détaillée sur demande."
 }

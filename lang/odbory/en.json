@@ -88,11 +88,11 @@
  "tre.demo5": "First session free",
  "kw.title": "Free website check | Yanify",
  "kw.h1": "Free website check",
- "kw.lead": "Enter your website address. We'll show speed, accessibility and the 3 most important findings in plain language. The findings are in Slovak.",
+ "kw.lead": "Enter your website address. We'll show speed, accessibility and the 3 most important findings in plain language.",
  "kw.consent": "I want to receive the result by e-mail (consent to processing, <a href=\"/legal/privacy-sk\">privacy policy</a>)",
  "kw.btn": "Check",
  "kw.cta": "Want a website like this fast? Try Yanify",
- "kw.desc": "Enter the website address and in a few seconds you'll see its speed, accessibility and the 3 most important findings in Slovak.",
+ "kw.desc": "Enter your website address. We'll show speed, accessibility and the 3 most important findings in plain language.",
  "kw.url.ph": "https://yourwebsite.com",
  "kw.url": "Website address",
  "kw.mail.ph": "E-mail (optional)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "You've reached the limit of 5 checks per hour, try again later.",
  "kw.js.fail": "The check failed, try again later.",
  "kw.js.perf": "Mobile speed",
- "kw.js.a11y": "Accessibility"
+ "kw.js.a11y": "Accessibility",
+ "kw.f.viewport": "The website is not set up to display correctly on mobile.",
+ "kw.f.title": "The page has no title, which both people and Google see.",
+ "kw.f.desc": "The page is missing a short description (meta description) for Google.",
+ "kw.f.https": "The website does not run on secure HTTPS.",
+ "kw.f.lcp": "The main content loads slowly ({t}).",
+ "kw.f.alt": "Images have no description (alt text), which hurts accessibility.",
+ "kw.f.contrast": "Some text has low contrast and is hard to read.",
+ "kw.f.ok": "The basics are in order; we can do a more detailed analysis on request."
 }

@@ -88,11 +88,11 @@
  "tre.demo5": "Erste Stunde gratis",
  "kw.title": "Kostenloser Website-Check | Yanify",
  "kw.h1": "Kostenloser Website-Check",
- "kw.lead": "Geben Sie die Website-Adresse ein. Wir zeigen Geschwindigkeit, Barrierefreiheit und die 3 wichtigsten Befunde verständlich. Die Befunde sind auf Slowakisch.",
+ "kw.lead": "Geben Sie die Website-Adresse ein. Wir zeigen Geschwindigkeit, Barrierefreiheit und die 3 wichtigsten Befunde verständlich.",
  "kw.consent": "Ich möchte das Ergebnis per E-Mail erhalten (Einwilligung zur Verarbeitung, <a href=\"/legal/privacy-sk\">Datenschutzbestimmungen</a>)",
  "kw.btn": "Prüfen",
  "kw.cta": "Möchten Sie schnell so eine Website? Testen Sie Yanify",
- "kw.desc": "Geben Sie die Webadresse ein und sehen Sie in wenigen Sekunden Geschwindigkeit, Barrierefreiheit und die 3 wichtigsten Befunde auf Slowakisch.",
+ "kw.desc": "Geben Sie die Website-Adresse ein. Wir zeigen Geschwindigkeit, Barrierefreiheit und die 3 wichtigsten Befunde verständlich.",
  "kw.url.ph": "https://ihreweb.de",
  "kw.url": "Website-Adresse",
  "kw.mail.ph": "E-Mail (optional)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Sie haben das Limit von 5 Prüfungen pro Stunde erreicht, versuchen Sie es später.",
  "kw.js.fail": "Die Prüfung ist fehlgeschlagen, versuchen Sie es später.",
  "kw.js.perf": "Mobilgeschwindigkeit",
- "kw.js.a11y": "Barrierefreiheit"
+ "kw.js.a11y": "Barrierefreiheit",
+ "kw.f.viewport": "Die Website ist nicht richtig für die Anzeige auf dem Handy eingestellt.",
+ "kw.f.title": "Der Seite fehlt ein Titel (title), den Menschen und Google sehen.",
+ "kw.f.desc": "Es fehlt eine kurze Seitenbeschreibung (meta description) für Google.",
+ "kw.f.https": "Die Website läuft nicht über sicheres HTTPS.",
+ "kw.f.lcp": "Der Hauptinhalt lädt langsam ({t}).",
+ "kw.f.alt": "Bilder haben keine Beschreibung (Alt-Text), was die Barrierefreiheit verschlechtert.",
+ "kw.f.contrast": "Einige Texte haben zu wenig Kontrast und sind schwer lesbar.",
+ "kw.f.ok": "Die Grundlagen sind in Ordnung; eine ausführlichere Analyse machen wir auf Anfrage."
 }

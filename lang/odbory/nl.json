@@ -88,11 +88,11 @@
  "tre.demo5": "Eerste les gratis",
  "kw.title": "Gratis websitecheck | Yanify",
  "kw.h1": "Gratis websitecheck",
- "kw.lead": "Voer uw websiteadres in. We tonen snelheid, toegankelijkheid en de 3 belangrijkste bevindingen in lekentaal. De bevindingen zijn in het Slowaaks.",
+ "kw.lead": "Voer uw websiteadres in. We tonen snelheid, toegankelijkheid en de 3 belangrijkste bevindingen in lekentaal.",
  "kw.consent": "Ik wil het resultaat per e-mail ontvangen (toestemming voor verwerking, <a href=\"/legal/privacy-sk\">privacybeleid</a>)",
  "kw.btn": "Controleren",
  "kw.cta": "Wilt u snel zo'n website? Probeer Yanify",
- "kw.desc": "Voer het websiteadres in en binnen enkele seconden ziet u de snelheid, toegankelijkheid en de 3 belangrijkste bevindingen in het Slowaaks.",
+ "kw.desc": "Voer uw websiteadres in. We tonen snelheid, toegankelijkheid en de 3 belangrijkste bevindingen in lekentaal.",
  "kw.url.ph": "https://uwwebsite.nl",
  "kw.url": "Websiteadres",
  "kw.mail.ph": "E-mail (optioneel)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "U heeft de limiet van 5 controles per uur bereikt, probeer het later opnieuw.",
  "kw.js.fail": "De controle is mislukt, probeer het later opnieuw.",
  "kw.js.perf": "Mobiele snelheid",
- "kw.js.a11y": "Toegankelijkheid"
+ "kw.js.a11y": "Toegankelijkheid",
+ "kw.f.viewport": "De website is niet goed ingesteld voor weergave op mobiel.",
+ "kw.f.title": "De pagina mist een titel (title), die zowel mensen als Google zien.",
+ "kw.f.desc": "Er ontbreekt een korte paginabeschrijving (meta description) voor Google.",
+ "kw.f.https": "De website draait niet op beveiligd HTTPS.",
+ "kw.f.lcp": "De belangrijkste inhoud laadt traag ({t}).",
+ "kw.f.alt": "Afbeeldingen hebben geen beschrijving (alt), wat de toegankelijkheid verslechtert.",
+ "kw.f.contrast": "Sommige teksten hebben weinig contrast en zijn slecht leesbaar.",
+ "kw.f.ok": "De basis is in orde; op verzoek maken we een uitgebreidere analyse."
 }

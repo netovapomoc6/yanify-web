@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title data-i18n="kw.title">Bezplatná kontrola webu | Yanify</title>
-<meta name="description" content="Zadajte adresu webu a za pár sekúnd uvidíte rýchlosť, prístupnosť a 3 najdôležitejšie nálezy po slovensky." data-i18n-attr="content:kw.desc">
+<meta name="description" content="Zadajte adresu webu a za pár sekúnd uvidíte rýchlosť, prístupnosť a 3 najdôležitejšie nálezy laicky." data-i18n-attr="content:kw.desc">
 <meta name="robots" content="noindex,nofollow"><!-- ako úvod: zmazať až pri spustení pre zákazníkov -->
 <link rel="icon" href="/favicon.ico">
 <!--lang-head--><script>(function(){var K='aiwebplus.lang',L='sk cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' '),D=document,H=D.documentElement,O=new Map,C={},cur='sk',DD=null,want='sk',hs=null;
@@ -41,6 +41,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px}he
 <footer><a href="/">Yanify</a> · <a href="/legal/privacy-sk" data-i18n="c.priv">Zásady ochrany údajov</a></footer>
 </main><script>
 const WEBHOOK_URL="https://netovapomoc.app.n8n.cloud/webhook/mr-kontrola-webu",WEBHOOK_KEY="578493e3faab63702f7b767b9d561a2e";
+const F={viewport:()=>yT('kw.f.viewport','Web nemá správne nastavené zobrazenie na mobile.'),title:()=>yT('kw.f.title','Stránke chýba nadpis (title), ktorý vidia ľudia aj Google.'),desc:()=>yT('kw.f.desc','Chýba krátky popis stránky (meta description) pre Google.'),https:()=>yT('kw.f.https','Web nebeží na zabezpečenom HTTPS.'),lcp:()=>yT('kw.f.lcp','Hlavný obsah sa načítava pomaly ({t}).'),alt:()=>yT('kw.f.alt','Obrázky nemajú popis (alt), čo zhoršuje prístupnosť.'),contrast:()=>yT('kw.f.contrast','Niektoré texty majú slabý kontrast a zle sa čítajú.'),ok:()=>yT('kw.f.ok','Základné veci sú v poriadku, detailnejšiu analýzu vieme urobiť na požiadanie.')};
 let view=()=>{};const say=(k,t)=>{view=()=>{document.getElementById('r').textContent=yT(k,t)};view()};
 document.addEventListener('yanify-lang-applied',()=>view());
 document.getElementById('c').onchange=e=>document.getElementById('e').hidden=!e.target.checked;
@@ -52,6 +53,6 @@ document.getElementById('f').onsubmit=async ev=>{ev.preventDefault();const r=doc
  const d=await x.json();view=()=>{r.textContent='';
  const g=document.createElement('div');g.className='sk';
  [[yT('kw.js.perf','Rýchlosť mobil'),d.perf],[yT('kw.js.a11y','Prístupnosť'),d.a11y]].forEach(p=>{const b=document.createElement('div');b.append(p[0],document.createElement('br'));const s=document.createElement('b');s.textContent=String(Number(p[1])||0);b.append(s);g.append(b)});
- const ol=document.createElement('ol');(d.findings||[]).slice(0,3).forEach(t=>{const li=document.createElement('li');li.textContent=String(t);ol.append(li)});
+ const ol=document.createElement('ol');(d.items||d.findings||[]).slice(0,3).forEach(t=>{const li=document.createElement('li');li.textContent=t&&t.k&&Object.hasOwn(F,t.k)?F[t.k]().replace('{t}',()=>String(t.v||'')):String(t);ol.append(li)});
  r.append(g,ol)};view()}catch(_){say('kw.js.fail','Kontrola sa nepodarila, skúste neskôr.')}};
 </script><!--lang-js--><script>(()=>{const lp=document.getElementById('lp');if(!lp)return;const K='aiwebplus.lang',ok=/^[a-z]{2}$/;let c=window.yLang?yLang():'sk';if(!lp.querySelector('[data-l="'+c+'"]'))c='en';document.getElementById('lpc').textContent=c.toUpperCase();const cur=lp.querySelector('[data-l="'+c+'"]');cur&&cur.setAttribute('aria-current','true');lp.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;try{localStorage.setItem(K,b.dataset.l)}catch(e){}lp.open=false;document.getElementById('lpc').textContent=b.dataset.l.toUpperCase();lp.querySelectorAll('[aria-current]').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','true');document.dispatchEvent(new CustomEvent('yanify-lang',{detail:b.dataset.l}))});addEventListener('click',e=>{if(!lp.contains(e.target))lp.open=false});addEventListener('keydown',e=>{if(e.key==='Escape')lp.open=false})})()</script><!--/lang-js--></body></html>

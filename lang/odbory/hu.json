@@ -88,11 +88,11 @@
  "tre.demo5": "Első óra ingyen",
  "kw.title": "Ingyenes weboldal-ellenőrzés | Yanify",
  "kw.h1": "Ingyenes weboldal-ellenőrzés",
- "kw.lead": "Adja meg a weboldal címét. Megmutatjuk a sebességet, az akadálymentességet és a 3 legfontosabb megállapítást közérthetően. A megállapítások szlovák nyelvűek.",
+ "kw.lead": "Adja meg a weboldal címét. Megmutatjuk a sebességet, az akadálymentességet és a 3 legfontosabb megállapítást közérthetően.",
  "kw.consent": "Szeretném e-mailben megkapni az eredményt (hozzájárulás a feldolgozáshoz, <a href=\"/legal/privacy-sk\">adatvédelmi szabályzat</a>)",
  "kw.btn": "Ellenőrzés",
  "kw.cta": "Szeretne ilyen weboldalt gyorsan? Próbálja ki a Yanify-t",
- "kw.desc": "Adja meg a weboldal címét, és néhány másodperc alatt látni fogja a sebességet, az akadálymentességet és a 3 legfontosabb megállapítást szlovákul.",
+ "kw.desc": "Adja meg a weboldal címét. Megmutatjuk a sebességet, az akadálymentességet és a 3 legfontosabb megállapítást közérthetően.",
  "kw.url.ph": "https://onweb.hu",
  "kw.url": "Weboldal címe",
  "kw.mail.ph": "E-mail (nem kötelező)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Elérte az óránkénti 5 ellenőrzés limitjét, próbálja később.",
  "kw.js.fail": "Az ellenőrzés nem sikerült, próbálja később.",
  "kw.js.perf": "Mobil sebesség",
- "kw.js.a11y": "Akadálymentesség"
+ "kw.js.a11y": "Akadálymentesség",
+ "kw.f.viewport": "A weboldal mobilos megjelenítése nincs megfelelően beállítva.",
+ "kw.f.title": "Az oldalnak nincs címe (title), amelyet az emberek és a Google is lát.",
+ "kw.f.desc": "Hiányzik az oldal rövid leírása (meta description) a Google számára.",
+ "kw.f.https": "A weboldal nem biztonságos HTTPS-en működik.",
+ "kw.f.lcp": "A fő tartalom lassan töltődik be ({t}).",
+ "kw.f.alt": "A képeknek nincs leírása (alt), ami rontja az akadálymentességet.",
+ "kw.f.contrast": "Egyes szövegek kontrasztja gyenge, és nehezen olvashatók.",
+ "kw.f.ok": "Az alapok rendben vannak; kérésre részletesebb elemzést is készítünk."
 }

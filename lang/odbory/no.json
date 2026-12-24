@@ -88,11 +88,11 @@
  "tre.demo5": "Første time gratis",
  "kw.title": "Gratis nettsidesjekk | Yanify",
  "kw.h1": "Gratis nettsidesjekk",
- "kw.lead": "Skriv inn nettadressen. Vi viser hastighet, tilgjengelighet og de 3 viktigste funnene på en enkel måte. Funnene er på slovakisk.",
+ "kw.lead": "Skriv inn nettadressen. Vi viser hastighet, tilgjengelighet og de 3 viktigste funnene på en enkel måte.",
  "kw.consent": "Jeg vil få resultatet på e-post (samtykke til behandling, <a href=\"/legal/privacy-sk\">personvernerklæring</a>)",
  "kw.btn": "Sjekk",
  "kw.cta": "Vil du raskt få en slik nettside? Prøv Yanify",
- "kw.desc": "Skriv inn nettadressen, og etter noen sekunder ser du hastighet, tilgjengelighet og de 3 viktigste funnene på slovakisk.",
+ "kw.desc": "Skriv inn nettadressen. Vi viser hastighet, tilgjengelighet og de 3 viktigste funnene på en enkel måte.",
  "kw.url.ph": "https://dinside.no",
  "kw.url": "Nettadresse",
  "kw.mail.ph": "E-post (valgfritt)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Du har nådd grensen på 5 sjekker i timen. Prøv igjen senere.",
  "kw.js.fail": "Sjekken mislyktes. Prøv igjen senere.",
  "kw.js.perf": "Hastighet på mobil",
- "kw.js.a11y": "Tilgjengelighet"
+ "kw.js.a11y": "Tilgjengelighet",
+ "kw.f.viewport": "Nettstedet er ikke riktig satt opp for visning på mobil.",
+ "kw.f.title": "Siden mangler en tittel (title), som både folk og Google ser.",
+ "kw.f.desc": "Det mangler en kort sidebeskrivelse (meta description) for Google.",
+ "kw.f.https": "Nettstedet kjører ikke på sikker HTTPS.",
+ "kw.f.lcp": "Hovedinnholdet lastes sakte ({t}).",
+ "kw.f.alt": "Bildene mangler beskrivelse (alt), noe som svekker tilgjengeligheten.",
+ "kw.f.contrast": "Noen tekster har svak kontrast og er vanskelige å lese.",
+ "kw.f.ok": "Det grunnleggende er i orden; vi kan lage en mer detaljert analyse på forespørsel."
 }

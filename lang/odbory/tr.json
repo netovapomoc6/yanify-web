@@ -88,11 +88,11 @@
  "tre.demo5": "İlk ders ücretsiz",
  "kw.title": "Ücretsiz site kontrolü | Yanify",
  "kw.h1": "Ücretsiz site kontrolü",
- "kw.lead": "Sitenin adresini girin. Hızı, erişilebilirliği ve en önemli 3 bulguyu sade bir dille gösterelim. Bulgular Slovakçadır.",
+ "kw.lead": "Sitenin adresini girin. Hızı, erişilebilirliği ve en önemli 3 bulguyu sade bir dille gösterelim.",
  "kw.consent": "Sonucu e-postayla almak istiyorum (veri işleme onayı, <a href=\"/legal/privacy-sk\">gizlilik politikası</a>)",
  "kw.btn": "Kontrol et",
  "kw.cta": "Böyle bir siteyi hızlıca ister misiniz? Yanify'ı deneyin",
- "kw.desc": "Sitenin adresini girin; birkaç saniye içinde hızı, erişilebilirliği ve en önemli 3 bulguyu Slovakça olarak görün.",
+ "kw.desc": "Sitenin adresini girin. Hızı, erişilebilirliği ve en önemli 3 bulguyu sade bir dille gösterelim.",
  "kw.url.ph": "https://siteniz.com.tr",
  "kw.url": "Site adresi",
  "kw.mail.ph": "E-posta (isteğe bağlı)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Saatte 5 kontrol sınırına ulaştınız, daha sonra tekrar deneyin.",
  "kw.js.fail": "Kontrol yapılamadı, daha sonra tekrar deneyin.",
  "kw.js.perf": "Mobil hız",
- "kw.js.a11y": "Erişilebilirlik"
+ "kw.js.a11y": "Erişilebilirlik",
+ "kw.f.viewport": "Site mobilde doğru görüntülenecek şekilde ayarlanmamış.",
+ "kw.f.title": "Sayfada hem insanların hem de Google’ın gördüğü başlık (title) eksik.",
+ "kw.f.desc": "Google için kısa sayfa açıklaması (meta description) eksik.",
+ "kw.f.https": "Site güvenli HTTPS üzerinden çalışmıyor.",
+ "kw.f.lcp": "Ana içerik yavaş yükleniyor ({t}).",
+ "kw.f.alt": "Görsellerin açıklaması (alt) yok; bu erişilebilirliği kötüleştiriyor.",
+ "kw.f.contrast": "Bazı metinlerin kontrastı zayıf ve zor okunuyor.",
+ "kw.f.ok": "Temel konular yolunda; istek üzerine daha ayrıntılı analiz yapabiliriz."
 }

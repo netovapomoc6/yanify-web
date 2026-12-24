@@ -88,11 +88,11 @@
  "tre.demo5": "Prima ședință gratuită",
  "kw.title": "Verificare gratuită a site-ului | Yanify",
  "kw.h1": "Verificare gratuită a site-ului",
- "kw.lead": "Introduceți adresa site-ului. Vă arătăm viteza, accesibilitatea și cele mai importante 3 constatări, pe înțelesul tuturor. Constatările sunt în limba slovacă.",
+ "kw.lead": "Introduceți adresa site-ului. Vă arătăm viteza, accesibilitatea și cele mai importante 3 constatări, pe înțelesul tuturor.",
  "kw.consent": "Vreau să trimit rezultatul prin e-mail (consimțământ pentru prelucrare, <a href=\"/legal/privacy-sk\">politica de protecție a datelor</a>)",
  "kw.btn": "Verificați",
  "kw.cta": "Vreți un astfel de site rapid? Încercați Yanify",
- "kw.desc": "Introduceți adresa web și în câteva secunde veți vedea viteza, accesibilitatea și cele mai importante 3 constatări în slovacă.",
+ "kw.desc": "Introduceți adresa site-ului. Vă arătăm viteza, accesibilitatea și cele mai importante 3 constatări, pe înțelesul tuturor.",
  "kw.url.ph": "https://siteulmeu.ro",
  "kw.url": "Adresa site-ului",
  "kw.mail.ph": "E-mail (opțional)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Ați atins limita de 5 verificări pe oră, încercați mai târziu.",
  "kw.js.fail": "Verificarea nu a reușit, încercați mai târziu.",
  "kw.js.perf": "Viteză mobilă",
- "kw.js.a11y": "Accesibilitate"
+ "kw.js.a11y": "Accesibilitate",
+ "kw.f.viewport": "Site-ul nu este configurat corect pentru afișarea pe mobil.",
+ "kw.f.title": "Paginii îi lipsește titlul (title), pe care îl văd și oamenii, și Google.",
+ "kw.f.desc": "Lipsește o scurtă descriere a paginii (meta description) pentru Google.",
+ "kw.f.https": "Site-ul nu rulează pe HTTPS securizat.",
+ "kw.f.lcp": "Conținutul principal se încarcă lent ({t}).",
+ "kw.f.alt": "Imaginile nu au descriere (alt), ceea ce afectează accesibilitatea.",
+ "kw.f.contrast": "Unele texte au contrast slab și se citesc greu.",
+ "kw.f.ok": "Lucrurile de bază sunt în regulă; la cerere putem face o analiză mai detaliată."
 }

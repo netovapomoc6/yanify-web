@@ -88,11 +88,11 @@
  "tre.demo5": "Prva ura brezplačno",
  "kw.title": "Brezplačno preverjanje spletne strani | Yanify",
  "kw.h1": "Brezplačno preverjanje spletne strani",
- "kw.lead": "Vnesite naslov spletne strani. Prikazali vam bomo hitrost, dostopnost in 3 najpomembnejše ugotovitve po domače. Ugotovitve so v slovaščini.",
+ "kw.lead": "Vnesite naslov spletne strani. Prikazali vam bomo hitrost, dostopnost in 3 najpomembnejše ugotovitve po domače.",
  "kw.consent": "Želim poslati rezultat po e-pošti (soglasje k obdelavi, <a href=\"/legal/privacy-sk\">politika zasebnosti</a>)",
  "kw.btn": "Preverite",
  "kw.cta": "Želite takšno spletno stran hitro? Preizkusite Yanify",
- "kw.desc": "Vnesite naslov spletne strani in v nekaj sekundah boste videli hitrost, dostopnost in 3 najpomembnejše ugotovitve v slovaščini.",
+ "kw.desc": "Vnesite naslov spletne strani. Prikazali vam bomo hitrost, dostopnost in 3 najpomembnejše ugotovitve po domače.",
  "kw.url.ph": "https://vassplet.si",
  "kw.url": "Naslov spletne strani",
  "kw.mail.ph": "E-pošta (neobvezno)",
@@ -101,5 +101,13 @@
  "kw.js.limit": "Dosegli ste omejitev 5 preverjanj na uro, poskusite pozneje.",
  "kw.js.fail": "Preverjanje ni uspelo, poskusite pozneje.",
  "kw.js.perf": "Mobilna hitrost",
- "kw.js.a11y": "Dostopnost"
+ "kw.js.a11y": "Dostopnost",
+ "kw.f.viewport": "Spletno mesto ni pravilno prilagojeno za prikaz na mobilniku.",
+ "kw.f.title": "Strani manjka naslov (title), ki ga vidijo ljudje in Google.",
+ "kw.f.desc": "Manjka kratek opis strani (meta description) za Google.",
+ "kw.f.https": "Spletno mesto ne deluje prek varnega HTTPS.",
+ "kw.f.lcp": "Glavna vsebina se nalaga počasi ({t}).",
+ "kw.f.alt": "Slike nimajo opisa (alt), kar slabša dostopnost.",
+ "kw.f.contrast": "Nekatera besedila imajo šibek kontrast in so slabo berljiva.",
+ "kw.f.ok": "Osnove so v redu; podrobnejšo analizo lahko naredimo na zahtevo."
 }
