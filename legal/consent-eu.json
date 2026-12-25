@@ -1,90 +1,90 @@
 {
   "de": {
     "checkbox": "Ich bestelle als Unternehmer (USt-IdNr. oder Registernummer {ico}) und stimme den Dienstleistungsbedingungen (Fassung {vop}) sowie dem Auftragsverarbeitungsvertrag, der Bestandteil davon ist, zu.",
-    "checkboxOsoba": "Ich stimme den Dienstleistungsbedingungen (Fassung {vop}) zu und habe den Datenschutzhinweis gelesen. Ich verlange ausdrücklich, dass mit der Erbringung der Dienstleistung vor Ablauf der 14-tägigen Widerrufsfrist begonnen wird, und nehme zur Kenntnis, dass ich mein Widerrufsrecht bei vollständiger Vertragserfüllung der Dienstleistung verliere und dass ich, wenn ich nach Beginn der Dienstleistung widerrufe, einen Betrag zahle, der verhältnismäßig dem entspricht, was bis zu meinem Widerruf geleistet wurde."
+    "checkboxOsoba": "Ich stimme den Dienstleistungsbedingungen (Fassung {vop}) zu und habe den Datenschutzhinweis gelesen. Ich verlange ausdrücklich, dass mit der Erbringung der Dienstleistung vor Ablauf der 14-tägigen Widerrufsfrist begonnen wird, und nehme zur Kenntnis, dass ich mein Widerrufsrecht bei vollständiger Vertragserfüllung der Dienstleistung verliere."
   },
   "pl": {
     "checkbox": "Zamawiam jako przedsiębiorca (numer VAT UE lub numer rejestrowy {ico}) i akceptuję Regulamin usługi (wersja {vop}) oraz Umowę powierzenia przetwarzania danych, która stanowi jego część.",
-    "checkboxOsoba": "Akceptuję Regulamin usługi (wersja {vop}) i zapoznałem(-am) się z Informacją o prywatności. Wyraźnie żądam rozpoczęcia świadczenia usługi przed upływem 14-dniowego terminu odstąpienia od umowy i przyjmuję do wiadomości, że utracę prawo odstąpienia od umowy po pełnym wykonaniu usługi oraz że jeżeli odstąpię od umowy po rozpoczęciu świadczenia usługi, zapłacę kwotę proporcjonalną do zakresu świadczeń spełnionych do chwili mojego odstąpienia."
+    "checkboxOsoba": "Akceptuję Regulamin usługi (wersja {vop}) i zapoznałem(-am) się z Informacją o prywatności. Wyraźnie żądam rozpoczęcia świadczenia usługi przed upływem 14-dniowego terminu odstąpienia od umowy i przyjmuję do wiadomości, że utracę prawo odstąpienia od umowy po pełnym wykonaniu usługi."
   },
   "hu": {
     "checkbox": "Vállalkozásként rendelek (közösségi adószám vagy nyilvántartási szám: {ico}), és elfogadom az Általános Szerződési Feltételeket ({vop} verzió), valamint az annak részét képező Adatfeldolgozási megállapodást.",
-    "checkboxOsoba": "Elfogadom az Általános Szerződési Feltételeket ({vop} verzió), és elolvastam az Adatvédelmi tájékoztatót. Kifejezetten kérem, hogy a szolgáltatás teljesítése a 14 napos elállási határidő lejárta előtt kezdődjön meg, és tudomásul veszem, hogy a szolgáltatás egészének teljesítését követően elveszítem elállási jogomat, továbbá hogy ha a teljesítés megkezdése után állok el, az elállásig teljesített szolgáltatással arányos összeget fizetek meg."
+    "checkboxOsoba": "Elfogadom az Általános Szerződési Feltételeket ({vop} verzió), és elolvastam az Adatvédelmi tájékoztatót. Kifejezetten kérem, hogy a szolgáltatás teljesítése a 14 napos elállási határidő lejárta előtt kezdődjön meg, és tudomásul veszem, hogy a szolgáltatás egészének teljesítését követően elveszítem elállási jogomat."
   },
   "uk": {
     "checkbox": "Я замовляю як підприємець (номер платника ПДВ або реєстраційний номер {ico}) і погоджуюся з Умовами надання послуг (версія {vop}) та з Угодою про обробку даних, яка є їх частиною.",
-    "checkboxOsoba": "Я погоджуюся з Умовами надання послуг (версія {vop}) і ознайомився(-лася) з Повідомленням про конфіденційність. Я прямо прошу, щоб надання послуги почалося до закінчення 14-денного строку для відмови від договору, і визнаю, що втрачу право на відмову від договору після повного виконання послуги та що, якщо я відмовлюся від договору після початку надання послуги, я сплачу суму, пропорційну обсягу наданого до моменту моєї відмови."
+    "checkboxOsoba": "Я погоджуюся з Умовами надання послуг (версія {vop}) і ознайомився(-лася) з Повідомленням про конфіденційність. Я прямо прошу, щоб надання послуги почалося до закінчення 14-денного строку для відмови від договору, і визнаю, що втрачу право на відмову від договору після повного виконання послуги."
   },
   "es": {
     "checkbox": "Hago el pedido como empresario (número de IVA o número de registro {ico}) y acepto los Términos del Servicio (versión {vop}) y el Acuerdo de Encargo de Tratamiento, que forma parte de ellos.",
-    "checkboxOsoba": "Acepto los Términos del Servicio (versión {vop}) y he leído el Aviso de Privacidad. Solicito expresamente que la prestación del servicio comience antes de que finalice el plazo de desistimiento de 14 días, y reconozco que perderé mi derecho de desistimiento una vez que el servicio haya sido completamente ejecutado y que, si desisto después de que haya comenzado el servicio, abonaré un importe proporcional a la parte ya prestada hasta el momento de mi desistimiento."
+    "checkboxOsoba": "Acepto los Términos del Servicio (versión {vop}) y he leído el Aviso de Privacidad. Solicito expresamente que la prestación del servicio comience antes de que finalice el plazo de desistimiento de 14 días, y reconozco que perderé mi derecho de desistimiento una vez que el servicio haya sido completamente ejecutado."
   },
   "pt": {
     "checkbox": "Encomendo na qualidade de empresa (número de IVA ou número de registo {ico}) e aceito os Termos de Serviço (versão {vop}) e o Acordo de Tratamento de Dados, que deles faz parte integrante.",
-    "checkboxOsoba": "Aceito os Termos de Serviço (versão {vop}) e li a Informação sobre Privacidade. Solicito expressamente que a prestação do serviço tenha início antes do termo do prazo de livre resolução de 14 dias e reconheço que perderei o meu direito de livre resolução quando o serviço tiver sido integralmente prestado e que, se resolver o contrato depois de iniciada a prestação do serviço, pagarei um montante proporcional ao que tiver sido prestado até ao momento da minha resolução."
+    "checkboxOsoba": "Aceito os Termos de Serviço (versão {vop}) e li a Informação sobre Privacidade. Solicito expressamente que a prestação do serviço tenha início antes do termo do prazo de livre resolução de 14 dias e reconheço que perderei o meu direito de livre resolução quando o serviço tiver sido integralmente prestado."
   },
   "fr": {
     "checkbox": "Je commande en tant que professionnel (numéro de TVA ou numéro d’immatriculation {ico}) et j’accepte les Conditions générales de service (version {vop}) ainsi que l’Accord de traitement des données, qui en fait partie intégrante.",
-    "checkboxOsoba": "J’accepte les Conditions générales de service (version {vop}) et j’ai lu la Politique de confidentialité. Je demande expressément que l’exécution du service commence avant l’expiration du délai de rétractation de 14 jours et je reconnais que je perdrai mon droit de rétractation une fois le service pleinement exécuté et que, si je me rétracte après le début de l’exécution du service, je paierai un montant proportionnel à ce qui m’aura été fourni jusqu’au moment de ma rétractation."
+    "checkboxOsoba": "J’accepte les Conditions générales de service (version {vop}) et j’ai lu la Politique de confidentialité. Je demande expressément que l’exécution du service commence avant l’expiration du délai de rétractation de 14 jours et je reconnais que je perdrai mon droit de rétractation une fois le service pleinement exécuté."
   },
   "it": {
     "checkbox": "Ordino in qualità di professionista (partita IVA o numero di registrazione {ico}) e accetto i Termini di servizio (versione {vop}) e l’Accordo sul trattamento dei dati, che ne costituisce parte integrante.",
-    "checkboxOsoba": "Accetto i Termini di servizio (versione {vop}) e ho letto l’Informativa sulla privacy. Richiedo espressamente che la prestazione del servizio abbia inizio prima della scadenza del periodo di recesso di 14 giorni e prendo atto che perderò il diritto di recesso una volta che il servizio sia stato interamente prestato e che, se recedo dopo l’inizio della prestazione del servizio, pagherò un importo proporzionale a quanto fornito fino al momento del mio recesso."
+    "checkboxOsoba": "Accetto i Termini di servizio (versione {vop}) e ho letto l’Informativa sulla privacy. Richiedo espressamente che la prestazione del servizio abbia inizio prima della scadenza del periodo di recesso di 14 giorni e prendo atto che perderò il diritto di recesso una volta che il servizio sia stato interamente prestato."
   },
   "nl": {
     "checkbox": "Ik bestel als onderneming (btw-identificatienummer of registratienummer {ico}) en ik ga akkoord met de Servicevoorwaarden (versie {vop}) en met de Verwerkersovereenkomst, die daarvan deel uitmaakt.",
-    "checkboxOsoba": "Ik ga akkoord met de Servicevoorwaarden (versie {vop}) en ik heb de Privacyverklaring gelezen. Ik verzoek uitdrukkelijk dat de uitvoering van de dienst begint vóór het verstrijken van de herroepingstermijn van 14 dagen, en ik erken dat ik mijn herroepingsrecht verlies zodra de dienst volledig is uitgevoerd en dat ik, indien ik herroep nadat de dienst is aangevangen, een bedrag betaal dat evenredig is aan hetgeen tot het moment van mijn herroeping is geleverd."
+    "checkboxOsoba": "Ik ga akkoord met de Servicevoorwaarden (versie {vop}) en ik heb de Privacyverklaring gelezen. Ik verzoek uitdrukkelijk dat de uitvoering van de dienst begint vóór het verstrijken van de herroepingstermijn van 14 dagen, en ik erken dat ik mijn herroepingsrecht verlies zodra de dienst volledig is uitgevoerd."
   },
   "ro": {
     "checkbox": "Comand în calitate de profesionist (cod de TVA sau număr de înregistrare {ico}) și sunt de acord cu Termenii serviciului (versiunea {vop}) și cu Acordul de prelucrare a datelor, care face parte din aceștia.",
-    "checkboxOsoba": "Sunt de acord cu Termenii serviciului (versiunea {vop}) și am citit Nota de informare privind confidențialitatea. Solicit în mod expres ca prestarea serviciului să înceapă înainte de expirarea termenului de retragere de 14 zile și iau cunoștință de faptul că îmi voi pierde dreptul de retragere după prestarea completă a serviciului și că, dacă mă retrag după începerea serviciului, voi plăti o sumă proporțională cu ceea ce s-a furnizat până în momentul retragerii mele."
+    "checkboxOsoba": "Sunt de acord cu Termenii serviciului (versiunea {vop}) și am citit Nota de informare privind confidențialitatea. Solicit în mod expres ca prestarea serviciului să înceapă înainte de expirarea termenului de retragere de 14 zile și iau cunoștință de faptul că îmi voi pierde dreptul de retragere după prestarea completă a serviciului."
   },
   "hr": {
     "checkbox": "Naručujem kao poslovni subjekt (PDV identifikacijski broj ili registarski broj {ico}) i prihvaćam Uvjete pružanja usluge (verzija {vop}) i Ugovor o obradi podataka, koji je njihov sastavni dio.",
-    "checkboxOsoba": "Prihvaćam Uvjete pružanja usluge (verzija {vop}) i pročitao/la sam Obavijest o zaštiti privatnosti. Izričito zahtijevam da pružanje usluge počne prije isteka roka od 14 dana za odustanak i potvrđujem da ću izgubiti pravo na odustanak nakon što usluga bude u cijelosti izvršena te da ću, ako odustanem nakon što je pružanje usluge počelo, platiti iznos razmjeran onome što je pruženo do trenutka mog odustanka."
+    "checkboxOsoba": "Prihvaćam Uvjete pružanja usluge (verzija {vop}) i pročitao/la sam Obavijest o zaštiti privatnosti. Izričito zahtijevam da pružanje usluge počne prije isteka roka od 14 dana za odustanak i potvrđujem da ću izgubiti pravo na odustanak nakon što usluga bude u cijelosti izvršena."
   },
   "sl": {
     "checkbox": "Naročam kot poslovni subjekt (identifikacijska številka za DDV ali registrska številka {ico}) in se strinjam s Pogoji uporabe storitve (različica {vop}) ter s Pogodbo o obdelavi podatkov, ki je njihov sestavni del.",
-    "checkboxOsoba": "Strinjam se s Pogoji uporabe storitve (različica {vop}) in prebral/-a sem Obvestilo o zasebnosti. Izrecno zahtevam, da se storitev začne izvajati pred iztekom 14-dnevnega roka za odstop od pogodbe, in potrjujem, da bom izgubil/-a pravico do odstopa, ko bo storitev v celoti opravljena, ter da bom, če odstopim po začetku izvajanja storitve, plačal/-a znesek, sorazmeren s tem, kar je bilo opravljeno do trenutka mojega odstopa."
+    "checkboxOsoba": "Strinjam se s Pogoji uporabe storitve (različica {vop}) in prebral/-a sem Obvestilo o zasebnosti. Izrecno zahtevam, da se storitev začne izvajati pred iztekom 14-dnevnega roka za odstop od pogodbe, in potrjujem, da bom izgubil/-a pravico do odstopa, ko bo storitev v celoti opravljena."
   },
   "sv": {
     "checkbox": "Jag beställer som näringsidkare (momsregistreringsnummer eller organisationsnummer {ico}) och jag godkänner Användarvillkoren (version {vop}) samt Personuppgiftsbiträdesavtalet, som utgör en del av dem.",
-    "checkboxOsoba": "Jag godkänner Användarvillkoren (version {vop}) och jag har läst Integritetsmeddelandet. Jag begär uttryckligen att tjänsten ska börja utföras före utgången av ångerfristen på 14 dagar, och jag är medveten om att jag förlorar min ångerrätt när tjänsten har fullgjorts helt och att jag, om jag utövar ångerrätten efter att tjänsten har påbörjats, ska betala ett belopp som står i proportion till vad som har tillhandahållits fram till dess att jag utövar ångerrätten."
+    "checkboxOsoba": "Jag godkänner Användarvillkoren (version {vop}) och jag har läst Integritetsmeddelandet. Jag begär uttryckligen att tjänsten ska börja utföras före utgången av ångerfristen på 14 dagar, och jag är medveten om att jag förlorar min ångerrätt när tjänsten har fullgjorts helt."
   },
   "da": {
     "checkbox": "Jeg bestiller som erhvervsdrivende (momsregistreringsnummer eller registreringsnummer {ico}), og jeg accepterer Servicevilkårene (version {vop}) og Databehandleraftalen, som udgør en del af dem.",
-    "checkboxOsoba": "Jeg accepterer Servicevilkårene (version {vop}), og jeg har læst Privatlivsmeddelelsen. Jeg anmoder udtrykkeligt om, at leveringen af tjenesteydelsen påbegyndes inden udløbet af fortrydelsesfristen på 14 dage, og jeg anerkender, at jeg mister min fortrydelsesret, når tjenesteydelsen er fuldt udført, og at jeg, hvis jeg fortryder, efter at leveringen af tjenesteydelsen er påbegyndt, skal betale et beløb, der står i forhold til det, der er leveret indtil det tidspunkt, hvor jeg fortryder."
+    "checkboxOsoba": "Jeg accepterer Servicevilkårene (version {vop}), og jeg har læst Privatlivsmeddelelsen. Jeg anmoder udtrykkeligt om, at leveringen af tjenesteydelsen påbegyndes inden udløbet af fortrydelsesfristen på 14 dage, og jeg anerkender, at jeg mister min fortrydelsesret, når tjenesteydelsen er fuldt udført."
   },
   "fi": {
     "checkbox": "Tilaan elinkeinonharjoittajana (arvonlisäverotunniste tai rekisterinumero {ico}) ja hyväksyn Käyttöehdot (versio {vop}) sekä Tietojenkäsittelysopimuksen, joka on niiden osa.",
-    "checkboxOsoba": "Hyväksyn Käyttöehdot (versio {vop}) ja olen lukenut Tietosuojailmoituksen. Pyydän nimenomaisesti, että palvelun suorittaminen aloitetaan ennen 14 päivän peruuttamisajan päättymistä, ja ymmärrän, että menetän peruuttamisoikeuteni, kun palvelu on suoritettu kokonaan, ja että jos peruutan sopimuksen palvelun suorittamisen alettua, maksan määrän, joka on oikeassa suhteessa siihen, mitä on toimitettu peruuttamiseeni mennessä."
+    "checkboxOsoba": "Hyväksyn Käyttöehdot (versio {vop}) ja olen lukenut Tietosuojailmoituksen. Pyydän nimenomaisesti, että palvelun suorittaminen aloitetaan ennen 14 päivän peruuttamisajan päättymistä, ja ymmärrän, että menetän peruuttamisoikeuteni, kun palvelu on suoritettu kokonaan."
   },
   "no": {
     "checkbox": "Jeg bestiller som næringsdrivende (mva-nummer eller registreringsnummer {ico}), og jeg godtar Tjenestevilkårene (versjon {vop}) og Databehandleravtalen, som er en del av dem.",
-    "checkboxOsoba": "Jeg godtar Tjenestevilkårene (versjon {vop}), og jeg har lest Personvernerklæringen. Jeg ber uttrykkelig om at leveringen av tjenesten begynner før angrefristen på 14 dager utløper, og jeg erkjenner at jeg mister angreretten når tjenesten er fullt ut levert, og at jeg, hvis jeg benytter angreretten etter at leveringen av tjenesten har begynt, skal betale et beløp som står i forhold til det som er levert frem til jeg benytter angreretten."
+    "checkboxOsoba": "Jeg godtar Tjenestevilkårene (versjon {vop}), og jeg har lest Personvernerklæringen. Jeg ber uttrykkelig om at leveringen av tjenesten begynner før angrefristen på 14 dager utløper, og jeg erkjenner at jeg mister angreretten når tjenesten er fullt ut levert."
   },
   "el": {
     "checkbox": "Παραγγέλλω ως επιχείρηση (αριθμός ΦΠΑ ή αριθμός μητρώου {ico}) και αποδέχομαι τους Όρους Χρήσης (έκδοση {vop}) και τη Συμφωνία Επεξεργασίας Δεδομένων, η οποία αποτελεί μέρος τους.",
-    "checkboxOsoba": "Αποδέχομαι τους Όρους Χρήσης (έκδοση {vop}) και έχω διαβάσει την Ενημέρωση περί Απορρήτου. Ζητώ ρητά να αρχίσει η παροχή της υπηρεσίας πριν από τη λήξη της προθεσμίας υπαναχώρησης των 14 ημερών και αναγνωρίζω ότι θα απολέσω το δικαίωμα υπαναχώρησης μόλις η υπηρεσία εκτελεστεί πλήρως και ότι, αν υπαναχωρήσω αφού έχει αρχίσει η παροχή της υπηρεσίας, θα καταβάλω ποσό ανάλογο με αυτό που έχει παρασχεθεί έως τη στιγμή της υπαναχώρησής μου."
+    "checkboxOsoba": "Αποδέχομαι τους Όρους Χρήσης (έκδοση {vop}) και έχω διαβάσει την Ενημέρωση περί Απορρήτου. Ζητώ ρητά να αρχίσει η παροχή της υπηρεσίας πριν από τη λήξη της προθεσμίας υπαναχώρησης των 14 ημερών και αναγνωρίζω ότι θα απολέσω το δικαίωμα υπαναχώρησης μόλις η υπηρεσία εκτελεστεί πλήρως."
   },
   "tr": {
     "checkbox": "Ticari işletme olarak sipariş veriyorum (KDV numarası veya sicil numarası {ico}) ve Hizmet Koşulları’nı (sürüm {vop}) ve bunların bir parçasını oluşturan Veri İşleme Sözleşmesi’ni kabul ediyorum.",
-    "checkboxOsoba": "Hizmet Koşulları’nı (sürüm {vop}) kabul ediyorum ve Gizlilik Bildirimi’ni okudum. Hizmetin ifasına 14 günlük cayma süresi dolmadan başlanmasını açıkça talep ediyorum ve hizmet tamamen ifa edildiğinde cayma hakkımı kaybedeceğimi ve hizmetin ifasına başlandıktan sonra cayarsam, cayma anına kadar sunulan kısımla orantılı bir tutar ödeyeceğimi kabul ediyorum."
+    "checkboxOsoba": "Hizmet Koşulları’nı (sürüm {vop}) kabul ediyorum ve Gizlilik Bildirimi’ni okudum. Hizmetin ifasına 14 günlük cayma süresi dolmadan başlanmasını açıkça talep ediyorum ve hizmet tamamen ifa edildiğinde cayma hakkımı kaybedeceğimi kabul ediyorum."
   },
   "bg": {
     "checkbox": "Поръчвам като търговец (ДДС номер или регистрационен номер {ico}) и приемам Общите условия (версия {vop}) и Споразумението за обработване на данни, което е част от тях.",
-    "checkboxOsoba": "Приемам Общите условия (версия {vop}) и прочетох Уведомлението за поверителност. Изрично искам изпълнението на услугата да започне преди изтичането на 14-дневния срок за отказ от договора и потвърждавам, че ще загубя правото си на отказ, след като услугата бъде напълно изпълнена, и че ако се откажа, след като изпълнението на услугата е започнало, ще заплатя сума, пропорционална на предоставеното до момента на моя отказ."
+    "checkboxOsoba": "Приемам Общите условия (версия {vop}) и прочетох Уведомлението за поверителност. Изрично искам изпълнението на услугата да започне преди изтичането на 14-дневния срок за отказ от договора и потвърждавам, че ще загубя правото си на отказ, след като услугата бъде напълно изпълнена."
   },
   "ar": {
     "checkbox": "أطلب بصفتي منشأة تجارية (رقم ضريبة القيمة المضافة أو رقم التسجيل {ico}) وأوافق على شروط الخدمة (الإصدار {vop}) وعلى اتفاقية معالجة البيانات التي تشكل جزءًا منها.",
-    "checkboxOsoba": "أوافق على شروط الخدمة (الإصدار {vop}) وقد قرأت إشعار الخصوصية. أطلب صراحةً أن يبدأ تنفيذ الخدمة قبل انقضاء مهلة العدول البالغة 14 يومًا، وأقرّ بأنني سأفقد حقي في العدول متى نُفِّذت الخدمة تنفيذًا كاملًا، وأنني إذا عدلت بعد بدء الخدمة فسأدفع مبلغًا يتناسب مع ما قُدِّم حتى وقت عدولي."
+    "checkboxOsoba": "أوافق على شروط الخدمة (الإصدار {vop}) وقد قرأت إشعار الخصوصية. أطلب صراحةً أن يبدأ تنفيذ الخدمة قبل انقضاء مهلة العدول البالغة 14 يومًا، وأقرّ بأنني سأفقد حقي في العدول متى نُفِّذت الخدمة تنفيذًا كاملًا."
   },
   "ja": {
     "checkbox": "私は事業者として注文し（VAT番号または登録番号 {ico}）、利用規約（バージョン {vop}）およびその一部を構成するデータ処理契約に同意します。",
-    "checkboxOsoba": "私は利用規約（バージョン {vop}）に同意し、プライバシー通知を読みました。私は、14日間の撤回期間の満了前に本サービスの履行を開始することを明示的に要請します。また、本サービスが完全に履行された時点で撤回権を失うこと、および本サービスの開始後に撤回した場合には、撤回する時点までに提供された分に按分した金額を支払うことを了承します。"
+    "checkboxOsoba": "私は利用規約（バージョン {vop}）に同意し、プライバシー通知を読みました。私は、14日間の撤回期間の満了前に本サービスの履行を開始することを明示的に要請します。また、本サービスが完全に履行された時点で撤回権を失うことを了承します。"
   },
   "zh": {
     "checkbox": "我以经营者身份下单（增值税号或注册号 {ico}），并同意服务条款（版本 {vop}）以及作为其组成部分的数据处理协议。",
-    "checkboxOsoba": "我同意服务条款（版本 {vop}），并已阅读隐私声明。我明确要求在14天撤销期届满前开始提供服务，并确认：一旦服务履行完毕，我将丧失撤销权；如果我在服务开始后撤销，我将支付与截至我撤销时已提供部分成比例的金额。"
+    "checkboxOsoba": "我同意服务条款（版本 {vop}），并已阅读隐私声明。我明确要求在14天撤销期届满前开始提供服务，并确认：一旦服务履行完毕，我将丧失撤销权。"
   }
 }
