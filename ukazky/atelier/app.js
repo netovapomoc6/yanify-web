@@ -152,16 +152,23 @@
   /* kalkulačka (ukážkové ceny) */
   var calc = $('.calc');
   if (calc) {
-    var rate = { novostavba: 1650, rekonstrukcia: 890, interier: 420, zahrada: 140 };
+    // M: miestna mena zo stránky (window.yanifyMena z lang/ukazky-meny.json); bez nej eurá
+    var M = window.yanifyMena;
+    var rate = M ? M.rate : { novostavba: 1650, rekonstrukcia: 890, interier: 420, zahrada: 140 };
+    var cash = function (n) {
+      if (M.man && n >= M.man) return (Math.round(n / 1000) / 10).toLocaleString('en-US') + '万' + M.suf;
+      return M.pre + String(n).replace(/\B(?=(\d{3})+$)/g, M.sep) + (M.suf ? (M.suf === '円' || M.suf === '元' ? '' : ' ') + M.suf : '');
+    };
+    var tri = function (x) { var p = Math.pow(10, Math.floor(Math.log10(x)) - 2); return Math.round(x / p) * p };
     var std = { zaklad: 1, standard: 1.18, premium: 1.42 };
     var weeks = { novostavba: [34, 48], rekonstrukcia: [14, 22], interier: [8, 12], zahrada: [4, 8] };
-    var rng = $('input[type=range]', calc), fmt = function (n) { return (Math.round(n / 500) * 500).toLocaleString('sk-SK') + ' €' };
+    var rng = $('input[type=range]', calc), fmt = function (n) { return M ? cash(Math.round(n / M.step) * M.step) : (Math.round(n / 500) * 500).toLocaleString('sk-SK') + ' €' };
     var run = function () {
       var t = $('input[name=typ]:checked', calc).value, s = $('input[name=std]:checked', calc).value, a = +rng.value;
       var base = rate[t] * std[s] * a;
       $('#c-area', calc).textContent = a + ' m²';
       $('#c-sum', calc).textContent = fmt(base) + ' – ' + fmt(base * 1.12);
-      $('#c-m2', calc).textContent = Math.round(rate[t] * std[s]).toLocaleString('sk-SK') + ' €';
+      $('#c-m2', calc).textContent = M ? cash(tri(rate[t] * std[s])) : Math.round(rate[t] * std[s]).toLocaleString('sk-SK') + ' €';
       $('#c-time', calc).textContent = weeks[t][0] + ' – ' + weeks[t][1] + ' ' + (window.yT ? yT('j1', 'týždňov') : 'týždňov');
       $('#c-proj', calc).textContent = fmt(base * .07);
       rng.style.setProperty('--f', ((a - rng.min) / (rng.max - rng.min) * 100) + '%');

@@ -491,8 +491,8 @@ body.go #intro.cover div{transform:none}
     <div>
       <span class="lab" data-i18n="t52">(節約シミュレーター)</span>
       <h2 class="x rv" data-i18n="t53">太陽はあなたにいくら <span class="hl">返してくれる？</span></h2>
-      <label for="bill"><span class="lab" data-i18n="t54">毎月の電気代</span><output id="billOut" class="x">120 €</output></label>
-      <input type="range" id="bill" min="30" max="500" step="10" value="120">
+      <label for="bill"><span class="lab" data-i18n="t54">毎月の電気代</span><output id="billOut" class="x">18,000円</output></label>
+      <input type="range" id="bill" min="4500" max="75000" step="1500" value="18000">
       <div class="out">
         <div><span class="lab" data-i18n="t55">推奨出力</span><strong class="x" id="rKw">–</strong></div>
         <div><span class="lab" data-i18n="t56">年間節約額</span><strong class="x" id="rSave">–</strong></div>
@@ -755,9 +755,9 @@ btns.forEach(function(b,i){b.addEventListener('click',function(){var rc=sec.getB
 setS(0);
 
 var bill=$('#bill');
-function calc(){var b=+bill.value;bill.style.setProperty('--p',((b-bill.min)/(bill.max-bill.min)*100)+'%');$('#billOut').textContent=b+' €';
- var price=.22,kwh=b*12/price,kwp=Math.max(2,Math.round(kwh*.7/1000*2)/2),save=kwh*.7*price,pay=kwp*1400/save;
- $('#rKw').innerHTML=String(kwp).replace('.',',')+'<small>kWp</small>';$('#rSave').innerHTML=(Math.round(save/10)*10).toLocaleString(D.documentElement.lang||'sk')+'<small>€</small>';
+function calc(){var b=+bill.value;bill.style.setProperty('--p',((b-bill.min)/(bill.max-bill.min)*100)+'%');$('#billOut').textContent=""+String(b).replace(/\B(?=(\d{3})+$)/g,",")+"円";
+ var price=38,kwh=b*12/price,kwp=Math.max(2,Math.round(kwh*.7/1000*2)/2),save=kwh*.7*price,pay=kwp*240000/save;
+ $('#rKw').innerHTML=String(kwp).replace('.',',')+'<small>kWp</small>';$('#rSave').innerHTML=(Math.round(save/1000)*1000).toLocaleString(D.documentElement.lang||'sk')+"<small>円</small>";
  $('#rPay').innerHTML=pay.toFixed(1).replace('.',',')+'<small>'+$(pay>=4.95?'#txR5':'#txR2').textContent+'</small>'}
 bill.addEventListener('input',calc);calc();
 

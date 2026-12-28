@@ -491,8 +491,8 @@ body.go #intro.cover div{transform:none}
     <div>
       <span class="lab" data-i18n="t52">(Калькулятор економії)</span>
       <h2 class="x rv" data-i18n="t53">Скільки вам сонце <span class="hl">поверне?</span></h2>
-      <label for="bill"><span class="lab" data-i18n="t54">Місячний рахунок за електроенергію</span><output id="billOut" class="x">120 €</output></label>
-      <input type="range" id="bill" min="30" max="500" step="10" value="120">
+      <label for="bill"><span class="lab" data-i18n="t54">Місячний рахунок за електроенергію</span><output id="billOut" class="x">6 000 грн</output></label>
+      <input type="range" id="bill" min="1500" max="25000" step="500" value="6000">
       <div class="out">
         <div><span class="lab" data-i18n="t55">Рекомендована потужність</span><strong class="x" id="rKw">–</strong></div>
         <div><span class="lab" data-i18n="t56">Річна економія</span><strong class="x" id="rSave">–</strong></div>
@@ -755,9 +755,9 @@ btns.forEach(function(b,i){b.addEventListener('click',function(){var rc=sec.getB
 setS(0);
 
 var bill=$('#bill');
-function calc(){var b=+bill.value;bill.style.setProperty('--p',((b-bill.min)/(bill.max-bill.min)*100)+'%');$('#billOut').textContent=b+' €';
- var price=.22,kwh=b*12/price,kwp=Math.max(2,Math.round(kwh*.7/1000*2)/2),save=kwh*.7*price,pay=kwp*1400/save;
- $('#rKw').innerHTML=String(kwp).replace('.',',')+'<small>kWp</small>';$('#rSave').innerHTML=(Math.round(save/10)*10).toLocaleString(D.documentElement.lang||'sk')+'<small>€</small>';
+function calc(){var b=+bill.value;bill.style.setProperty('--p',((b-bill.min)/(bill.max-bill.min)*100)+'%');$('#billOut').textContent=""+String(b).replace(/\B(?=(\d{3})+$)/g," ")+" грн";
+ var price=11,kwh=b*12/price,kwp=Math.max(2,Math.round(kwh*.7/1000*2)/2),save=kwh*.7*price,pay=kwp*67000/save;
+ $('#rKw').innerHTML=String(kwp).replace('.',',')+'<small>kWp</small>';$('#rSave').innerHTML=(Math.round(save/100)*100).toLocaleString(D.documentElement.lang||'sk')+"<small>грн</small>";
  $('#rPay').innerHTML=pay.toFixed(1).replace('.',',')+'<small>'+$(pay>=4.95?'#txR5':'#txR2').textContent+'</small>'}
 bill.addEventListener('input',calc);calc();
 
