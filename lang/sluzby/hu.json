@@ -10,6 +10,7 @@
  "insights.name": "Látogatottság és érdeklődések áttekintése",
  "insights.lead": "Minden nap megmérjük, hányan jöttek a weboldalára, honnan jöttek, és hány érdeklődés érkezett. A weboldal sebességét hetente egyszer mérjük. Mindent lát az appban.",
  "c.try14": "14 napig ingyen kipróbálom",
+ "c.trialweb": "Az ingyenes próba csak a weboldalt tartalmazza, a csomag további szolgáltatásai az első fizetés után indulnak.",
  "insights.alt": "A Yanify AI robot üvegpanelekből állítja össze a weboldalt egy grafikonnal.",
  "c.h.ben": "Mit hoz ez Önnek",
  "insights.b0": "Tudja, honnan jönnek Önhöz az emberek",
@@ -75,6 +76,7 @@
  "c.f.home": "Kezdőlap",
  "c.f.terms": "ÁSZF",
  "c.f.priv": "Adatvédelem",
+ "c.f.cookies": "Sütik",
  "c.f.contact": "Kapcsolat",
  "social-posts.title": "Közösségi média bejegyzések – Yanify",
  "social-posts.short": "Grafika és szöveg az Ön márkájának színeiben, azonnal közzétéve.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Napi áttekintés: kinek írjunk",
  "m:Úvod": "Kezdőlap",
  "m:Cenník": "Árlista",
- "m:Prihlásiť sa": "Bejelentkezés",
- "c.f.cookies": "Sütik"
+ "m:Prihlásiť sa": "Bejelentkezés"
 }

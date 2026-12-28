@@ -32,6 +32,9 @@
  "c.try14": {
   "ctx": "tlačidlo"
  },
+ "c.trialweb": {
+  "ctx": "veta pod tlačidlom skúšky"
+ },
  "insights.alt": {
   "ctx": "alt obrázka (popis ilustrácie s robotom Yanify)"
  },

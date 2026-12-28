@@ -10,6 +10,7 @@
  "insights.name": "Przegląd ruchu i zapytań",
  "insights.lead": "Codziennie mierzymy, ile osób przyszło na Państwa stronę, skąd przyszły i ile zapytań wpłynęło. Szybkość strony mierzymy raz w tygodniu. Wszystko widzą Państwo w aplikacji.",
  "c.try14": "Wypróbuj 14 dni za darmo",
+ "c.trialweb": "Bezpłatna próba obejmuje tylko stronę, pozostałe usługi pakietu uruchomią się po pierwszej płatności.",
  "insights.alt": "Robot AI Yanify składa stronę ze szklanych paneli z wykresem",
  "c.h.ben": "Co to Państwu da",
  "insights.b0": "Widzą Państwo, skąd przychodzą do Państwa ludzie",
@@ -75,6 +76,7 @@
  "c.f.home": "Strona główna",
  "c.f.terms": "Regulamin",
  "c.f.priv": "Ochrona danych",
+ "c.f.cookies": "Pliki cookie",
  "c.f.contact": "Kontakt",
  "social-posts.title": "Posty w mediach społecznościowych – Yanify",
  "social-posts.short": "Grafika i tekst w kolorach Państwa marki, od razu opublikowane.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Dzienny przegląd: do kogo się odezwać",
  "m:Úvod": "Strona główna",
  "m:Cenník": "Cennik",
- "m:Prihlásiť sa": "Zaloguj się",
- "c.f.cookies": "Pliki cookie"
+ "m:Prihlásiť sa": "Zaloguj się"
 }

@@ -10,6 +10,7 @@
  "insights.name": "Ziyaretçi ve talep özeti",
  "insights.lead": "Her gün web sitenize kaç kişinin geldiğini, nereden geldiklerini ve kaç talep geldiğini ölçeriz. Web hızını haftada bir ölçeriz. Her şeyi uygulamada görürsünüz.",
  "c.try14": "14 gün ücretsiz deneyin",
+ "c.trialweb": "Ücretsiz deneme yalnızca web sitesini içerir; paketin diğer hizmetleri ilk ödemeden sonra başlar.",
  "insights.alt": "Yanify AI robotu, grafikli cam panellerden web oluşturuyor",
  "c.h.ben": "Size ne kazandırır",
  "insights.b0": "İnsanların size nereden geldiğini bilirsiniz",
@@ -75,6 +76,7 @@
  "c.f.home": "Ana sayfa",
  "c.f.terms": "Kullanım koşulları",
  "c.f.priv": "Veri koruması",
+ "c.f.cookies": "Çerezler",
  "c.f.contact": "İletişim",
  "social-posts.title": "Sosyal medya gönderileri – Yanify",
  "social-posts.short": "Markanızın renklerinde görsel ve metin, doğrudan yayınlanır.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Günlük özet: kime ulaşmalı",
  "m:Úvod": "Ana sayfa",
  "m:Cenník": "Fiyatlar",
- "m:Prihlásiť sa": "Giriş yap",
- "c.f.cookies": "Çerezler"
+ "m:Prihlásiť sa": "Giriş yap"
 }
