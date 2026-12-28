@@ -33,8 +33,6 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px}he
 <h1 data-i18n="kw.h1">Bezplatná kontrola webu</h1>
 <p data-i18n="kw.lead">Zadajte adresu webu. Ukážeme rýchlosť, prístupnosť a 3 najdôležitejšie nálezy laicky.</p>
 <form id="f" class="card"><input id="u" type="url" required placeholder="https://vasweb.sk" aria-label="Adresa webu" data-i18n-attr="placeholder:kw.url.ph,aria-label:kw.url">
-<label><input id="c" type="checkbox" style="width:auto"> <span data-i18n="kw.consent">Chcem poslať výsledok e-mailom (súhlas so spracovaním, <a href="/legal/privacy-sk">zásady ochrany údajov</a>)</span></label>
-<input id="e" type="email" placeholder="E-mail (nepovinné)" hidden aria-label="E-mail" data-i18n-attr="placeholder:kw.mail.ph,aria-label:kw.mail">
 <button data-i18n="kw.btn">Skontrolovať</button></form>
 <div id="r" aria-live="polite"></div>
 <a class="cta" href="/welcome" data-i18n="kw.cta">Chcete takýto web rýchlo? Vyskúšajte Yanify</a>
@@ -44,10 +42,9 @@ const WEBHOOK_URL="https://netovapomoc.app.n8n.cloud/webhook/mr-kontrola-webu",W
 const F={viewport:()=>yT('kw.f.viewport','Web nemá správne nastavené zobrazenie na mobile.'),title:()=>yT('kw.f.title','Stránke chýba nadpis (title), ktorý vidia ľudia aj Google.'),desc:()=>yT('kw.f.desc','Chýba krátky popis stránky (meta description) pre Google.'),https:()=>yT('kw.f.https','Web nebeží na zabezpečenom HTTPS.'),lcp:()=>yT('kw.f.lcp','Hlavný obsah sa načítava pomaly ({t}).'),alt:()=>yT('kw.f.alt','Obrázky nemajú popis (alt), čo zhoršuje prístupnosť.'),contrast:()=>yT('kw.f.contrast','Niektoré texty majú slabý kontrast a zle sa čítajú.'),ok:()=>yT('kw.f.ok','Základné veci sú v poriadku, detailnejšiu analýzu vieme urobiť na požiadanie.')};
 let view=()=>{};const say=(k,t)=>{view=()=>{document.getElementById('r').textContent=yT(k,t)};view()};
 document.addEventListener('yanify-lang-applied',()=>view());
-document.getElementById('c').onchange=e=>document.getElementById('e').hidden=!e.target.checked;
 document.getElementById('f').onsubmit=async ev=>{ev.preventDefault();const r=document.getElementById('r');
  say('kw.js.loading','Kontrolujem…');
- try{const x=await fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','x-api-key':WEBHOOK_KEY},body:JSON.stringify({url:u.value,email:c.checked?e.value:''})});
+ try{const x=await fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','x-api-key':WEBHOOK_KEY},body:JSON.stringify({url:u.value})});
  if(x.status===429){say('kw.js.limit','Dosiahli ste limit 5 kontrol za hodinu, skúste neskôr.');return}
  if(!x.ok){say('kw.js.fail','Kontrola sa nepodarila, skúste neskôr.');return}
  const d=await x.json();view=()=>{r.textContent='';
