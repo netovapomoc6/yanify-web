@@ -57,6 +57,32 @@ function rewriteUrl(val, base, isAnchor) {
 }
 const rewriteCss = (css, base) => css.replace(/url\(\s*(['"]?)([^)'"]+)\1\s*\)/g, (m, q, v) => `url(${q}${rewriteUrl(v.trim(), base, false)}${q})`);
 
+// Ceny v miestnej mene (jazyky bez eura): sumy, ktoré nemajú prekladový kľúč. Tabuľku robí meny-web.py.
+const MENY = JSON.parse(readFileSync('lang/ukazky-meny.json', 'utf8'));
+function mena(html, c, p) {
+  const m = MENY[c];
+  if (!m) return html;
+  const treba = (a, b) => { if (!html.includes(a)) throw new Error(`mena ${c}/${p.dir}/${p.file}: chýba ${a}`); html = html.split(a).join(b); };
+  if (p.dir === 'atelier' && p.file === 'rekonstrukcie.html') treba('od 890 € / m²', JSON.parse(readFileSync(`lang/ukazky-atelier-sluzby/${c}.json`, 'utf8')).t23);
+  if (p.dir === 'solvia') {
+    const v = m.solvia, q = JSON.stringify;
+    treba('min="30" max="500" step="10" value="120"', `min="${v.min}" max="${v.max}" step="${v.step}" value="${v.value}"`);
+    treba('>120 €</output>', `>${v.bill}</output>`);
+    treba("textContent=b+' €'", `textContent=${q(v.pre)}+String(b).replace(/\\B(?=(\\d{3})+$)/g,${q(v.sep)})+${q(v.suf === '円' || v.suf === '元' ? v.suf : v.suf ? ' ' + v.suf : '')}`);
+    treba('var price=.22,', `var price=${v.price},`);
+    treba('pay=kwp*1400/save', `pay=kwp*${v.kwp}/save`);
+    treba("(Math.round(save/10)*10).toLocaleString(D.documentElement.lang||'sk')+'<small>€</small>'",
+      `${v.pre ? q('<small>' + v.pre + '</small>') + '+' : ''}(Math.round(save/${v.round})*${v.round}).toLocaleString(D.documentElement.lang||'sk')${v.suf ? '+' + q('<small>' + v.suf + '</small>') : ''}`);
+  }
+  if (p.dir === 'makler' || (p.dir === 'atelier' && p.file === 'cennik.html')) {
+    for (const [e, t] of Object.entries(m.sumy)) {
+      const cislo = e.replace(/\B(?=(\d{3})+$)/g, '(?:\\s|&nbsp;)?');
+      html = html.replace(new RegExp(`(?<![\\d.,])${cislo}(?:\\s|&nbsp;)?€`, 'g'), () => t);
+    }
+  }
+  return html;
+}
+
 async function build(p, c) {
   const d = JSON.parse(readFileSync(`lang/${p.set}/${c}.json`, 'utf8'));
   const html = readFileSync(`ukazky/${p.dir}/${p.file}`, 'utf8');
@@ -120,7 +146,7 @@ async function build(p, c) {
 
   const out = `ukazky/${c}/${p.dir}/${p.file}`;
   mkdirSync(dirname(out), { recursive: true });
-  writeFileSync(out, dom.serialize().replace('OD ROKU 2007', STAMP[c] || 'OD ROKU 2007').replace(/example\.sk/g,'example.com'));
+  writeFileSync(out, mena(dom.serialize(), c, p).replace('OD ROKU 2007', STAMP[c] || 'OD ROKU 2007').replace(/example\.sk/g,'example.com'));
   dom.window.close();
 }
 

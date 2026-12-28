@@ -26,7 +26,9 @@ const sk = JSON.parse(readFileSync(`${DIR}/sk.json`, 'utf8'));
 const meta = existsSync(`${DIR}/_meta.json`) ? JSON.parse(readFileSync(`${DIR}/_meta.json`, 'utf8')) : {};
 const statusFile = `${DIR}/_status.json`;
 const status = existsSync(statusFile) ? JSON.parse(readFileSync(statusFile, 'utf8')) : {};
-const CURR = { cs: 'Czech koruna (Kč, e.g. "od 6 900 Kč")', en: 'British pound (£)', pl: 'Polish złoty (zł)', hu: 'Hungarian forint (Ft)', uk: 'Ukrainian hryvnia (грн)', ro: 'Romanian leu (lei)', sv: 'Swedish krona (kr)', da: 'Danish krone (kr.)', no: 'Norwegian krone (kr)', tr: 'Turkish lira (₺)', ar: 'US dollar ($), the usual price currency in Lebanon', ja: 'Japanese yen (円 / ¥)', zh: 'Chinese yuan (¥ / 元)' };
+const CURR = { cs: 'Czech koruna (Kč, e.g. "od 6 900 Kč")', en: 'US dollar ($)', pl: 'Polish złoty (zł)', hu: 'Hungarian forint (Ft)', uk: 'Ukrainian hryvnia (грн)', ro: 'Romanian leu (lei)', sv: 'Swedish krona (kr)', da: 'Danish krone (kr.)', no: 'Norwegian krone (kr)', tr: 'Turkish lira (₺)', ar: 'US dollar ($), the usual price currency in Lebanon', ja: 'Japanese yen (円 / ¥)', zh: 'Chinese yuan (¥ / 元)' };
+// jazyky bez eura: sumy v € prepisuje na miestnu menu meny-web.py (spusti po preklade)
+const miestna = (code, src) => code in CURR && src.includes('€');
 const hash = (t) => createHash('sha1').update(t).digest('hex').slice(0, 10);
 
 // ---------- kontrola jedného prekladu ----------
@@ -40,13 +42,13 @@ function problem(key, src, tr, CODE) {
   if (typeof tr !== 'string' || !tr.trim()) return 'prázdny preklad';
   if (tagSeq(src) !== tagSeq(tr)) return 'iné HTML značky';
   const ds = digits(src), dt = digits(tr);
-  if (ds !== dt && !(SET.startsWith('ukazky-') && CURR[CODE] && src.includes('€'))) {
+  if (ds !== dt && !miestna(CODE, src)) {
     const need = ds ? ds.split(',') : [], have = dt ? dt.split(',') : [];
     const rest = [...have];
     for (const d of need) { const i = rest.indexOf(d); if (i < 0) return 'čísla sa nezhodujú (' + ds + ' vs ' + dt + ')'; rest.splice(i, 1); }
     // navyše pridané číslice sú len varovanie (napr. „dve“ -> 2), pozri warn()
   }
-  if (!(SET.startsWith('ukazky-') && CURR[CODE]) && count(/€/g, src) !== count(/€/g, tr)) return 'počet znakov € sa líši';
+  if (!miestna(CODE, src) && count(/€/g, src) !== count(/€/g, tr)) return 'počet znakov € sa líši';
   if (!SET.startsWith('ukazky-') && count(BR, tr) < count(BR, src)) return 'chýba názov značky alebo balíka';
   if (/^(hero\.|mq$)/.test(key) === false && tr.length > Math.max(40, src.length * 2.6)) return 'príliš dlhý preklad';
   return null;
@@ -63,7 +65,7 @@ if (process.argv.includes('--check')) {
     const d = JSON.parse(readFileSync(f, 'utf8'));
     const keys = Object.keys(d);
     const missing = srcKeys.filter((k) => d[k] === undefined), extra = keys.filter((k) => sk[k] === undefined);
-    const probs = srcKeys.filter((k) => d[k] !== undefined).map((k) => [k, problem(k, sk[k], d[k])]).filter((x) => x[1]);
+    const probs = srcKeys.filter((k) => d[k] !== undefined).map((k) => [k, problem(k, sk[k], d[k], code)]).filter((x) => x[1]);
     const same = srcKeys.filter((k) => d[k] === sk[k] && /\p{L}{4,}/u.test(sk[k].replace(BR, '')) && !['js.yes'].includes(k) && !/^[A-Z0-9 .,+€\-–—]+$/.test(sk[k]));
     const msg = `${code}: ${keys.length}/${srcKeys.length} kľúčov`;
     if (missing.length || extra.length || probs.length) {

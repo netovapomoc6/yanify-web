@@ -652,21 +652,22 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
   </div>
 </section>
 
+<script id="meny">window.yMeny={"cs":{"a":"400 Kč","b":"550 Kč","c":"350 Kč","s":"1 300 Kč","p":"369 Kč","m0":"199 Kč","m1":"469 Kč","m2":"909 Kč"},"da":{"a":"120 kr.","b":"150 kr.","c":"100 kr.","s":"370 kr.","p":"109 kr.","m0":"59 kr.","m1":"139 kr.","m2":"279 kr."},"hu":{"a":"6 000 Ft","b":"8 000 Ft","c":"5 000 Ft","s":"19 000 Ft","p":"5 490 Ft","m0":"2 890 Ft","m1":"6 990 Ft","m2":"13 900 Ft"},"no":{"a":"150 kr","b":"250 kr","c":"150 kr","s":"550 kr","p":"159 kr","m0":"85 kr","m1":"199 kr","m2":"389 kr"},"pl":{"a":"70 zł","b":"100 zł","c":"60 zł","s":"230 zł","p":"66,99 zł","m0":"35,99 zł","m1":"83,99 zł","m2":"169 zł"},"ro":{"a":"90 lei","b":"120 lei","c":"70 lei","s":"280 lei","p":"79,99 lei","m0":"42,99 lei","m1":"99 lei","m2":"199 lei"},"sv":{"a":"200 kr","b":"250 kr","c":"150 kr","s":"600 kr","p":"169 kr","m0":"89 kr","m1":"209 kr","m2":"419 kr"},"tr":{"a":"900 TL","b":"1.200 TL","c":"800 TL","s":"2.900 TL","p":"829 TL","m0":"439 TL","m1":"1.090 TL","m2":"1.990 TL"},"uk":{"a":"800 грн","b":"1 200 грн","c":"700 грн","s":"2 700 грн","p":"719 грн","m0":"379 грн","m1":"909 грн","m2":"1 790 грн"},"ja":{"a":"3,000円","b":"4,000円","c":"2,500円","s":"9,500円","p":"2,590円","m0":"1,390円","m1":"3,290円","m2":"6,390円"},"zh":{"a":"120元","b":"150元","c":"100元","s":"370元","p":"109元","m0":"59元","m1":"139元","m2":"259元"},"en":{"a":"$15","b":"$25","c":"$15","s":"$55","p":"$15.99","m0":"$8.99","m1":"$19.99","m2":"$39.99"},"ar":{"a":"$15","b":"$25","c":"$15","s":"$55","p":"$15.99","m0":"$8.99","m1":"$19.99","m2":"$39.99"}};document.addEventListener('yanify-lang-applied',function(e){var t=window.yMeny[e.detail]||{};document.querySelectorAll('[data-cur]').forEach(function(n){if(n.__eur===undefined)n.__eur=n.textContent;var v=t[n.getAttribute('data-cur')]||n.__eur;if(n.textContent!==v)n.textContent=v})})</script>
 <section id="ucet" data-view>
   <h2 class="d" data-i18n="ucet.1">Tri účty,<br>alebo jeden.</h2>
   <div class="bill">
     <div class="bl">
       <div class="k" data-i18n="ucet.2">Keď si nástroje platíte zvlášť</div>
       <dl>
-        <div><dt data-i18n="ucet.3">Plánovanie príspevkov</dt><dd>16,00 €</dd></div>
-        <div><dt data-i18n="ucet.4">AI na písanie textov</dt><dd>23,00 €</dd></div>
-        <div><dt data-i18n="ucet.5">Chat na webe</dt><dd>14,00 €</dd></div>
-        <div class="sum"><dt data-i18n="ucet.6">Mesačne spolu,<br>a web ešte nemáte</dt><dd>53,00 €</dd></div>
+        <div><dt data-i18n="ucet.3">Plánovanie príspevkov</dt><dd data-cur="a">16,00 €</dd></div>
+        <div><dt data-i18n="ucet.4">AI na písanie textov</dt><dd data-cur="b">23,00 €</dd></div>
+        <div><dt data-i18n="ucet.5">Chat na webe</dt><dd data-cur="c">14,00 €</dd></div>
+        <div class="sum"><dt data-i18n="ucet.6">Mesačne spolu,<br>a web ešte nemáte</dt><dd data-cur="s">53,00 €</dd></div>
       </dl>
     </div>
     <div class="by">
       <div class="k">Yanify Pro</div>
-      <b>14,99 €</b>
+      <b data-cur="p">14,99 €</b>
       <p data-i18n="ucet.7">Mesačne bez DPH pri ročnej platbe. Web, príspevky, články, chat aj pripomienky v jednom. A prácu robí AI, nie vy. Príspevky práve dokončujeme.</p>
       <a class="btn" href="#cennik" data-i18n="ucet.8">Pozrieť balíky</a>
     </div>
@@ -956,7 +957,7 @@ document.getElementById('ask').addEventListener('submit',e=>{
     per=p;
     btn.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.per===p)});
     cards.forEach(function(c,i){
-      c.querySelector('.pr').innerHTML=p==='m'?P[i]+'<small>'+y('js.m.small','mesačne bez DPH')+'</small>':Y[i][0];
+      c.querySelector('.pr').innerHTML=p==='m'?(((window.yMeny||{})[document.documentElement.lang]||{})['m'+i]||P[i])+'<small>'+y('js.m.small','mesačne bez DPH')+'</small>':Y[i][0];
       c.querySelector('.tot').innerHTML=p==='m'?y('js.m.t'+i,T[i]):Y[i][1];
     });
     pern.textContent=p==='m'?y('js.pern.m','Platíte každý mesiac. Pri ročnej platbe vyjde balík lacnejšie.'):pn0;

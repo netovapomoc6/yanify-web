@@ -491,8 +491,8 @@ body.go #intro.cover div{transform:none}
     <div>
       <span class="lab" data-i18n="t52">(Calculator de economii)</span>
       <h2 class="x rv" data-i18n="t53">Cât vă <span class="hl">returnează soarele?</span></h2>
-      <label for="bill"><span class="lab" data-i18n="t54">Factura lunară la energie electrică</span><output id="billOut" class="x">120 €</output></label>
-      <input type="range" id="bill" min="30" max="500" step="10" value="120">
+      <label for="bill"><span class="lab" data-i18n="t54">Factura lunară la energie electrică</span><output id="billOut" class="x">660 lei</output></label>
+      <input type="range" id="bill" min="165" max="2750" step="55" value="660">
       <div class="out">
         <div><span class="lab" data-i18n="t55">Putere recomandată</span><strong class="x" id="rKw">–</strong></div>
         <div><span class="lab" data-i18n="t56">Economie anuală</span><strong class="x" id="rSave">–</strong></div>
@@ -755,9 +755,9 @@ btns.forEach(function(b,i){b.addEventListener('click',function(){var rc=sec.getB
 setS(0);
 
 var bill=$('#bill');
-function calc(){var b=+bill.value;bill.style.setProperty('--p',((b-bill.min)/(bill.max-bill.min)*100)+'%');$('#billOut').textContent=b+' €';
- var price=.22,kwh=b*12/price,kwp=Math.max(2,Math.round(kwh*.7/1000*2)/2),save=kwh*.7*price,pay=kwp*1400/save;
- $('#rKw').innerHTML=String(kwp).replace('.',',')+'<small>kWp</small>';$('#rSave').innerHTML=(Math.round(save/10)*10).toLocaleString(D.documentElement.lang||'sk')+'<small>€</small>';
+function calc(){var b=+bill.value;bill.style.setProperty('--p',((b-bill.min)/(bill.max-bill.min)*100)+'%');$('#billOut').textContent=""+String(b).replace(/\B(?=(\d{3})+$)/g,".")+" lei";
+ var price=1.2,kwh=b*12/price,kwp=Math.max(2,Math.round(kwh*.7/1000*2)/2),save=kwh*.7*price,pay=kwp*7500/save;
+ $('#rKw').innerHTML=String(kwp).replace('.',',')+'<small>kWp</small>';$('#rSave').innerHTML=(Math.round(save/10)*10).toLocaleString(D.documentElement.lang||'sk')+"<small>lei</small>";
  $('#rPay').innerHTML=pay.toFixed(1).replace('.',',')+'<small>'+$(pay>=4.95?'#txR5':'#txR2').textContent+'</small>'}
 bill.addEventListener('input',calc);calc();
 
