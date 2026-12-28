@@ -269,9 +269,6 @@
  "kw.lead": {
   "ctx": "stránka kontrola-webu.html: prvok <p>"
  },
- "kw.consent": {
-  "ctx": "stránka kontrola-webu.html: prvok <span>"
- },
  "kw.btn": {
   "ctx": "stránka kontrola-webu.html: prvok <button>"
  },
@@ -285,12 +282,6 @@
   "ctx": "stránka kontrola-webu.html: atribút placeholder"
  },
  "kw.url": {
-  "ctx": "stránka kontrola-webu.html: atribút aria-label"
- },
- "kw.mail.ph": {
-  "ctx": "stránka kontrola-webu.html: atribút placeholder"
- },
- "kw.mail": {
   "ctx": "stránka kontrola-webu.html: atribút aria-label"
  },
  "kw.f.viewport": {
