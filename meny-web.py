@@ -38,9 +38,8 @@ ASI = {'cs': 'zhruba ', 'da': 'ca. ', 'hu': 'körülbelül ', 'no': 'ca. ', 'pl'
 # euro znakom aj slovom (všetkých 13 jazykov)
 SLOVO = r'(?:€|euró(?![a-z])|euró(?=tól)|euro?s?(?![^\W\d_])|eura(?![^\W\d_])|avro(?![^\W\d_])|євро|евро|ユーロ|欧元|歐元|يورو)'
 EUR = r'(?:€\s?(\d+(?:[.,]\d\d)?)|(\d+(?:[.,]\d\d)?)[ \u00a0]?' + SLOVO + ')'
-# Dočasné výnimky: appka zatiaľ formátuje {price} v EUR (docs/meny/YANIFY-APPKA.md), preto v i18n ostáva pôvodné znenie s €.
-# Po úprave appky odstráň kľúč zo zoznamu a spusti skript znova. inv.unitPrice: faktúry appky sú v EUR.
-VYNIMKY = {'order.trial', 'order.trialIntro', 'q4.nothingToPay', 'inv.unitPrice'}
+# Výnimka: faktúry appky sú v EUR. Vety order.* a q4.nothingToPay appka vypĺňa sama ({zero}, {price}).
+VYNIMKY = {'inv.unitPrice'}
 
 def gramatika(s, lang):
     if lang == 'tr': s = s.replace("TL'dan", "TL'den")
