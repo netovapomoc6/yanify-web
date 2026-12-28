@@ -100,7 +100,7 @@ section h2{font-size:clamp(40px,6vw,96px);margin-bottom:clamp(24px,3vw,44px)}
 .chip{border:1px solid currentColor;border-radius:999px;padding:3px 12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
 h1{font-size:clamp(42px,5.4vw,100px)}
 .lead{max-width:640px;font-size:clamp(17px,1.5vw,21px);color:#d5e2de;margin:24px 0 30px}
-.acts{display:flex;gap:12px;flex-wrap:wrap}
+.acts{display:flex;gap:12px;flex-wrap:wrap}.tw{margin-top:12px;font-size:14px;color:var(--g);max-width:520px}
 .ben{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,48px) clamp(28px,5vw,80px);counter-reset:b}
 .ben li{counter-increment:b;border-top:1px solid rgba(238,243,239,.22);padding-top:18px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
 .ben li::before{content:counter(b,decimal-leading-zero);font:400 34px/1 var(--d);color:var(--m);grid-row:span 3}
@@ -334,6 +334,7 @@ ${langRuntime}
     <h1 class="d"${di(`${id}.name`, s.name, 'názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)')}>${esc(s.name)}</h1>
     <p class="lead"${di(`${id}.lead`, s.lead, 'úvodný odsek pod nadpisom')}>${esc(s.lead)}</p>
     <div class="acts"><a class="btn" href="${START}"${di('c.try14', 'Vyskúšať 14 dní zadarmo', 'tlačidlo')}>Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik"${di('c.price', 'Cenník', 'odkaz v hlavičke')}>Cenník</a></div>
+    <p class="tw"${di('c.trialweb', 'Skúška zadarmo zahŕňa len web, ostatné služby sú platené.', 'veta pod tlačidlom skúšky')}>Skúška zadarmo zahŕňa len web, ostatné služby sú platené.</p>
   </div>
   <div class="hv"><img src="/sluzby/img/${vis}-1400.webp" srcset="/sluzby/img/${vis}-760.webp 760w, /sluzby/img/${vis}-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="${esc(alt)}"${da('alt', `${id}.alt`, alt, 'alt obrázka (popis ilustrácie s robotom Yanify)')} fetchpriority="high" style="object-position:${pos} 50%"></div>
 </section>

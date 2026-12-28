@@ -10,6 +10,7 @@
  "insights.name": "Pregled posjećenosti i upita",
  "insights.lead": "Svaki dan mjerimo koliko je ljudi došlo na vaš web, odakle su došli i koliko je upita stiglo. Brzinu weba mjerimo jednom tjedno. Sve vidite u aplikaciji.",
  "c.try14": "Isprobajte 14 dana besplatno",
+ "c.trialweb": "Besplatno probno razdoblje obuhvaća samo web stranicu; ostale usluge se plaćaju.",
  "insights.alt": "AI robot Yanify sastavlja web od staklenih panela s grafikonom",
  "c.h.ben": "Što će vam to donijeti",
  "insights.b0": "Znate odakle vam ljudi dolaze",
@@ -75,6 +76,7 @@
  "c.f.home": "Početna",
  "c.f.terms": "Uvjeti poslovanja",
  "c.f.priv": "Zaštita podataka",
+ "c.f.cookies": "Kolačići",
  "c.f.contact": "Kontakt",
  "social-posts.title": "Objave na društvenim mrežama – Yanify",
  "social-posts.short": "Grafika i tekst u bojama vašeg brenda, odmah i objavljeni.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Dnevni pregled: kome se javiti",
  "m:Úvod": "Početna",
  "m:Cenník": "Cjenik",
- "m:Prihlásiť sa": "Prijavite se",
- "c.f.cookies": "Kolačići"
+ "m:Prihlásiť sa": "Prijavite se"
 }

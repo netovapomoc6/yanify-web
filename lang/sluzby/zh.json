@@ -10,6 +10,7 @@
  "insights.name": "访问量与咨询概览",
  "insights.lead": "我们每天统计有多少人访问您的网站、他们来自哪里，以及收到多少咨询。网站速度每周测量一次。一切都能在应用中看到。",
  "c.try14": "免费试用 14 天",
+ "c.trialweb": "免费试用仅限网站，其他服务需付费。",
  "insights.alt": "AI 机器人 Yanify 正在用带图表的玻璃面板搭建网站",
  "c.h.ben": "它能为您带来什么",
  "insights.b0": "知道访客从哪里来",
@@ -75,6 +76,7 @@
  "c.f.home": "首页",
  "c.f.terms": "服务条款",
  "c.f.priv": "数据保护",
+ "c.f.cookies": "Cookie",
  "c.f.contact": "联系",
  "social-posts.title": "社交媒体帖子 – Yanify",
  "social-posts.short": "图形和文字采用您的品牌配色，并直接发布。",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "每日概览：该联系谁",
  "m:Úvod": "首页",
  "m:Cenník": "价格",
- "m:Prihlásiť sa": "登录",
- "c.f.cookies": "Cookie"
+ "m:Prihlásiť sa": "登录"
 }

@@ -10,6 +10,7 @@
  "insights.name": "アクセスと問い合わせの概要",
  "insights.lead": "毎日、あなたのウェブサイトに何人来訪したか、どこから来たか、問い合わせが何件あったかを測定します。ウェブサイトの速度は週1回測定します。すべてアプリで確認できます。",
  "c.try14": "14日間無料で試す",
+ "c.trialweb": "無料トライアルの対象はウェブサイトのみで、その他のサービスは有料です。",
  "insights.alt": "AIロボットYanifyがグラフ付きのガラスパネルでウェブを組み立てている",
  "c.h.ben": "これで得られること",
  "insights.b0": "どこから人が来ているかわかる",
@@ -75,6 +76,7 @@
  "c.f.home": "ホーム",
  "c.f.terms": "利用規約",
  "c.f.priv": "データ保護",
+ "c.f.cookies": "Cookie",
  "c.f.contact": "お問い合わせ",
  "social-posts.title": "SNS投稿 – Yanify",
  "social-posts.short": "ブランドカラーのグラフィックとテキストを、そのまま公開。",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "日次ブリーフ：連絡すべき相手",
  "m:Úvod": "ホーム",
  "m:Cenník": "料金",
- "m:Prihlásiť sa": "ログイン",
- "c.f.cookies": "Cookie"
+ "m:Prihlásiť sa": "ログイン"
 }

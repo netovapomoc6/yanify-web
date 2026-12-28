@@ -10,6 +10,7 @@
  "insights.name": "Besucher- und Anfragenübersicht",
  "insights.lead": "Jeden Tag messen wir, wie viele Menschen auf Ihre Website kamen, woher sie kamen und wie viele Anfragen eingegangen sind. Die Geschwindigkeit der Website messen wir einmal pro Woche. Alles sehen Sie in der App.",
  "c.try14": "14 Tage kostenlos testen",
+ "c.trialweb": "Die kostenlose Testphase gilt nur für die Website; andere Leistungen sind kostenpflichtig.",
  "insights.alt": "Yanify AI-Roboter setzt eine Website aus Glasplatten mit Diagramm zusammen",
  "c.h.ben": "Was bringt Ihnen das",
  "insights.b0": "Sie wissen, woher Ihre Besucher kommen",
@@ -75,6 +76,7 @@
  "c.f.home": "Startseite",
  "c.f.terms": "AGB",
  "c.f.priv": "Datenschutz",
+ "c.f.cookies": "Cookies",
  "c.f.contact": "Kontakt",
  "social-posts.title": "Social-Media-Beiträge – Yanify",
  "social-posts.short": "Grafik und Text in den Farben Ihrer Marke, direkt veröffentlicht.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Tägliche Übersicht: Wen kontaktieren",
  "m:Úvod": "Startseite",
  "m:Cenník": "Preise",
- "m:Prihlásiť sa": "Anmelden",
- "c.f.cookies": "Cookies"
+ "m:Prihlásiť sa": "Anmelden"
 }

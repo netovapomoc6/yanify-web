@@ -35,6 +35,9 @@
  "c.cta": {
   "ctx": "stránka odbor-treneri.html: prvok <a>"
  },
+ "c.trialweb": {
+  "ctx": "stránka odbor-treneri.html: prvok <small>"
+ },
  "c.after": {
   "ctx": "stránka odbor-treneri.html: prvok <p>"
  },

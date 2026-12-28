@@ -10,6 +10,7 @@
  "insights.name": "Visão geral de visitas e contactos",
  "insights.lead": "Todos os dias medimos quantas pessoas visitaram o seu site, de onde vieram e quantos contactos recebeu. Medimos a velocidade do site uma vez por semana. Pode ver tudo na app.",
  "c.try14": "Experimentar 14 dias grátis",
+ "c.trialweb": "O teste gratuito abrange apenas o site; os restantes serviços são pagos.",
  "insights.alt": "Robô AI da Yanify a montar um site com painéis de vidro e um gráfico",
  "c.h.ben": "O que isto lhe traz",
  "insights.b0": "Sabe de onde vêm as pessoas",
@@ -75,6 +76,7 @@
  "c.f.home": "Início",
  "c.f.terms": "Termos e condições",
  "c.f.priv": "Proteção de dados",
+ "c.f.cookies": "Cookies",
  "c.f.contact": "Contacto",
  "social-posts.title": "Publicações nas redes sociais – Yanify",
  "social-posts.short": "Gráficos e texto nas cores da sua marca, publicados de imediato.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Resumo diário: a quem contactar",
  "m:Úvod": "Início",
  "m:Cenník": "Preços",
- "m:Prihlásiť sa": "Iniciar sessão",
- "c.f.cookies": "Cookies"
+ "m:Prihlásiť sa": "Iniciar sessão"
 }

@@ -10,6 +10,7 @@
  "insights.name": "Översikt över trafik och förfrågningar",
  "insights.lead": "Varje dag mäter vi hur många som besökte din webbplats, varifrån de kom och hur många förfrågningar som kom in. Vi mäter webbplatsens hastighet en gång i veckan. Du ser allt i appen.",
  "c.try14": "Prova 14 dagar gratis",
+ "c.trialweb": "Den kostnadsfria provperioden gäller endast webbplatsen; övriga tjänster kostar pengar.",
  "insights.alt": "AI-roboten Yanify bygger en webbplats av glaspaneler med ett diagram",
  "c.h.ben": "Vad det ger dig",
  "insights.b0": "Du vet varifrån folk kommer",
@@ -75,6 +76,7 @@
  "c.f.home": "Hem",
  "c.f.terms": "Villkor",
  "c.f.priv": "Dataskydd",
+ "c.f.cookies": "Cookies",
  "c.f.contact": "Kontakt",
  "social-posts.title": "Inlägg på sociala medier – Yanify",
  "social-posts.short": "Grafik och text i dina varumärkesfärger, publicerat direkt.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Daglig översikt: vem du ska kontakta",
  "m:Úvod": "Hem",
  "m:Cenník": "Priser",
- "m:Prihlásiť sa": "Logga in",
- "c.f.cookies": "Cookies"
+ "m:Prihlásiť sa": "Logga in"
 }

@@ -10,6 +10,7 @@
  "insights.name": "Kävijäliikenteen ja yhteydenottojen yleiskatsaus",
  "insights.lead": "Mittaamme joka päivä, kuinka moni kävi verkkosivustollanne, mistä he tulivat ja kuinka monta yhteydenottoa saitte. Mittaamme sivuston nopeuden kerran viikossa. Näette kaiken sovelluksessa.",
  "c.try14": "Kokeile 14 päivää ilmaiseksi",
+ "c.trialweb": "Maksuton kokeilu koskee vain verkkosivustoa; muut palvelut ovat maksullisia.",
  "insights.alt": "AI-robotti Yanify kokoaa verkkosivustoa lasipaneeleista, joissa on kaavio.",
  "c.h.ben": "Mitä se tuo teille",
  "insights.b0": "Tiedätte, mistä ihmiset tulevat luoksenne",
@@ -75,6 +76,7 @@
  "c.f.home": "Etusivu",
  "c.f.terms": "Käyttöehdot",
  "c.f.priv": "Tietosuoja",
+ "c.f.cookies": "Evästeet",
  "c.f.contact": "Yhteystiedot",
  "social-posts.title": "Sosiaalisen median julkaisut – Yanify",
  "social-posts.short": "Grafiikka ja teksti brändinne väreissä, suoraan julkaistuna.",
@@ -665,6 +667,5 @@
  "m:Denný prehľad: komu sa ozvať": "Päiväkatsaus: kenelle ottaa yhteyttä",
  "m:Úvod": "Etusivu",
  "m:Cenník": "Hinnasto",
- "m:Prihlásiť sa": "Kirjaudu sisään",
- "c.f.cookies": "Evästeet"
+ "m:Prihlásiť sa": "Kirjaudu sisään"
 }
