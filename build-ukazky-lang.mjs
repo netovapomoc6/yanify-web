@@ -64,6 +64,10 @@ function mena(html, c, p) {
   if (!m) return html;
   const treba = (a, b) => { if (!html.includes(a)) throw new Error(`mena ${c}/${p.dir}/${p.file}: chýba ${a}`); html = html.split(a).join(b); };
   if (p.dir === 'atelier' && p.file === 'rekonstrukcie.html') treba('od 890 € / m²', JSON.parse(readFileSync(`lang/ukazky-atelier-sluzby/${c}.json`, 'utf8')).t23);
+  if (p.dir === 'atelier' && html.includes('class="calc')) {
+    const skript = '<script src="/ukazky/atelier/app.js';
+    treba(skript, `<script>window.yanifyMena=${JSON.stringify(m.atelier)}</script>${skript}`);
+  }
   if (p.dir === 'solvia') {
     const v = m.solvia, q = JSON.stringify;
     treba('min="30" max="500" step="10" value="120"', `min="${v.min}" max="${v.max}" step="${v.step}" value="${v.value}"`);

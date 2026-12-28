@@ -35,11 +35,18 @@ def yanify(c):
 
 ASI = {'cs': 'zhruba ', 'da': 'ca. ', 'hu': 'körülbelül ', 'no': 'ca. ', 'pl': 'około ', 'ro': 'circa ', 'sv': 'cirka ', 'tr': 'yaklaşık ',
        'uk': 'приблизно ', 'ja': '約', 'zh': '约 ', 'en': 'about ', 'ar': 'حوالي '}
-EUR = r'(?:€\s?(\d+(?:[.,]\d\d)?)|(\d+(?:[.,]\d\d)?)[ \u00a0]?€)'
+# euro znakom aj slovom (všetkých 13 jazykov)
+SLOVO = r'(?:€|euró(?![a-z])|euró(?=tól)|euro?s?(?![^\W\d_])|eura(?![^\W\d_])|avro(?![^\W\d_])|євро|евро|ユーロ|欧元|歐元|يورو)'
+EUR = r'(?:€\s?(\d+(?:[.,]\d\d)?)|(\d+(?:[.,]\d\d)?)[ \u00a0]?' + SLOVO + ')'
+# Dočasné výnimky: appka zatiaľ formátuje {price} v EUR (docs/meny/YANIFY-APPKA.md), preto v i18n ostáva pôvodné znenie s €.
+# Po úprave appky odstráň kľúč zo zoznamu a spusti skript znova. inv.unitPrice: faktúry appky sú v EUR.
+VYNIMKY = {'order.trial', 'order.trialIntro', 'q4.nothingToPay', 'inv.unitPrice'}
 
 def gramatika(s, lang):
     if lang == 'tr': s = s.replace("TL'dan", "TL'den")
-    if lang == 'hu': s = s.replace('Ft-t ', 'Ft-ot ')
+    if lang == 'hu': s = s.replace('Ft-t ', 'Ft-ot ').replace('Fttól', 'Ft-tól')
+    if lang == 'da': s = s.replace('kr..', 'kr.')
+    if lang == 'zh': s = re.sub(r'(元|㎡)\s+起', r'\1起', s).replace(' 约 ', '约 ')
     return s
 
 def uprav(path, lang, fn):
@@ -48,7 +55,7 @@ def uprav(path, lang, fn):
     n = 0
     for key, old in json.loads(raw).items():
         if not isinstance(old, str): continue
-        new = fn(key, old)
+        new = gramatika(fn(key, old), lang)
         if new == old: continue
         for asc in (False, True):
             o = json.dumps(old, ensure_ascii=asc)
@@ -77,7 +84,7 @@ POIST = r'[£$¥€]?\d[\d.,]*m?(?:\s?(?:mil\.|mio\.|millió|mill\.|milj\.|mln|m
 def poistka(lang):
     c = JAZYK[lang]; n = sig2(2_000_000 * K[c]); mil = f'{n / 1e6:g}'
     if c in ('JPY', 'CNY'): return velka(n, c)
-    if c == 'USD': return f'${mil} million' if lang == 'en' else f'{mil} مليون $'
+    if c == 'USD': return f'${mil} million' if lang == 'en' else f'${mil} مليون'
     w, z = {'CZK': ('mil.', 'Kč'), 'DKK': ('mio.', 'kr.'), 'HUF': ('millió', 'Ft'), 'NOK': ('mill.', 'kr'), 'PLN': ('mln', 'zł'), 'RON': ('mil.', 'lei'),
             'SEK': ('milj.', 'kr'), 'TRY': ('milyon', 'TL'), 'UAH': ('млн', 'грн')}[c]
     if c != 'HUF': mil = mil.replace('.', ',')
@@ -102,7 +109,7 @@ def main():
         kad = {'kad.demo2': okruhla(25, c), 'kad.demo3': okruhla(15, c)}
         uprav(f'lang/odbory/{lang}.json', lang, lambda k, s: gramatika(jeden(UB.replace(r'\d[\d.,\u00a0 ]*\d', r'\d[\d.,\u00a0 ]*'), text(kad[k], c), k)(s), lang) if k in kad else s)
         if os.path.exists(f'i18n/{lang}.json'):
-            uprav(f'i18n/{lang}.json', lang, lambda k, s: s if k == 'inv.unitPrice' else f(k, s))
+            uprav(f'i18n/{lang}.json', lang, lambda k, s: s if k in VYNIMKY else f(k, s))
         noc = velka(sig2(240 * K[c]), c) if c != 'JPY' else text(sig2(240 * K[c]), c, des=False)
         uprav(f'lang/ukazky-ubytovanie/{lang}.json', lang, lambda k, s: gramatika(jeden(UB, noc, k)(s), lang) if k in ('t151', 't184') else s)
         m2 = {'t19': 1650, 't23': 890, 't27': 420, 't31': 140}
@@ -112,7 +119,10 @@ def main():
         step = okruhla(10, c)
         pre, suf = FMT[c][0].split('{n}')
         ukazky[lang] = {
-            'sumy': {str(e): velka(sig2(e * K[c]), c) for e in (1290000, 419000, 548000, 365000, 735000, 1900, 1650, 2150, 890)},
+            # kalkulačka v ukazky/atelier/app.js (man: od tejto sumy sa píše v desaťtisícoch)
+            'atelier': {'rate': {k: sig2(e * K[c]) for k, e in (('novostavba', 1650), ('rekonstrukcia', 890), ('interier', 420), ('zahrada', 140))},
+                        'step': okruhla(500, c), 'pre': pre, 'suf': suf.strip(), 'sep': FMT[c][2], 'man': {'JPY': 10000, 'CNY': 100000}.get(c, 0)},
+            'sumy': {str(e): velka(sig2(e * K[c]), c) for e in (1290000, 419000, 548000, 365000, 735000, 1900, 1650, 2150, 890, 420, 140)},
             'solvia': {'min': 3 * step, 'max': 50 * step, 'step': step, 'value': 12 * step, 'price': float(f'{.22 * K[c]:.2g}'),
                        'kwp': sig2(1400 * K[c]), 'round': 10 ** int(math.log10(10 * K[c])), 'pre': pre, 'suf': suf.strip(),
                        'bill': text(12 * step, c), 'sep': FMT[c][2]},

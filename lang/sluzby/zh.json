@@ -382,7 +382,7 @@
  "reminders.you": "您审核并发送消息。可在具体的付款请求中开启自动提醒。",
  "reminders.v1.0": "每月 30 次",
  "reminders.v2.0": "每月 100 次",
- "reminders.cmp": "独立催款工具（例如 Paidnice）每月 约 400元 起。",
+ "reminders.cmp": "独立催款工具（例如 Paidnice）每月约 400元起。",
  "reminders.cmpl": "Paidnice 价格表，核实于 2026 年 12 月 16 日",
  "reminders.dh": "批准界面长这样",
  "reminders.ds": "您先查看输出，然后再决定是否继续。",
