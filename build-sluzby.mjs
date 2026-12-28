@@ -387,6 +387,7 @@ ${langRuntime}
   ${footer}
 </footer>
 ${menuJs}${loginJs}${langJs}${vidJs}${ANIM.has(id) ? animJs : ''}
+<script src="/utm.js" defer></script>
 </body>
 </html>
 `;
