@@ -4,7 +4,7 @@
 # Po novom preklade (translate-i18n.mjs) spusti znova.
 import json, os, re, sys, glob, math
 sys.path.insert(0, os.environ.get('MENY_DIR', os.path.join(os.path.expanduser('~'), 'ai-destinacie', 'docs', 'meny')))
-from meny import pekna, okruhla, text, K, JAZYK, FMT, DES
+from meny import pekna, rocna_mesacne, okruhla, text, K, JAZYK, FMT, DES
 sys.stdout.reconfigure(encoding='utf8')
 
 def cele(x, c):   # odvodená suma (ročná, s DPH, súčet)
@@ -24,6 +24,7 @@ def velka(n, c):  # veľké sumy; v japončine a čínštine v desaťtisícoch
 
 def yanify(c):
     m = {e: pekna(e, c) for e in (4.99, 14.99, 29.99, 6.63, 7.99, 18.99, 36.99)}
+    for rocna, mesacna in ((6.63, 7.99), (14.99, 18.99), (29.99, 36.99)): m[rocna] = rocna_mesacne(rocna, mesacna, c)   # ×12 <= 10 × mesačná
     r = {'4,99': text(m[4.99], c), '14,99': text(m[14.99], c), '29,99': text(m[29.99], c),
          '73,65': cele(m[4.99] * 12 * 1.23, c), '97,90': cele(m[6.63] * 12 * 1.23, c),
          '221,25': cele(m[14.99] * 12 * 1.23, c), '442,65': cele(m[29.99] * 12 * 1.23, c),
