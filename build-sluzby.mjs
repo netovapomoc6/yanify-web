@@ -334,7 +334,7 @@ ${langRuntime}
     <h1 class="d"${di(`${id}.name`, s.name, 'názov služby: nadpis stránky, položka v menu a odkaz v „Ďalšie služby“ (vždy rovnaký preklad)')}>${esc(s.name)}</h1>
     <p class="lead"${di(`${id}.lead`, s.lead, 'úvodný odsek pod nadpisom')}>${esc(s.lead)}</p>
     <div class="acts"><a class="btn" href="${START}"${di('c.try14', 'Vyskúšať 14 dní zadarmo', 'tlačidlo')}>Vyskúšať 14 dní zadarmo</a><a class="btn ghost" href="/#cennik"${di('c.price', 'Cenník', 'odkaz v hlavičke')}>Cenník</a></div>
-    <p class="tw"${di('c.trialweb', 'Skúška zadarmo zahŕňa len web, ostatné služby sú platené.', 'veta pod tlačidlom skúšky')}>Skúška zadarmo zahŕňa len web, ostatné služby sú platené.</p>
+    <p class="tw"${di('c.trialweb', 'Skúška zadarmo zahŕňa len web, ostatné služby balíka sa spustia po prvej platbe.', 'veta pod tlačidlom skúšky')}>Skúška zadarmo zahŕňa len web, ostatné služby balíka sa spustia po prvej platbe.</p>
   </div>
   <div class="hv"><img src="/sluzby/img/${vis}-1400.webp" srcset="/sluzby/img/${vis}-760.webp 760w, /sluzby/img/${vis}-1400.webp 1400w" sizes="(max-width:820px) 100vw, 60vw" width="1400" height="784" alt="${esc(alt)}"${da('alt', `${id}.alt`, alt, 'alt obrázka (popis ilustrácie s robotom Yanify)')} fetchpriority="high" style="object-position:${pos} 50%"></div>
 </section>
