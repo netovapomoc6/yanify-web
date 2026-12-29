@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow"><!-- ako úvod: zmazať až pri spustení pre zákazníkov -->
 <link rel="icon" href="/mark.webp" type="image/webp">
 <!--lang-head--><script>(function(){var K='aiwebplus.lang',L='sk cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar ja zh'.split(' '),D=document,H=D.documentElement,O=new Map,C={},cur='sk',DD=null,want='sk',hs=null;
-function pick(){var c='sk';try{var v=localStorage.getItem(K);c=/^[a-z]{2}$/.test(v)?v:(navigator.language||'sk').slice(0,2).toLowerCase()}catch(e){}if(c==='nb'||c==='nn')c='no';return L.indexOf(c)<0?'en':c}
+function pick(){var c='en';try{var v=localStorage.getItem(K);if(/^[a-z]{2}$/.test(v))c=v}catch(e){}if(c==='nb'||c==='nn')c='no';return L.indexOf(c)<0?'en':c}
 function load(c){return C[c]||(C[c]=fetch('/lang/odbory/'+c+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}))}
 function show(){if(hs){hs.remove();hs=null}}
 function ap(c,d){var i,e,o,t,n,w,x,els=D.querySelectorAll('[data-i18n]');

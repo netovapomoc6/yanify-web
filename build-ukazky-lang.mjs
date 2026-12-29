@@ -26,7 +26,7 @@ const STAMP = {"cs": "OD ROKU 2007", "en": "SINCE 2007", "de": "SEIT 2007", "pl"
 const urlOf = (c, p) => `${ORIGIN}/ukazky/${c ? c + '/' : ''}${p.dir}/${p.file === 'index.html' ? '' : p.file}`;
 
 // ---- slovenské stránky: presmerovanie + hreflang ----
-const REDIR = `<script>/*yl*/(function(){try{var v=localStorage.getItem('aiwebplus.lang');if(!/^[a-z]{2}$/.test(v)||v==='sk'||'${LANGS.join(' ')}'.split(' ').indexOf(v)<0)return;location.replace('/ukazky/'+v+'/'+location.pathname.replace(/^\\/ukazky\\//,'')+location.search+location.hash)}catch(e){}})()</script>`;
+const REDIR = `<script>/*yl*/(function(){try{var v=null;try{v=localStorage.getItem('aiwebplus.lang')}catch(e){}if(!/^[a-z]{2}$/.test(v))v='en';if(v==='sk'||'${LANGS.join(' ')}'.split(' ').indexOf(v)<0)return;location.replace('/ukazky/'+v+'/'+location.pathname.replace(/^\\/ukazky\\//,'')+location.search+location.hash)}catch(e){}})()</script>`;
 const LOADER_RE = /<script>\(function\(\)\{var K='aiwebplus\.lang',D=document,H=D\.documentElement,L=[\s\S]*?<\/script>(?=<\/body>)/;
 
 function hreflang(p) {
