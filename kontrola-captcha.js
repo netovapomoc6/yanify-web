@@ -6,7 +6,7 @@
   function cap() {
     if (loaded) return; loaded = true;
     window.kwCapReady = function () {
-      wid = turnstile.render(box, { sitekey: '0x4AAAAAAG5Iq5B0lHFiMIJz', appearance: 'interaction-only', language: document.documentElement.lang.slice(0, 2),
+      wid = turnstile.render(box, { sitekey: '0x4AAAAAAG5Iq5B0lHFiMIJz', appearance: 'interaction-only', theme: 'dark', language: document.documentElement.lang.slice(0, 2),
         callback: done, 'before-interactive-callback': function () { ask = true }, 'expired-callback': function () { tok = '' }, 'error-callback': function () { done('') } });
     };
     var s = document.createElement('script');
