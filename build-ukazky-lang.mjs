@@ -96,6 +96,8 @@ async function build(p, c) {
   const base = `${ORIGIN}/ukazky/${p.dir}/`;
 
   D.querySelectorAll('[data-i18n]').forEach((e) => { const t = d[e.getAttribute('data-i18n')]; if (t != null) e.innerHTML = t; });
+  // mailto: musí byť rovnaký ako preložená zobrazená adresa
+  D.querySelectorAll('a[href^="mailto:"][data-i18n]').forEach((e) => { if (e.textContent.includes('@')) e.setAttribute('href', 'mailto:' + e.textContent.trim()); });
   D.querySelectorAll('[data-i18n-tn]').forEach((e) => {
     const ks = e.getAttribute('data-i18n-tn').split(',');
     let i = 0;
