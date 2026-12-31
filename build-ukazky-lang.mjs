@@ -15,7 +15,8 @@ const LANGS = 'cs en de pl hu uk es pt fr it nl ro hr sl sv da fi no el tr bg ar
 const ORIGIN = 'https://yanify.com';
 const PAGES = [
   { set: 'ukazky-geodezia', dir: 'geodezia', file: 'index.html' },
-  { set: 'ukazky-makler', dir: 'makler', file: 'index.html' },
+  { set: 'ukazky-salon', dir: 'salon', file: 'index.html' },
+  { set: 'ukazky-pr', dir: 'pr', file: 'index.html' },
   { set: 'ukazky-ubytovanie', dir: 'ubytovanie', file: 'index.html' },
   { set: 'ukazky-atelier', dir: 'atelier', file: 'index.html' },
   { set: 'ukazky-solvia', dir: 'solvia', file: 'index.html' },
@@ -78,8 +79,8 @@ function mena(html, c, p) {
     treba("(Math.round(save/10)*10).toLocaleString(D.documentElement.lang||'sk')+'<small>€</small>'",
       `${v.pre ? q('<small>' + v.pre + '</small>') + '+' : ''}(Math.round(save/${v.round})*${v.round}).toLocaleString(D.documentElement.lang||'sk')${v.suf ? '+' + q('<small>' + v.suf + '</small>') : ''}`);
   }
-  if (p.dir === 'makler' || (p.dir === 'atelier' && p.file === 'cennik.html')) {
-    for (const [e, t] of Object.entries(m.sumy)) {
+  if (p.dir === 'salon' || (p.dir === 'atelier' && p.file === 'cennik.html')) {
+    for (const [e, t] of Object.entries(p.dir === 'salon' ? m.salon : m.sumy)) {
       const cislo = e.replace(/\B(?=(\d{3})+$)/g, '(?:\\s|&nbsp;)?');
       html = html.replace(new RegExp(`(?<![\\d.,])${cislo}(?:\\s|&nbsp;)?€`, 'g'), () => t);
     }
@@ -158,4 +159,10 @@ for (const c of LANGS) if (existsSync('ukazky/' + c)) rmSync('ukazky/' + c, { re
 for (const p of PAGES) patchSk(p);
 let n = 0;
 for (const p of PAGES) for (const c of LANGS) { await build(p, c); n++; }
+// staré adresy ukážky makléra → salón (odkazy zvonku nesmú spadnúť)
+for (const c of ['', ...LANGS]) {
+  const z = `ukazky/${c ? c + '/' : ''}makler`, na = `/ukazky/${c ? c + '/' : ''}salon/`;
+  mkdirSync(z, { recursive: true });
+  writeFileSync(`${z}/index.html`, `<!doctype html><html lang="${c || 'sk'}"><head><meta charset="utf-8"><title>Yanify</title><meta name="robots" content="noindex"><link rel="canonical" href="${ORIGIN}${na}"><script>location.replace('${na}'+location.search+location.hash)</script><meta http-equiv="refresh" content="0; url=${na}"></head><body><a href="${na}">${ORIGIN}${na}</a></body></html>\n`);
+}
 console.log('hotovo:', n, 'stránok');

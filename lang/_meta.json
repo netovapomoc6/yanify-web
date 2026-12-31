@@ -357,6 +357,15 @@
  "ukazky.19": {
   "ctx": "a"
  },
+ "ukazky.20": {
+  "ctx": "a [aria-label]"
+ },
+ "ukazky.21": {
+  "ctx": "img [alt]"
+ },
+ "ukazky.22": {
+  "ctx": "a"
+ },
  "ukazky.12": {
   "ctx": "button [aria-label]"
  },

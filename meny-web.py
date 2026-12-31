@@ -122,6 +122,7 @@ def main():
             # kalkulačka v ukazky/atelier/app.js (man: od tejto sumy sa píše v desaťtisícoch)
             'atelier': {'rate': {k: sig2(e * K[c]) for k, e in (('novostavba', 1650), ('rekonstrukcia', 890), ('interier', 420), ('zahrada', 140))},
                         'step': okruhla(500, c), 'pre': pre, 'suf': suf.strip(), 'sep': FMT[c][2], 'man': {'JPY': 10000, 'CNY': 100000}.get(c, 0)},
+            'salon': {str(x): text(okruhla(x, c), c) for x in (65, 45, 35, 42, 25)},
             'sumy': {str(e): velka(sig2(e * K[c]), c) for e in (1290000, 419000, 548000, 365000, 735000, 1900, 1650, 2150, 890, 420, 140)},
             'solvia': {'min': 3 * step, 'max': 50 * step, 'step': step, 'value': 12 * step, 'price': float(f'{.22 * K[c]:.2g}'),
                        'kwp': sig2(1400 * K[c]), 'round': 10 ** int(math.log10(10 * K[c])), 'pre': pre, 'suf': suf.strip(),
