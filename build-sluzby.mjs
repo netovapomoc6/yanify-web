@@ -405,7 +405,7 @@ for (const id of ids) {
 next = next.replace(/<!--geo-->[\s\S]*?<!--\/geo-->/, () => `<!--geo-->${homeLd}<!--/geo-->`);
 // menu „Služby“ v hlavičke a v mobilnom menu (značky <!--sl--> držia vložený kus, aby sa dal prepísať)
 next = next.replace(/<!--sl-->[\s\S]*?<!--\/sl-->/g, '').replace(/\/\*sl\*\/[\s\S]*?\/\*\/sl\*\//g, '');
-const mob = `<details class="ms"><summary>Služby</summary>${GROUPS.map(([g]) => `<b>${g}</b>${ids.filter((x) => data.services[x].group === g).map((x) => `<a href="/sluzby/${x}/">${esc(data.services[x].name)}</a>`).join('')}`).join('')}</details>`;
+const mob = `<details class="ms"><summary>Služby</summary><div class="ddp">${menuGroups(true)}</div></details>`;
 const must = (a, b) => { if (!next.includes(a)) throw new Error('index.html: chýba ' + a); next = next.replace(a, b); };
 must('<nav><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<nav><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${menu(true)}<!--/sl-->`);
 must('<div id="mm" hidden><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a>', `<div id="mm" hidden><a href="#web">Websites+</a><a href="#marketing">AI Marketing+</a><a href="#business">AI Business+</a><!--sl-->${mob}<!--/sl-->`);
