@@ -513,7 +513,7 @@ header nav>a,.dd summary{white-space:nowrap}html{scroll-padding-top:90px}header{
 #porovnanie .cmp>div:nth-child(4n+2):not(.h)::before,#porovnanie .cmp>div:nth-child(4n+3):not(.h)::before{content:attr(data-h)}
 /* 2.1.: mobil - pokojnejsie nabehy, citatelny pas, vacsie porovnanie, menu s ikonami */
 @media(max-width:820px){
-#hero{height:320svh}
+#hero{height:270svh}
 .hl{transform:translateX(calc(clamp(0,(var(--p) - .05)/.45,1)*-112vw));opacity:clamp(0,calc(1 - (var(--p) - .3)/.22),1)}
 .hr{transform:translateX(calc(clamp(0,(var(--p) - .05)/.45,1)*112vw));opacity:clamp(0,calc(1 - (var(--p) - .3)/.22),1)}
 .pitch{--a:clamp(0,calc((var(--p) - .44)/.24),1)}
@@ -958,7 +958,7 @@ addEventListener('scroll',()=>{
   const y=scrollY,hy=(hero.el.offsetHeight-innerHeight)*.74,was=prev;prev=y;
   if(held||!touched||innerWidth>820||!mm.hidden||was>=hy||y<hy)return;
   held=true;html.style.overflow='hidden';scrollTo(0,hy);addEventListener('touchmove',block,{passive:false});
-  setTimeout(()=>{html.style.overflow='';removeEventListener('touchmove',block)},Math.max(0,(.72-hero.p)/.66*1000)+1100);
+  setTimeout(()=>{html.style.overflow='';removeEventListener('touchmove',block)},Math.max(0,(.72-hero.p)/.66*1000)+700);
 },{passive:true});
 }
 // mobil: pas s cenou sa pomaly posuva tam a spat a da sa tahat prstom; zastane na cene
